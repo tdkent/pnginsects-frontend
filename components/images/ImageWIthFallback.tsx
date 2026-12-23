@@ -25,7 +25,7 @@ export default function ImageWIthFallback(props: Props) {
       src={error ? fallbackImage : secure_url}
       alt={`${sectionName} ${idx + 1}`}
       fill
-      sizes="(max-width: 1024px) 100vw, (max-width: 1280px) 70vw, (max-width: 1440px) 75vw, 1050px"
+      sizes="(min-width: 1536px) 475px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
       className="object-cover"
       quality={25}
       onError={() => setError(true)}

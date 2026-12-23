@@ -98,6 +98,7 @@ function ModalContent(props: Props) {
             src={error ? fallbackImage : currentImg}
             alt={sectionName}
             fill
+            sizes="(min-width: 1280px) 97.5vh, (min-width: 1024px) 84vw, 95vw"
             className={`object-cover ${isLoaded ? "opacity-100" : "opacity-0"}`}
             quality={50}
             onLoadingComplete={(img) => setImgData(img)}

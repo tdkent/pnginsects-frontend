@@ -9,7 +9,7 @@ const Footer = () => {
   return (
     <>
       <FooterBoundary />
-      <footer className="border-t border-primary-600 bg-gradient-to-b from-primary-600 from-50% to-primary-800 py-10 text-xs font-light text-primary-50 dark:border-neutral-800 dark:from-black dark:to-black sm:text-sm">
+      <footer className="border-t border-primary-600 bg-linear-to-b from-primary-600 from-50% to-primary-800 py-10 text-xs font-light text-primary-50 dark:border-neutral-800 dark:from-black dark:to-black sm:text-sm">
         <div className="flex flex-col items-center justify-center gap-8 text-balance">
           <div className="flex flex-col gap-2 text-center">
             <p>
@@ -35,7 +35,7 @@ const Footer = () => {
               target="_blank"
             >
               <div className="flex w-20 justify-center rounded-md border bg-[#fff] px-1 py-2 shadow-lg sm:w-24 lg:w-28">
-                <div className="relative -mt-1 aspect-[1632/368] w-full">
+                <div className="relative -mt-1 aspect-1632/368 w-full">
                   <Image
                     src="https://res.cloudinary.com/dvgzr0wt3/image/upload/v1692732142/assets/iNat_jwwhh4.png"
                     alt="iNaturalist logo"

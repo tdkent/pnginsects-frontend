@@ -69,9 +69,9 @@ function ModalContent(props: Props) {
   }, [currentImg])
 
   const content = (
-    <div className="fixed left-0 top-[10%] z-50 mx-auto flex w-screen max-w-[1280px] flex-col gap-y-4 md:top-[5%] lg:top-1/2 lg:-translate-y-[calc(50%+3rem)] xl:left-1/2 xl:-translate-x-[calc(50%)] xl:-translate-y-[calc(50%+2rem)]">
+    <div className="fixed left-0 top-[10%] z-50 mx-auto flex w-screen max-w-7xl flex-col gap-y-4 md:top-[5%] lg:top-1/2 lg:-translate-y-[calc(50%+3rem)] xl:left-1/2 xl:-translate-x-[calc(50%)] xl:-translate-y-[calc(50%+2rem)]">
       {/* Lg breakpoint close button */}
-      <div className="mx-auto flex w-[80%] justify-end max-lg:hidden sm:w-[84%] xl:w-[calc(65vh*(3/2))]">
+      <div className="mx-auto flex w-[80%] justify-end max-lg:hidden sm:w-[84%] xl:w-[97.5vh]">
         <button
           onClick={() => handleClick(false)}
           className="w-fit hover:cursor-pointer"
@@ -92,7 +92,7 @@ function ModalContent(props: Props) {
         </button>
         <div
           style={{ backgroundImage: `url(${photoIcon.src})` }}
-          className="relative flex aspect-[3/2] w-[95%] flex-col border border-neutral-300 bg-[length:12.5%] bg-center bg-no-repeat dark:border-neutral-800 lg:w-[84%] xl:h-[65vh] xl:w-auto"
+          className="relative flex aspect-3/2 w-[95%] flex-col border border-neutral-300 bg-size-[12.5%] bg-center bg-no-repeat dark:border-neutral-800 lg:w-[84%] xl:h-[65vh] xl:w-auto"
         >
           <Image
             src={error ? fallbackImage : currentImg}

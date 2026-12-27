@@ -16,8 +16,8 @@ const Header = () => {
       : document.body.classList.remove("overflow-hidden")
   }, [isOpen])
   return (
-    <header className="z-50 w-screen border-primary-300 bg-gradient-to-r from-primary-800 to-primary-600 dark:border-neutral-800 dark:bg-gradient-to-b dark:from-black dark:to-black max-lg:border-t-2 max-lg:dark:from-25% lg:sticky lg:top-0 lg:bg-gradient-to-b dark:lg:from-primary-800 dark:lg:to-black">
-      <div className="flex h-[64px] max-w-[1536px] items-center justify-between px-5 sm:h-[72px] md:px-8 xl:px-14 3xl:mx-auto">
+    <header className="z-50 w-screen border-primary-300 bg-linear-to-r from-primary-800 to-primary-600 dark:border-neutral-800 dark:bg-linear-to-b dark:from-black dark:to-black max-lg:border-t-2 max-lg:dark:from-25% lg:sticky lg:top-0 lg:bg-linear-to-b dark:lg:from-primary-800 dark:lg:to-black">
+      <div className="flex h-16 max-w-384 items-center justify-between px-5 sm:h-18 md:px-8 xl:px-14 3xl:mx-auto">
         <div className="flex items-center gap-x-6 md:gap-x-9 lg:gap-x-12">
           <Link href="/" onClick={() => setIsOpen(false)} role="button">
             <h1 className="text-primary-300 dark:text-primary-100 sm:text-2xl lg:text-3xl lg:dark:text-primary-200 xl:text-4xl">
@@ -27,8 +27,8 @@ const Header = () => {
               </span>
             </h1>
           </Link>
-          <div className="flex items-center overflow-hidden max-sm:hidden sm:h-[72px]">
-            <div className="relative h-[60px] w-[60px] overflow-hidden rounded-full border-[3px] border-primary-300 bg-neutral-50 opacity-90 sm:h-[120px] sm:w-[120px]">
+          <div className="flex items-center overflow-hidden max-sm:hidden sm:h-18">
+            <div className="relative h-15 w-15 overflow-hidden rounded-full border-[3px] border-primary-300 bg-neutral-50 opacity-90 sm:h-30 sm:w-30">
               <Image
                 src={logo}
                 alt="Butterfly logo"

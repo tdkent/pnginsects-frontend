@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Frontend for [pnginsects.com](https://www.pnginsects.com/), an image gallery of Papua New Guinea insects organized by taxonomic order. Next.js 15 (App Router), React 18, TypeScript, Tailwind CSS 3, Zustand. The backend is a separate private repo: an Express server that reads images from Cloudinary and returns them grouped by section.
+Frontend for [pnginsects.com](https://www.pnginsects.com/), an image gallery of Papua New Guinea insects organized by taxonomic order. Next.js 15 (App Router), React 18, TypeScript, Tailwind CSS 4, Zustand. The backend is a separate private repo: an Express server that reads images from Cloudinary and returns them grouped by section.
 
 ## Commands
 
@@ -49,7 +49,9 @@ Set in `.env.local` and read in `utils/lib/constants.ts`:
 
 ## Styling
 
-- `theme.colors` in `tailwind.config.ts` replaces Tailwind's palette. Only `black`, `white`, `primary-*` and `neutral-*` exist; classes such as `bg-red-500` or `bg-transparent` generate nothing.
-- Dark mode is class-based: `DarkModeSelect` toggles `dark` on `<html>` and stores the choice in `localStorage.colorScheme`.
+- Tailwind is configured in `app/globals.css`; there is no `tailwind.config` file. Its `@theme` block replaces the default palette: only `black`, `white`, `primary-*` and `neutral-*` exist, so classes such as `bg-red-500` generate nothing.
+- Tailwind skips gitignored paths when it scans for class names. Keep `.gitignore` directory rules anchored (`/images/`, not `images`), or classes used only in `components/images/` disappear from the CSS.
+- `@custom-variant hover` in `globals.css` deliberately restores hover on touch devices. The Lepidoptera and Odonata submenus in `Navbar` open with `lg:group-hover:block` and need it.
+- Dark mode is class-based (`@custom-variant dark` in `globals.css`): `DarkModeSelect` toggles `dark` on `<html>` and stores the choice in `localStorage.colorScheme`.
 - Shared page layout classes (`page-wrapper`, `article-container`, `intro`) are in `app/globals.css`.
 - `next/image` accepts remote images only from `res.cloudinary.com` (`next.config.js`).

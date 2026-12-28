@@ -6,10 +6,13 @@ interface Props {
 
 export default function Backdrop({ handleClick }: Props) {
 	const backdrop = (
-		<div
-			className="fixed left-0 top-0 z-40 h-screen w-full bg-black/90"
+		<button
+			className="fixed top-0 left-0 z-40 h-screen w-full bg-black/90"
 			onClick={() => handleClick(false)}
-		></div>
+			type="button"
+			aria-label="Close"
+			tabIndex={-1}
+		/>
 	);
 	return ReactDOM.createPortal(
 		backdrop,

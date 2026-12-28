@@ -22,14 +22,22 @@ export default function MobileNavDisplay({
 	return (
 		<div className="mx-auto mt-12 flex w-[95%] justify-between text-neutral-50 lg:hidden">
 			<div className="flex basis-1/3 items-center justify-start">
-				<button className="hover:cursor-pointer" aria-label="Previous Image">
+				<button
+					className="hover:cursor-pointer"
+					aria-label="Previous Image"
+					type="button"
+				>
 					{currentIdx ? (
 						<ChevronLeftIcon className="h-10 w-10" onClick={handleLeftClick} />
 					) : null}
 				</button>
 			</div>
 			<div className="flex basis-1/3 items-center justify-center">
-				<button className="hover:cursor-pointer" aria-label="Next Image">
+				<button
+					className="hover:cursor-pointer"
+					aria-label="Next Image"
+					type="button"
+				>
 					{currentIdx !== length - 1 ? (
 						<ChevronRightIcon
 							className="h-10 w-10"
@@ -43,6 +51,7 @@ export default function MobileNavDisplay({
 					onClick={() => handleClick(false)}
 					className="hover:cursor-pointer"
 					aria-label="Close"
+					type="button"
 				>
 					<XCircleIcon className="h-10 w-10" />
 				</button>

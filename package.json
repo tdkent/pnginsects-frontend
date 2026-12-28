@@ -10,8 +10,8 @@
 		"dev": "next dev",
 		"format": "biome format",
 		"format:write": "biome format --write",
-		"lint": "biome lint --verbose",
-		"lint:write": "biome lint --write",
+		"lint": "biome lint --verbose --files-ignore-unknown=true",
+		"lint:write": "biome lint --write --files-ignore-unknown=true",
 		"start": "next start"
 	},
 	"dependencies": {

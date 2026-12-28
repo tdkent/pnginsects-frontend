@@ -8,7 +8,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import React, { useState } from "react";
 
-import { NavLink, NavName } from "@/utils/models";
+import { type NavLink, NavName } from "@/utils/models";
 
 const links: NavLink[] = [
 	{
@@ -84,9 +84,9 @@ const Navbar = ({ isOpen, setIsOpen }: Props) => {
 		<nav
 			className={`${
 				isOpen ? "max-lg:left-0" : "max-lg:left-full"
-			} fixed top-16.5 w-screen border-y border-b-primary-600 border-t-primary-400 from-primary-800 to-primary-600 dark:border-neutral-800 dark:from-black dark:to-black max-lg:bottom-0 max-lg:z-50 max-lg:h-screen max-lg:overflow-y-auto max-lg:overflow-x-hidden max-lg:bg-linear-to-r max-lg:pb-18 sm:top-18.5 lg:absolute lg:left-0 lg:top-18 lg:bg-primary-600 lg:dark:bg-black`}
+			} fixed top-16.5 w-screen border-y border-t-primary-400 border-b-primary-600 from-primary-800 to-primary-600 max-lg:bottom-0 max-lg:z-50 max-lg:h-screen max-lg:overflow-x-hidden max-lg:overflow-y-auto max-lg:bg-linear-to-r max-lg:pb-18 sm:top-18.5 lg:absolute lg:top-18 lg:left-0 lg:bg-primary-600 dark:border-neutral-800 dark:from-black dark:to-black lg:dark:bg-black`}
 		>
-			<ul className="max-lg:h-[calc(100% + 4rem)] relative flex max-w-384 flex-col p-6 pb-24 font-light text-primary-200 dark:text-neutral-300 max-lg:gap-y-6 max-lg:overflow-y-auto sm:gap-y-8 sm:text-lg md:p-8 md:pb-32 lg:flex-row lg:justify-between lg:gap-x-4 lg:py-3 lg:text-xs xl:px-14 xl:text-sm 3xl:mx-auto">
+			<ul className="relative flex max-w-384 flex-col p-6 pb-24 font-light text-primary-200 max-lg:gap-y-6 max-lg:overflow-y-auto 3xl:mx-auto sm:gap-y-8 sm:text-lg md:p-8 md:pb-32 lg:flex-row lg:justify-between lg:gap-x-4 lg:py-3 lg:text-xs xl:px-14 xl:text-sm dark:text-neutral-300">
 				{links
 					.sort((a, b) => a.id - b.id)
 					.map(({ id, text, root, sublinks }) => {
@@ -107,7 +107,7 @@ const Navbar = ({ isOpen, setIsOpen }: Props) => {
 											setHoveredId(0);
 										}}
 									>
-										<span className="max-lg:text-primary-400 max-lg:dark:text-primary-300 lg:flex lg:items-center lg:gap-x-1 lg:hover:cursor-pointer">
+										<span className="max-lg:text-primary-400 lg:flex lg:items-center lg:gap-x-1 lg:hover:cursor-pointer max-lg:dark:text-primary-300">
 											{isSubnav && id === hoveredId ? (
 												<ChevronDownIcon className="h-2.5 w-2.5 max-lg:hidden" />
 											) : (
@@ -115,7 +115,7 @@ const Navbar = ({ isOpen, setIsOpen }: Props) => {
 											)}
 											{text}
 										</span>
-										<ul className="flex flex-col gap-y-6 pt-6 sm:gap-y-8 lg:absolute lg:hidden lg:w-22 lg:bg-primary-600 lg:p-2 lg:text-primary-50 lg:group-hover:block lg:dark:border lg:dark:border-neutral-800 lg:dark:bg-black lg:dark:text-neutral-300 xl:w-24.5">
+										<ul className="flex flex-col gap-y-6 pt-6 sm:gap-y-8 lg:absolute lg:hidden lg:w-22 lg:bg-primary-600 lg:p-2 lg:text-primary-50 lg:group-hover:block xl:w-24.5 lg:dark:border lg:dark:border-neutral-800 lg:dark:bg-black lg:dark:text-neutral-300">
 											{sublinks.map((sublink) => {
 												const isActive =
 													pathname.split("/")[2] === sublink.text.toLowerCase();

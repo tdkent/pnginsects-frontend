@@ -12,6 +12,7 @@ export default function MobileNavSelect({ isOpen, setIsOpen }: Props) {
 			className="hover:cursor-pointer lg:hidden"
 			onClick={handleClick}
 			aria-label="Mobile Navigation Menu"
+			type="button"
 		>
 			{isOpen ? (
 				<XMarkIcon className="h-8 w-8 text-primary-100 dark:text-primary-50" />

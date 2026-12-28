@@ -6,37 +6,37 @@
 @custom-variant hover (&:hover);
 
 @theme {
-  --color-*: initial;
-  --color-black: #000000;
-  --color-white: #ffffff;
+	--color-*: initial;
+	--color-black: #000000;
+	--color-white: #ffffff;
 
-  --color-primary-50: #e3f9e5;
-  --color-primary-100: #c1eac5;
-  --color-primary-200: #a3d9a5;
-  --color-primary-300: #7bc47f;
-  --color-primary-400: #57ae5b;
-  --color-primary-500: #3f9142;
-  --color-primary-600: #2f8132;
-  --color-primary-700: #207227;
-  --color-primary-800: #0e5814;
-  --color-primary-900: #05400a;
+	--color-primary-50: #e3f9e5;
+	--color-primary-100: #c1eac5;
+	--color-primary-200: #a3d9a5;
+	--color-primary-300: #7bc47f;
+	--color-primary-400: #57ae5b;
+	--color-primary-500: #3f9142;
+	--color-primary-600: #2f8132;
+	--color-primary-700: #207227;
+	--color-primary-800: #0e5814;
+	--color-primary-900: #05400a;
 
-  --color-neutral-50: #f7f7f7;
-  --color-neutral-100: #e1e1e1;
-  --color-neutral-200: #cfcfcf;
-  --color-neutral-300: #b1b1b1;
-  --color-neutral-400: #9e9e9e;
-  --color-neutral-500: #7e7e7e;
-  --color-neutral-600: #626262;
-  --color-neutral-700: #515151;
-  --color-neutral-800: #3b3b3b;
-  --color-neutral-900: #222222;
+	--color-neutral-50: #f7f7f7;
+	--color-neutral-100: #e1e1e1;
+	--color-neutral-200: #cfcfcf;
+	--color-neutral-300: #b1b1b1;
+	--color-neutral-400: #9e9e9e;
+	--color-neutral-500: #7e7e7e;
+	--color-neutral-600: #626262;
+	--color-neutral-700: #515151;
+	--color-neutral-800: #3b3b3b;
+	--color-neutral-900: #222222;
 
-  --breakpoint-2xl: 1440px;
-  --breakpoint-3xl: 1536px;
+	--breakpoint-2xl: 1440px;
+	--breakpoint-3xl: 1536px;
 
-  --font-sans: var(--font-montserrat), sans-serif;
-  --font-serif: var(--font-playfair-display), serif;
+	--font-sans: var(--font-montserrat), sans-serif;
+	--font-serif: var(--font-playfair-display), serif;
 }
 
 /*
@@ -48,70 +48,70 @@
   color utility to any element that depends on these defaults.
 */
 @layer base {
-  *,
-  ::after,
-  ::before,
-  ::backdrop,
-  ::file-selector-button {
-    border-color: var(--color-gray-200, currentcolor);
-  }
+	*,
+	::after,
+	::before,
+	::backdrop,
+	::file-selector-button {
+		border-color: var(--color-gray-200, currentcolor);
+	}
 }
 
 @layer base {
-  /* body */
-  body {
-    @apply overflow-x-hidden bg-white font-sans dark:bg-black;
-  }
+	/* body */
+	body {
+		@apply overflow-x-hidden bg-white font-sans dark:bg-black;
+	}
 
-  main {
-    @apply mx-auto max-w-384 border-neutral-200 bg-white text-neutral-900 dark:border-t dark:border-black dark:border-t-neutral-800 dark:bg-black dark:text-neutral-50;
-  }
+	main {
+		@apply mx-auto max-w-384 border-neutral-200 bg-white text-neutral-900 dark:border-t dark:border-black dark:border-t-neutral-800 dark:bg-black dark:text-neutral-50;
+	}
 
-  /* containers & layout */
-  .page-wrapper {
-    @apply lg:flex lg:flex-row-reverse;
-  }
+	/* containers & layout */
+	.page-wrapper {
+		@apply lg:flex lg:flex-row-reverse;
+	}
 
-  .article-container {
-    @apply flex flex-col px-5 py-8 md:px-8 lg:py-20 xl:px-14;
-  }
+	.article-container {
+		@apply flex flex-col px-5 py-8 md:px-8 lg:py-20 xl:px-14;
+	}
 
-  .intro {
-    @apply flex lg:min-h-85;
-  }
+	.intro {
+		@apply flex lg:min-h-85;
+	}
 
-  .intro-text {
-    @apply w-full lg:w-3/4;
-  }
+	.intro-text {
+		@apply w-full lg:w-3/4;
+	}
 
-  article p {
-    @apply mb-5 leading-8 last:mb-10 md:pr-16 lg:pr-12 xl:mb-10;
-  }
+	article p {
+		@apply mb-5 leading-8 last:mb-10 md:pr-16 lg:pr-12 xl:mb-10;
+	}
 
-  svg {
-    @apply stroke-1 sm:stroke-[1.5px];
-  }
+	svg {
+		@apply stroke-1 sm:stroke-[1.5px];
+	}
 
-  a {
-    @apply hover:cursor-pointer;
-  }
+	a {
+		@apply hover:cursor-pointer;
+	}
 
-  /* body scroll lock */
-  .scroll-lock {
-    @apply fixed h-full w-full overflow-auto;
-  }
+	/* body scroll lock */
+	.scroll-lock {
+		@apply fixed h-full w-full overflow-auto;
+	}
 
-  /* typography */
-  h1,
-  h2 {
-    @apply font-serif;
-  }
+	/* typography */
+	h1,
+	h2 {
+		@apply font-serif;
+	}
 
-  h3 {
-    @apply text-lg font-semibold sm:px-1 lg:text-xl;
-  }
+	h3 {
+		@apply text-lg font-semibold sm:px-1 lg:text-xl;
+	}
 
-  strong {
-    @apply font-semibold;
-  }
+	strong {
+		@apply font-semibold;
+	}
 }

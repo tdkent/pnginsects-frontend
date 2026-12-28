@@ -7,7 +7,7 @@ import {
 import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 import ReactDOM from "react-dom";
-import { Resource } from "@/utils/models";
+import type { Resource } from "@/utils/models";
 import fallbackImage from "../../public/fallback-lg.jpg";
 import photoIcon from "../../public/photo.svg";
 import Backdrop from "./Backdrop";
@@ -62,24 +62,29 @@ function ModalContent(props: Props) {
 
 	// error handling
 	const [error, setError] = useState(false);
+	// biome-ignore lint/correctness/useExhaustiveDependencies: listen for changes to currentImg
 	useEffect(() => {
 		setError(false);
 	}, [currentImg]);
 
 	const content = (
-		<div className="fixed left-0 top-[10%] z-50 mx-auto flex w-screen max-w-7xl flex-col gap-y-4 md:top-[5%] lg:top-1/2 lg:-translate-y-[calc(50%+3rem)] xl:left-1/2 xl:-translate-x-[calc(50%)] xl:-translate-y-[calc(50%+2rem)]">
+		<div className="fixed top-[10%] left-0 z-50 mx-auto flex w-screen max-w-7xl flex-col gap-y-4 md:top-[5%] lg:top-1/2 lg:-translate-y-[calc(50%+3rem)] xl:left-1/2 xl:-translate-x-[calc(50%)] xl:-translate-y-[calc(50%+2rem)]">
 			{/* Lg breakpoint close button */}
 			<div className="mx-auto flex w-[80%] justify-end max-lg:hidden sm:w-[84%] xl:w-[97.5vh]">
 				<button
 					onClick={() => handleClick(false)}
 					className="w-fit hover:cursor-pointer"
 					aria-label="Close"
+					type="button"
 				>
 					<XCircleIcon className="h-8 w-8 text-neutral-50" />
 				</button>
 			</div>
 			<div className="flex flex-wrap items-center justify-center">
-				<button className="flex w-[8%] justify-center max-lg:hidden">
+				<button
+					className="flex w-[8%] justify-center max-lg:hidden"
+					type="button"
+				>
 					{currentIdx && (
 						<ChevronLeftIcon
 							className="h-8 w-8 text-neutral-50 hover:cursor-pointer sm:h-12 sm:w-12"
@@ -90,7 +95,7 @@ function ModalContent(props: Props) {
 				</button>
 				<div
 					style={{ backgroundImage: `url(${photoIcon.src})` }}
-					className="relative flex aspect-3/2 w-[95%] flex-col border border-neutral-300 bg-size-[12.5%] bg-center bg-no-repeat dark:border-neutral-800 lg:w-[84%] xl:h-[65vh] xl:w-auto"
+					className="relative flex aspect-3/2 w-[95%] flex-col border border-neutral-300 bg-size-[12.5%] bg-center bg-no-repeat lg:w-[84%] xl:h-[65vh] xl:w-auto dark:border-neutral-800"
 				>
 					<Image
 						src={error ? fallbackImage : currentImg}
@@ -103,7 +108,10 @@ function ModalContent(props: Props) {
 						onError={() => setError(true)}
 					/>
 				</div>
-				<button className="flex w-[8%] justify-center max-lg:hidden">
+				<button
+					className="flex w-[8%] justify-center max-lg:hidden"
+					type="button"
+				>
 					{currentIdx !== imgUrls.length - 1 && (
 						<ChevronRightIcon
 							className="h-8 w-8 text-neutral-50 hover:cursor-pointer sm:h-12 sm:w-12"

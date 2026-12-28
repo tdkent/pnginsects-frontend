@@ -52,7 +52,7 @@ export default function MobileSubnavContents({ sections }: Props) {
             className={`${
               !headerDiv || isPageHeaderVisible || isFooterVisible || isOpen
                 ? "pointer-events-none opacity-0"
-                : "opacity-1"
+                : "opacity-100"
             } flex items-center px-1 transition-opacity duration-300`}
           >
             <div className="pr-2">Back to top</div>

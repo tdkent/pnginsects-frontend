@@ -17,7 +17,7 @@ export default function SubnavContents({ sections }: Props) {
       <nav className="w-1/4 text-sm max-lg:hidden">
         <div className="w-full">
           <div
-            className={`h-fit max-h-[300px] overflow-y-scroll ${
+            className={`h-fit max-h-75 overflow-y-scroll ${
               mounted ? "border-b" : "border-none"
             } border-neutral-200 bg-neutral-50 pl-2 pr-4 dark:border-neutral-800 dark:bg-black`}
           >

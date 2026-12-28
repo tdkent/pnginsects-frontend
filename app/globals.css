@@ -1,6 +1,9 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 
 @custom-variant dark (&:is(.dark *));
+
+/* v4 limits hover to hover-capable devices; the navbar submenus need tap-to-hover */
+@custom-variant hover (&:hover);
 
 @theme {
   --color-*: initial;

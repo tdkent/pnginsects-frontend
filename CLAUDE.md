@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Frontend for [pnginsects.com](https://www.pnginsects.com/), an image gallery of Papua New Guinea insects organized by taxonomic order. Next.js 15 (App Router), React 18, TypeScript, Tailwind CSS 4, Zustand. The backend is a separate private repo: an Express server that reads images from Cloudinary and returns them grouped by section.
+Frontend for [pnginsects.com](https://www.pnginsects.com/), an image gallery of Papua New Guinea insects organized by taxonomic order. Next.js 16 (App Router, Turbopack), React 19, TypeScript, Tailwind CSS 4, Zustand. The backend is a separate private repo: an Express server that reads images from Cloudinary and returns them grouped by section.
 
 ## Commands
 
@@ -19,6 +19,8 @@ npx tsc --noEmit      # type check; there is no script for it
 There are no tests, CI workflows or git hooks, and `npm run build` doesn't lint, so run `check` and the type check yourself. `check:ci` exists, but no workflow uses it.
 
 Biome (`biome.json`) replaces ESLint and Prettier. It skips `public/` and gitignored files. To silence a rule, use `// biome-ignore lint/<group>/<rule>: <reason>`. The existing `useExhaustiveDependencies` ignores are deliberate: those effects rerun when the "extra" dependency changes, so don't remove it.
+
+`agentRules` and `experimental.agentUpgrade` are off in `next.config.js` so that `next dev` doesn't generate an `AGENTS.md`; keep them off. Docs matching the installed Next.js version are in `node_modules/next/dist/docs/`.
 
 ## Environment
 
@@ -56,4 +58,4 @@ Set in `.env.local` and read in `utils/lib/constants.ts`:
 - `@custom-variant hover` in `globals.css` deliberately restores hover on touch devices. The Lepidoptera and Odonata submenus in `Navbar` open with `lg:group-hover:block` and need it.
 - Dark mode is class-based (`@custom-variant dark` in `globals.css`): `DarkModeSelect` toggles `dark` on `<html>` and stores the choice in `localStorage.colorScheme`.
 - Shared page layout classes (`page-wrapper`, `article-container`, `intro`) are in `app/globals.css`.
-- `next/image` accepts remote images only from `res.cloudinary.com` (`next.config.js`).
+- `next/image` is restricted in `next.config.js`: remote images only from `res.cloudinary.com`, and only the listed `qualities`. A `quality` prop that isn't listed is silently changed to the closest one, so add new values there. The short lists of widths are deliberate, to limit Cloudinary bandwidth.

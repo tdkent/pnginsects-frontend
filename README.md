@@ -35,9 +35,9 @@ The integration of the Cloudinary Node.js SDK enables automated updates to the i
 ### Frontend
 
 - TypeScript
-- React 18
-- Next.js 15
-- Tailwind CSS
+- React 19
+- Next.js 16
+- Tailwind v4
 - Zustand
 - react-intersection-observer
 - Biome

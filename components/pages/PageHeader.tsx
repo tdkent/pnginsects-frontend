@@ -1,32 +1,32 @@
-import Image, { StaticImageData } from "next/image"
+import Image, { type StaticImageData } from "next/image";
 
-import PageHeaderBoundary from "./PageHeaderBoundary"
+import PageHeaderBoundary from "./PageHeaderBoundary";
 
 interface Props {
-  text: string
-  altText: string
-  src: StaticImageData
+	text: string;
+	altText: string;
+	src: StaticImageData;
 }
 
 export default function PageHeader({ text, src, altText }: Props) {
-  return (
-    <>
-      <div className="mb-6 flex items-center">
-        <div className="relative h-8 w-8 border-none dark:rounded-full dark:bg-white max-sm:hidden">
-          <Image
-            alt={altText}
-            src={src}
-            fill
-            sizes="32px"
-            className="object-contain dark:scale-90"
-            quality={100}
-          />
-        </div>
-        <h2 className="text-2xl leading-8 sm:ml-2 md:mx-3 xl:text-3xl">
-          {text}
-        </h2>
-      </div>
-      <PageHeaderBoundary />
-    </>
-  )
+	return (
+		<>
+			<div className="mb-6 flex items-center">
+				<div className="relative h-8 w-8 border-none max-sm:hidden dark:rounded-full dark:bg-white">
+					<Image
+						alt={altText}
+						src={src}
+						fill
+						sizes="32px"
+						className="object-contain dark:scale-90"
+						quality={100}
+					/>
+				</div>
+				<h2 className="text-2xl leading-8 sm:ml-2 md:mx-3 xl:text-3xl">
+					{text}
+				</h2>
+			</div>
+			<PageHeaderBoundary />
+		</>
+	);
 }

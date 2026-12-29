@@ -1,13 +1,13 @@
-import SubnavContents from "./SubnavContents"
-import { getImages } from "@/utils/funcs"
-import { CloudinaryResources } from "@/utils/models"
+import { getImages } from "@/utils/funcs";
+import type { CloudinaryResources } from "@/utils/models";
+import SubnavContents from "./SubnavContents";
 
 interface Props {
-  name: string
+	name: string;
 }
 
 export default async function Subnav({ name }: Props) {
-  const endpoint = name.toLowerCase()
-  const { sections }: CloudinaryResources = await getImages(endpoint)
-  return <SubnavContents sections={sections} />
+	const endpoint = name.toLowerCase();
+	const { sections }: CloudinaryResources = await getImages(endpoint);
+	return <SubnavContents sections={sections} />;
 }

@@ -11,12 +11,14 @@ Frontend for [pnginsects.com](https://www.pnginsects.com/), an image gallery of 
 ```bash
 npm run dev
 npm run build
-npm run lint          # next lint (ESLint 8, .eslintrc.json)
+npm run check         # Biome lint, formatting and import order; read-only
+npm run check:write   # the same, applying safe fixes (also sorts Tailwind classes, but not `@apply`)
 npx tsc --noEmit      # type check; there is no script for it
-npm run prettier      # writes to the whole repo, not a check
 ```
 
-There are no tests, CI workflows or git hooks, so run lint, the type check and Prettier yourself.
+There are no tests, CI workflows or git hooks, and `npm run build` doesn't lint, so run `check` and the type check yourself. `check:ci` exists, but no workflow uses it.
+
+Biome (`biome.json`) replaces ESLint and Prettier. It skips `public/` and gitignored files. To silence a rule, use `// biome-ignore lint/<group>/<rule>: <reason>`. The existing `useExhaustiveDependencies` ignores are deliberate: those effects rerun when the "extra" dependency changes, so don't remove it.
 
 ## Environment
 
@@ -35,13 +37,13 @@ Set in `.env.local` and read in `utils/lib/constants.ts`:
 
 1. `NavName` in `utils/models/index.ts`
 2. `links` in `components/layout/Navbar.tsx`
-3. `validPaths` in `components/layout/BackToTop.tsx`, or the desktop back-to-top link stays hidden
+3. `validPaths` in `components/layout/BackToTop.tsx`, or the desktop back-to-top button stays hidden
 4. a new `app/<order>/page.tsx`, copied from an existing order page
 5. the backend, which must serve the matching endpoint
 
-**Section names double as anchors.** Subnav links go to `#<section>`, matching the `id={sectionName}` set in `ImageGalleryContents`. The section name `"Tiles"` is special: it renders without a heading or border.
+**Section names double as anchors.** Subnav links go to `#<section>`, matching the `id={sectionName}` set in `ImageGalleryContents`. The subnavs also use them as React keys, so they must be unique within a page. The section name `"Tiles"` is special: it renders without a heading or border.
 
-**Scroll state.** The Zustand store is the default export of `utils/hooks/index.ts`. `PageHeaderBoundary` and `FooterBoundary` are intersection-observer sentinels that write to it, and the back-to-top links read from it.
+**Scroll state.** The Zustand store is the default export of `utils/hooks/index.ts`. `PageHeaderBoundary` and `FooterBoundary` are intersection-observer sentinels that write to it, and the back-to-top buttons (`BackToTop`, `MobileSubnavContents`) read from it. The buttons scroll `#wrapper` into view.
 
 **Modal.** `Modal` and `Backdrop` portal into `#modal` and `#backdrop` in `app/layout.tsx`. `SingleImage` locks scrolling by adding the `scroll-lock` class to `#wrapper`, so keep those three ids.
 

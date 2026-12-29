@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import logo from "../../public/logo.png";
+import logo from "@/public/logo.png";
 import DarkModeSelect from "./DarkModeSelect";
 import MobileNavSelect from "./MobileNavSelect";
 import Navbar from "./Navbar";

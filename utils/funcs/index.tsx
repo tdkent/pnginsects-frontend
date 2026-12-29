@@ -1,7 +1,6 @@
 import { cache } from "react";
-
+import { backendUrl } from "@/utils/lib/constants";
 import type { CloudinaryResources } from "@/utils/models";
-import { backendUrl } from "../lib/constants";
 
 // Originals are several MB each, and Next's image optimizer downloads the source
 // again for every width and quality. Request a smaller copy to save bandwidth.

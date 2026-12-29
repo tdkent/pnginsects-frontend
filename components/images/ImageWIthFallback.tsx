@@ -1,8 +1,7 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
-
+import fallbackImage from "@/public/fallback-sm.jpg";
 import type { Resource } from "@/utils/models";
-import fallbackImage from "../../public/fallback-sm.jpg";
 
 interface Props {
 	idx: number;

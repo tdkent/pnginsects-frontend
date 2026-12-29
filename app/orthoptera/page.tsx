@@ -3,8 +3,8 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import grasshopper from "@/public/grasshopper.png";
 import { NavName } from "@/utils/models";
-import grasshopper from "../../public/grasshopper.png";
 
 export const metadata: Metadata = {
 	title:

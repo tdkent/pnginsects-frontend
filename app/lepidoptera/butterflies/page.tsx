@@ -3,8 +3,8 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import butterfly from "@/public/butterfly.png";
 import { NavName } from "@/utils/models";
-import butterfly from "../../../public/butterfly.png";
 
 export const metadata: Metadata = {
 	title: "Butterflies | Insects of Papua New Guinea",

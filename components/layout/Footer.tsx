@@ -2,7 +2,7 @@ import { EnvelopeIcon } from "@heroicons/react/24/outline";
 import Image from "next/image";
 import Link from "next/link";
 
-import FooterBoundary from "../pages/FooterBoundary";
+import FooterBoundary from "@/components/pages/FooterBoundary";
 
 const Footer = () => {
 	const currYear = new Date().getFullYear();

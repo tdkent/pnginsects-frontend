@@ -3,8 +3,8 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import moth from "@/public/moth.png";
 import { NavName } from "@/utils/models";
-import moth from "../../../public/moth.png";
 
 export const metadata: Metadata = {
 	title: "Moths | Insects of Papua New Guinea",

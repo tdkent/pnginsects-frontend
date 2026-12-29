@@ -3,8 +3,8 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import fly from "@/public/fly.png";
 import { NavName } from "@/utils/models";
-import fly from "../../public/fly.png";
 
 export const metadata: Metadata = {
 	title: "Diptera - Flies | Insects of Papua New Guinea",

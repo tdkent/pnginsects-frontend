@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Frontend for [pnginsects.com](https://www.pnginsects.com/), an image gallery of Papua New Guinea insects organized by taxonomic order. Next.js 16 (App Router, Turbopack), React 19, TypeScript, Tailwind CSS 4, Zustand. The backend is a separate private repo: an Express server that reads images from Cloudinary and returns them grouped by section.
+Frontend for [pnginsects.com](https://www.pnginsects.com/), an image gallery of Papua New Guinea insects organized by taxonomic order. Next.js 16 (App Router, Turbopack), React 19, TypeScript 7, Tailwind CSS 4, Zustand. The backend is a separate private repo: an Express server that reads images from Cloudinary and returns them grouped by section.
 
 ## Commands
 
@@ -16,11 +16,13 @@ npm run check:write   # the same, applying safe fixes (also sorts Tailwind class
 npx tsc --noEmit      # type check; there is no script for it
 ```
 
-There are no tests, CI workflows or git hooks, and `npm run build` doesn't lint, so run `check` and the type check yourself. `check:ci` exists, but no workflow uses it.
+There are no tests, CI workflows or git hooks, so run `check` and the type check yourself. `npm run build` type checks but doesn't lint. `check:ci` exists, but no workflow uses it.
 
 Biome (`biome.json`) replaces ESLint and Prettier. It skips `public/` and gitignored files. To silence a rule, use `// biome-ignore lint/<group>/<rule>: <reason>`. The existing `useExhaustiveDependencies` ignores are deliberate: those effects rerun when the "extra" dependency changes, so don't remove it.
 
-`agentRules` and `experimental.agentUpgrade` are off in `next.config.js` so that `next dev` doesn't generate an `AGENTS.md`; keep them off. Docs matching the installed Next.js version are in `node_modules/next/dist/docs/`.
+`agentRules` and `experimental.agentUpgrade` are off in `next.config.js` so that `next dev` doesn't generate an `AGENTS.md`; keep them off. If one appears anyway (for example, after `next dev` ran on an older commit), don't commit it. Docs matching the installed Next.js version are in `node_modules/next/dist/docs/`.
+
+TypeScript 7 has no JavaScript compiler API, so tools that need one (such as `typescript-eslint`) won't work with it. Tailwind, PostCSS and TypeScript are in `devDependencies`, but `npm run build` needs them, so don't build after `npm ci --omit=dev`.
 
 ## Environment
 
@@ -30,6 +32,8 @@ Set in `.env.local` and read in `utils/lib/constants.ts`:
 - `CLOUDINARY_URL_PREFIX`: exported as `cloudinaryUrlPrefix`, but nothing imports it.
 
 ## Architecture
+
+**Imports.** Use `@/` for anything in another folder, including `@/public/...` images, and `./` within the same folder. There is no `baseUrl` (TypeScript 7 removed it), so bare paths like `components/...` don't resolve.
 
 **Data flow.** `getImages(endpoint)` in `utils/funcs/index.tsx` is the only data fetch. On each order page, three async server components (`MobileSubnav`, `Subnav`, `ImageGallery`) call it independently with the same `name`; it is wrapped in React `cache()`, so they share one request. Each passes its data to a `*Contents` client component. The response type is `CloudinaryResources` in `utils/models/index.ts`: `sections` drives the subnavs, `resources` drives the gallery.
 
@@ -45,7 +49,7 @@ Set in `.env.local` and read in `utils/lib/constants.ts`:
 
 **Section names double as anchors.** Subnav links go to `#<section>`, matching the `id={sectionName}` set in `ImageGalleryContents`. The subnavs also use them as React keys, so they must be unique within a page. The section name `"Tiles"` is special: it renders without a heading or border.
 
-**Scroll state.** The Zustand store is the default export of `utils/hooks/index.ts`. `PageHeaderBoundary` and `FooterBoundary` are intersection-observer sentinels that write to it, and the back-to-top buttons (`BackToTop`, `MobileSubnavContents`) read from it. The buttons scroll `#wrapper` into view.
+**Scroll state.** The Zustand store is the default export of `utils/hooks/index.ts`. `PageHeaderBoundary` and `FooterBoundary` are intersection-observer sentinels that write to it, and the back-to-top buttons (`BackToTop`, `MobileSubnavContents`) read from it. The buttons scroll `#wrapper` into view. `InView` doesn't call `onChange` for an element that starts out of view, so `PageHeaderBoundary` resets its value on unmount; keep that, or the buttons can stay hidden on the next page. `currentVisibleSection` is written by `ImageGalleryContents`, but nothing reads it.
 
 **Modal.** `Modal` and `Backdrop` portal into `#modal` and `#backdrop` in `app/layout.tsx`. `SingleImage` locks scrolling by adding the `scroll-lock` class to `#wrapper`, so keep those three ids.
 

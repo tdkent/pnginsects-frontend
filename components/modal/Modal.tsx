@@ -7,9 +7,9 @@ import {
 import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 import ReactDOM from "react-dom";
+import fallbackImage from "@/public/fallback-lg.jpg";
+import photoIcon from "@/public/photo.svg";
 import type { Resource } from "@/utils/models";
-import fallbackImage from "../../public/fallback-lg.jpg";
-import photoIcon from "../../public/photo.svg";
 import Backdrop from "./Backdrop";
 import MobileNavDisplay from "./MobileNavDisplay";
 

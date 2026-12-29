@@ -3,8 +3,8 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import damselfly from "@/public/damselfly.png";
 import { NavName } from "@/utils/models";
-import damselfly from "../../../public/damselfly.png";
 
 export const metadata: Metadata = {
 	title: "Damselflies | Insects of Papua New Guinea",

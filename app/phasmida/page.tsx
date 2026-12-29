@@ -3,8 +3,8 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import leafinsect from "@/public/leafinsect.png";
 import { NavName } from "@/utils/models";
-import leafinsect from "../../public/leafinsect.png";
 
 export const metadata: Metadata = {
 	title: "Phasmida - Stick Insects | Insects of Papua New Guinea",

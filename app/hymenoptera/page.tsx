@@ -3,8 +3,8 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import bee from "@/public/bee.png";
 import { NavName } from "@/utils/models";
-import bee from "../../public/bee.png";
 
 export const metadata: Metadata = {
 	title: "Hymenoptera - Bees, Wasps and Ants | Insects of Papua New Guinea",

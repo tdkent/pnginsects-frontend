@@ -3,8 +3,8 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import rhinobeetle from "@/public/rhinobeetle.png";
 import { NavName } from "@/utils/models";
-import rhinobeetle from "../../public/rhinobeetle.png";
 
 export const metadata: Metadata = {
 	title: "Coleoptera - Beetles | Insects of Papua New Guinea",

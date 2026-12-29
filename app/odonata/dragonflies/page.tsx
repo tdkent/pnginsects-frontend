@@ -3,8 +3,8 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import dragonfly from "@/public/dragonfly.png";
 import { NavName } from "@/utils/models";
-import dragonfly from "../../../public/dragonfly.png";
 
 export const metadata: Metadata = {
 	title: "Dragonflies | Insects of Papua New Guinea",

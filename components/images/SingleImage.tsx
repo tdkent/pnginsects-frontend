@@ -1,8 +1,8 @@
 "use client";
 import { useEffect, useState } from "react";
+import Modal from "@/components/modal/Modal";
+import photoIcon from "@/public/photo.svg";
 import type { Resource } from "@/utils/models";
-import photoIcon from "../../public/photo.svg";
-import Modal from "../modal/Modal";
 import ImageWIthFallback from "./ImageWIthFallback";
 
 interface Props {

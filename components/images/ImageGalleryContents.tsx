@@ -1,9 +1,9 @@
 "use client";
 import { useEffect, useState } from "react";
 import { InView } from "react-intersection-observer";
+import Loading from "@/components/pages/Loading";
 import useStore from "@/utils/hooks";
 import type { Resource } from "@/utils/models";
-import Loading from "../pages/Loading";
 import SingleImage from "./SingleImage";
 
 interface Props {

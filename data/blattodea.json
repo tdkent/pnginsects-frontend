@@ -1,0 +1,142 @@
+{
+	"data": {
+		"name": "Blattodea",
+		"slug": "blattodea",
+		"commonName": "Cockroaches and Termites",
+		"title": "Blattodea - Cockroaches and Termites",
+		"description": "See photos of cockroaches and termites (Blattodea) from Papua New Guinea, with tips on identifying them by body shape, antennae, wings, colour and habitat.",
+		"families": [
+			{
+				"slug": "blaberidae",
+				"name": "Blaberidae",
+				"commonName": "Giant Cockroaches",
+				"title": "Blaberidae - Giant Cockroaches",
+				"images": [
+					{
+						"slug": "blaberidae-1",
+						"name": "Pycnoscelus",
+						"isSpec": true,
+						"sourceName": "'Pycnoscelus' spec"
+					},
+					{
+						"slug": "blaberidae-2",
+						"name": "Rhabdoblatta",
+						"isSpec": true,
+						"sourceName": "'Rhabdoblatta' spec"
+					},
+					{
+						"slug": "blaberidae-3",
+						"name": "Rhabdoblatta",
+						"isSpec": true,
+						"sourceName": "'Rhabdoblatta' spec (2)"
+					}
+				]
+			},
+			{
+				"slug": "ectobiidae",
+				"name": "Ectobiidae",
+				"commonName": "Wood Cockroaches",
+				"title": "Ectobiidae - Wood Cockroaches",
+				"images": [
+					{
+						"slug": "ectobiidae-1",
+						"name": "Pycnoscelus",
+						"isSpec": true,
+						"sourceName": "'Pycnoscelus' spec"
+					},
+					{
+						"slug": "ectobiidae-2",
+						"name": "Rhabdoblatta",
+						"isSpec": true,
+						"sourceName": "'Rhabdoblatta' spec"
+					},
+					{
+						"slug": "ectobiidae-3",
+						"sourceName": "_DSC0006_hpast9"
+					},
+					{
+						"slug": "ectobiidae-4",
+						"sourceName": "1_b6wgwh"
+					},
+					{
+						"slug": "ectobiidae-5",
+						"sourceName": "2_n17xvt"
+					},
+					{
+						"slug": "ectobiidae-6",
+						"sourceName": "3_rd2lx7"
+					},
+					{
+						"slug": "ectobiidae-7",
+						"sourceName": "ad_vq7wfc"
+					}
+				]
+			},
+			{
+				"slug": "family-unknown",
+				"name": "Family Unknown",
+				"title": "Family Unknown",
+				"images": [
+					{
+						"slug": "family-unknown-1",
+						"sourceName": "_DSC0013_unj1ih"
+					},
+					{
+						"slug": "family-unknown-2",
+						"sourceName": "_DSC0061_k7g28f"
+					},
+					{
+						"slug": "family-unknown-3",
+						"sourceName": "_DSC0080_plsdss"
+					},
+					{
+						"slug": "family-unknown-4",
+						"sourceName": "_DSC0871_pw54fz"
+					}
+				]
+			},
+			{
+				"slug": "pseudophyllodromiidae",
+				"name": "Pseudophyllodromiidae",
+				"title": "Pseudophyllodromiidae",
+				"images": [
+					{
+						"slug": "pseudophyllodromiidae-1",
+						"name": "Allacta grandcolasi",
+						"sourceName": "'Allacta' 'grandcolasi'"
+					},
+					{
+						"slug": "pseudophyllodromiidae-2",
+						"name": "Allacta grandcolasi",
+						"sourceName": "'Allacta' 'grandcolasi' (2)"
+					}
+				]
+			},
+			{
+				"slug": "rhinotermitidae",
+				"name": "Rhinotermitidae",
+				"title": "Rhinotermitidae",
+				"images": [
+					{
+						"slug": "rhinotermitidae-1",
+						"name": "Coptotermes",
+						"isSpec": true,
+						"sourceName": "'Coptotermes' spec"
+					},
+					{
+						"slug": "rhinotermitidae-2",
+						"name": "Coptotermes",
+						"isSpec": true,
+						"sourceName": "'Coptotermes' spec 2"
+					},
+					{
+						"slug": "rhinotermitidae-3",
+						"name": "Coptotermes",
+						"isSpec": true,
+						"sourceName": "'Coptotermes' spec 3"
+					}
+				]
+			}
+		]
+	}
+}

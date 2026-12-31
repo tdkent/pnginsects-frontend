@@ -3,23 +3,22 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import { data } from "@/data/coleoptera.json";
 import rhinobeetle from "@/public/rhinobeetle.png";
-import { NavName } from "@/utils/models";
 
 export const metadata: Metadata = {
-	title: "Coleoptera - Beetles | Insects of Papua New Guinea",
-	description:
-		"Coleoptera, the largest insect order, featuring beetles with remarkable diversity in size, shape, color, and behavior. Adapted with elytra for protection, they thrive in diverse habitats across the globe.",
+	title: data.title,
+	description: data.description,
 };
 
 export default function Coleoptera() {
 	return (
 		<>
-			<MobileSubnav name={NavName.coleoptera} />
+			<MobileSubnav name={data.name} />
 			<div className="page-wrapper">
 				<article className="article-container">
 					<PageHeader
-						text="Coleoptera - Beetles"
+						text={data.title}
 						src={rhinobeetle}
 						altText="Rhinobeetle"
 					/>
@@ -44,9 +43,9 @@ export default function Coleoptera() {
 								structures.
 							</p>
 						</div>
-						<Subnav name={NavName.coleoptera} />
+						<Subnav name={data.name} />
 					</section>
-					<ImageGallery name={NavName.coleoptera} />
+					<ImageGallery name={data.name} />
 				</article>
 			</div>
 		</>

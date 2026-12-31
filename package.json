@@ -1,6 +1,5 @@
 {
 	"name": "pnginsects-frontend",
-	"version": "0.1.0",
 	"private": true,
 	"scripts": {
 		"build": "next build",
@@ -12,7 +11,14 @@
 		"format:write": "biome format --write",
 		"lint": "biome lint --verbose --files-ignore-unknown=true",
 		"lint:write": "biome lint --write --files-ignore-unknown=true",
-		"start": "next start"
+		"prepare": "husky || true",
+		"start": "next start",
+		"typecheck": "next typegen && tsc --noEmit",
+		"typecheck:watch": "tsc --watch --noEmit",
+		"validate": "npm run check && npm run typecheck"
+	},
+	"lint-staged": {
+		"*": "biome check --write --no-errors-on-unmatched --verbose"
 	},
 	"dependencies": {
 		"@heroicons/react": "^2.0.18",
@@ -29,6 +35,8 @@
 		"@types/node": "^24.19.5",
 		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
+		"husky": "^9.1.7",
+		"lint-staged": "^17.7.1",
 		"postcss": "^8.5.35",
 		"tailwindcss": "^4.3.5",
 		"typescript": "^7.1.2"

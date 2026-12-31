@@ -13,10 +13,20 @@ npm run dev
 npm run build
 npm run check         # Biome lint, formatting and import order; read-only
 npm run check:write   # the same, applying safe fixes (also sorts Tailwind classes, but not `@apply`)
-npx tsc --noEmit      # type check; there is no script for it
+npm run typecheck     # `next typegen`, then `tsc --noEmit`
+npm run validate      # check, then typecheck
 ```
 
-There are no tests, CI workflows or git hooks, so run `check` and the type check yourself. `npm run build` type checks but doesn't lint. `check:ci` exists, but no workflow uses it.
+There are no tests or CI workflows, so run `validate` yourself. Biome rules set to `warn` are reported but don't fail it. `npm run build` type checks but doesn't lint. `check:ci` exists, but no workflow uses it.
+
+Use `typecheck` rather than plain `tsc`: `next typegen` creates the gitignored `next-env.d.ts` (without it, image imports fail to resolve) and refreshes the route types in `.next/`, which otherwise report errors after a page is renamed or removed. `typecheck:watch` skips that step.
+
+Husky hooks (`.husky/`), installed by the `prepare` script on `npm install`:
+
+- pre-commit: `lint-staged` runs `biome check --write` on staged files, so a commit can include automatic fixes.
+- pre-push: `npm run validate`.
+
+`prepare` is `husky || true` so that installs without dev dependencies don't fail; keep the `|| true`.
 
 Biome (`biome.json`) replaces ESLint and Prettier. It skips `public/` and gitignored files. To silence a rule, use `// biome-ignore lint/<group>/<rule>: <reason>`. The existing `useExhaustiveDependencies` ignores are deliberate: those effects rerun when the "extra" dependency changes, so don't remove it.
 

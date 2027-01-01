@@ -3,26 +3,21 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import { data } from "@/data/hymenoptera.json";
 import bee from "@/public/bee.png";
-import { NavName } from "@/utils/models";
 
 export const metadata: Metadata = {
-	title: "Hymenoptera - Bees, Wasps and Ants | Insects of Papua New Guinea",
-	description:
-		"Explore Hymenoptera in Papua New Guinea: Learn about this diverse insect order, featuring ants, bees, wasps, and sawflies, through text and an image gallery.",
+	title: data.title,
+	description: data.description,
 };
 
 export default function Hymenoptera() {
 	return (
 		<>
-			<MobileSubnav name={NavName.hymenoptera} />
+			<MobileSubnav name={data.name} />
 			<div className="page-wrapper">
 				<article className="article-container">
-					<PageHeader
-						text="Hymenoptera - Bees, Wasps and Ants"
-						src={bee}
-						altText="Bee"
-					/>
+					<PageHeader text={data.title} src={bee} altText="Bee" />
 					<section className="intro">
 						<div className="intro-text">
 							<p>
@@ -46,9 +41,9 @@ export default function Hymenoptera() {
 								eyes.
 							</p>
 						</div>
-						<Subnav name={NavName.hymenoptera} />
+						<Subnav name={data.name} />
 					</section>
-					<ImageGallery name={NavName.hymenoptera} />
+					<ImageGallery name={data.name} />
 				</article>
 			</div>
 		</>

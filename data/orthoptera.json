@@ -1,0 +1,1806 @@
+{
+	"data": {
+		"name": "Orthoptera",
+		"slug": "orthoptera",
+		"commonName": "Grasshoppers, Crickets, and Katydids",
+		"title": "Orthoptera - Grasshoppers, Crickets, and Katydids",
+		"description": "See photos of grasshoppers, crickets and katydids (Orthoptera) from Papua New Guinea, with tips on identifying them by antennae, hind legs, wings, body shape and colour.",
+		"families": [
+			{
+				"slug": "acrididae",
+				"name": "Acrididae",
+				"commonName": "Short-horned Grasshoppers",
+				"title": "Acrididae - Short-horned Grasshoppers",
+				"images": [
+					{
+						"slug": "acrididae-1",
+						"name": "Phlaeoba infumata",
+						"sourceName": "'Phlaeoba' 'infumata'"
+					},
+					{
+						"slug": "acrididae-2",
+						"sourceName": "_DSC0003-1_drsfha"
+					},
+					{
+						"slug": "acrididae-3",
+						"sourceName": "_DSC0004_kp67ww"
+					},
+					{
+						"slug": "acrididae-4",
+						"sourceName": "_DSC0005_zotkjt"
+					},
+					{
+						"slug": "acrididae-5",
+						"sourceName": "_DSC0028_2_hr4psq"
+					},
+					{
+						"slug": "acrididae-6",
+						"sourceName": "_DSC0037_-_Copy_thdvua"
+					},
+					{
+						"slug": "acrididae-7",
+						"sourceName": "_DSC0070_ddypmy"
+					},
+					{
+						"slug": "acrididae-8",
+						"sourceName": "_DSC0108_fvnaba"
+					},
+					{
+						"slug": "acrididae-9",
+						"sourceName": "_DSC0129_xommal"
+					},
+					{
+						"slug": "acrididae-10",
+						"sourceName": "_DSC0139_fmrmsv"
+					},
+					{
+						"slug": "acrididae-11",
+						"sourceName": "_DSC0145_x0v7z4"
+					},
+					{
+						"slug": "acrididae-12",
+						"sourceName": "_DSC0146_b6eo7v"
+					},
+					{
+						"slug": "acrididae-13",
+						"sourceName": "_DSC0169_pcnfz2"
+					},
+					{
+						"slug": "acrididae-14",
+						"sourceName": "_DSC0213_btpnj5"
+					},
+					{
+						"slug": "acrididae-15",
+						"sourceName": "_DSC0216_sbi5xz"
+					},
+					{
+						"slug": "acrididae-16",
+						"sourceName": "_DSC0250_rzjdab"
+					},
+					{
+						"slug": "acrididae-17",
+						"sourceName": "_DSC0254_agpszk"
+					},
+					{
+						"slug": "acrididae-18",
+						"sourceName": "_DSC0255_dxxjwa"
+					},
+					{
+						"slug": "acrididae-19",
+						"sourceName": "_DSC0283_z7ri8o"
+					},
+					{
+						"slug": "acrididae-20",
+						"sourceName": "_DSC0925_f1guff"
+					},
+					{
+						"slug": "acrididae-21",
+						"sourceName": "1_siabtv"
+					},
+					{
+						"slug": "acrididae-22",
+						"sourceName": "3_wd07tn"
+					},
+					{
+						"slug": "acrididae-23",
+						"sourceName": "5_wz60pe"
+					},
+					{
+						"slug": "acrididae-24",
+						"sourceName": "6_imddvr"
+					},
+					{
+						"slug": "acrididae-25",
+						"sourceName": "10_f4bbx9"
+					},
+					{
+						"slug": "acrididae-26",
+						"sourceName": "12_bmvtah"
+					},
+					{
+						"slug": "acrididae-27",
+						"sourceName": "16_xfa1sa"
+					},
+					{
+						"slug": "acrididae-28",
+						"sourceName": "19_vjtknp"
+					},
+					{
+						"slug": "acrididae-29",
+						"sourceName": "27_nbp1px"
+					}
+				]
+			},
+			{
+				"slug": "family-unknown",
+				"name": "Family Unknown",
+				"title": "Family Unknown",
+				"images": [
+					{
+						"slug": "family-unknown-1",
+						"sourceName": "_DSC0212_xl9y9d"
+					},
+					{
+						"slug": "family-unknown-2",
+						"sourceName": "2_def9mi"
+					},
+					{
+						"slug": "family-unknown-3",
+						"sourceName": "2_wvcqxq"
+					},
+					{
+						"slug": "family-unknown-4",
+						"sourceName": "3_xi4rwf"
+					},
+					{
+						"slug": "family-unknown-5",
+						"sourceName": "4_ilc0yo"
+					},
+					{
+						"slug": "family-unknown-6",
+						"sourceName": "4_jdy771"
+					},
+					{
+						"slug": "family-unknown-7",
+						"sourceName": "11_snecsm"
+					}
+				]
+			},
+			{
+				"slug": "gryllacrididae",
+				"name": "Gryllacrididae",
+				"commonName": "Raspy Crickets",
+				"title": "Gryllacrididae - Raspy Crickets",
+				"images": [
+					{
+						"slug": "gryllacrididae-1",
+						"sourceName": "1_lq2147"
+					},
+					{
+						"slug": "gryllacrididae-2",
+						"sourceName": "2_tltuqf"
+					},
+					{
+						"slug": "gryllacrididae-3",
+						"sourceName": "3_tmeqye"
+					}
+				]
+			},
+			{
+				"slug": "gryllidae",
+				"name": "Gryllidae",
+				"commonName": "True Crickets",
+				"title": "Gryllidae - True Crickets",
+				"images": [
+					{
+						"slug": "gryllidae-1",
+						"name": "Cardiodactylus nigris",
+						"sourceName": "'Cardiodactylus' 'nigris'"
+					},
+					{
+						"slug": "gryllidae-2",
+						"name": "Cardiodactylus nigris",
+						"sourceName": "'Cardiodactylus' 'nigris' (4)"
+					},
+					{
+						"slug": "gryllidae-3",
+						"name": "Cardiodactylus nigris",
+						"sourceName": "'Cardiodactylus' 'nigris' (9)"
+					},
+					{
+						"slug": "gryllidae-4",
+						"name": "Cardiodactylus",
+						"isSpec": true,
+						"sourceName": "'Cardiodactylus' spec"
+					},
+					{
+						"slug": "gryllidae-5",
+						"name": "Cardiodactylus",
+						"isSpec": true,
+						"sourceName": "'Cardiodactylus' spec"
+					},
+					{
+						"slug": "gryllidae-6",
+						"name": "Cardiodactylus",
+						"isSpec": true,
+						"sourceName": "'Cardiodactylus' spec (2)"
+					},
+					{
+						"slug": "gryllidae-7",
+						"name": "Cardiodactylus",
+						"isSpec": true,
+						"sourceName": "'Cardiodactylus' spec (65)"
+					},
+					{
+						"slug": "gryllidae-8",
+						"name": "Gymnogryllus",
+						"isSpec": true,
+						"sourceName": "'Gymnogryllus' spec"
+					},
+					{
+						"slug": "gryllidae-9",
+						"name": "Gymnogryllus",
+						"isSpec": true,
+						"sourceName": "'Gymnogryllus' spec (2)"
+					},
+					{
+						"slug": "gryllidae-10",
+						"name": "Macrobinthus jharnae",
+						"sourceName": "'Macrobinthus' 'jharnae'"
+					},
+					{
+						"slug": "gryllidae-11",
+						"name": "Macrobinthus jharnae",
+						"sourceName": "'Macrobinthus' 'jharnae'"
+					},
+					{
+						"slug": "gryllidae-12",
+						"sourceName": "_DSC0165_2_qlcx1h"
+					},
+					{
+						"slug": "gryllidae-13",
+						"sourceName": "_DSC0188_yvgfgy"
+					},
+					{
+						"slug": "gryllidae-14",
+						"sourceName": "_DSC0266_qexhha"
+					}
+				]
+			},
+			{
+				"slug": "gryllidea",
+				"name": "Gryllidea (Infraorder)",
+				"commonName": "Crickets",
+				"title": "Gryllidea (Infraorder) - Crickets",
+				"images": [
+					{
+						"slug": "gryllidea-1",
+						"sourceName": "_DSC0074_szgm1x"
+					},
+					{
+						"slug": "gryllidea-2",
+						"sourceName": "_DSC0076_s3bdcv"
+					},
+					{
+						"slug": "gryllidea-3",
+						"sourceName": "_DSC0082_p694eh"
+					},
+					{
+						"slug": "gryllidea-4",
+						"sourceName": "_DSC0085_bthkdz"
+					},
+					{
+						"slug": "gryllidea-5",
+						"sourceName": "_DSC0098_etv82h"
+					},
+					{
+						"slug": "gryllidea-6",
+						"sourceName": "_DSC0102_gkzydo"
+					},
+					{
+						"slug": "gryllidea-7",
+						"sourceName": "_DSC0103_lkukhh"
+					},
+					{
+						"slug": "gryllidea-8",
+						"sourceName": "_DSC0131_z7rtld"
+					},
+					{
+						"slug": "gryllidea-9",
+						"sourceName": "_DSC0159_2_d2pija"
+					},
+					{
+						"slug": "gryllidea-10",
+						"sourceName": "_DSC0159_qm7yoy"
+					},
+					{
+						"slug": "gryllidea-11",
+						"sourceName": "_DSC0160_oc3zi8"
+					},
+					{
+						"slug": "gryllidea-12",
+						"sourceName": "_DSC0189_owbzhb"
+					},
+					{
+						"slug": "gryllidea-13",
+						"sourceName": "_DSC0222_gxqjmy"
+					},
+					{
+						"slug": "gryllidea-14",
+						"sourceName": "_DSC0230_hbzaq7"
+					},
+					{
+						"slug": "gryllidea-15",
+						"sourceName": "_DSC0237_xzuxri"
+					},
+					{
+						"slug": "gryllidea-16",
+						"sourceName": "_DSC0241_z2jwrf"
+					},
+					{
+						"slug": "gryllidea-17",
+						"sourceName": "_DSC0243_nfox3d"
+					},
+					{
+						"slug": "gryllidea-18",
+						"sourceName": "_DSC0249_j73v3x"
+					},
+					{
+						"slug": "gryllidea-19",
+						"sourceName": "_DSC0268_ps1jvo"
+					},
+					{
+						"slug": "gryllidea-20",
+						"sourceName": "_DSC0391_oki17r"
+					},
+					{
+						"slug": "gryllidea-21",
+						"sourceName": "_DSC0392_q1nkxm"
+					},
+					{
+						"slug": "gryllidea-22",
+						"sourceName": "_DSC0726_p7nhzp"
+					},
+					{
+						"slug": "gryllidea-23",
+						"sourceName": "1_zecupk"
+					},
+					{
+						"slug": "gryllidea-24",
+						"sourceName": "2_buynfr"
+					},
+					{
+						"slug": "gryllidea-25",
+						"sourceName": "3_ttpcoq"
+					},
+					{
+						"slug": "gryllidea-26",
+						"sourceName": "4_gbinxh"
+					},
+					{
+						"slug": "gryllidea-27",
+						"sourceName": "6_l72mlx"
+					},
+					{
+						"slug": "gryllidea-28",
+						"sourceName": "8_lhu98k"
+					},
+					{
+						"slug": "gryllidea-29",
+						"sourceName": "9_r58agz"
+					},
+					{
+						"slug": "gryllidea-30",
+						"sourceName": "10_xr3kz3"
+					},
+					{
+						"slug": "gryllidea-31",
+						"sourceName": "11_rz1z3s"
+					},
+					{
+						"slug": "gryllidea-32",
+						"sourceName": "12_ctugfh"
+					},
+					{
+						"slug": "gryllidea-33",
+						"sourceName": "13_fgukjc"
+					}
+				]
+			},
+			{
+				"slug": "gryllotalpidae",
+				"name": "Gryllotalpidae",
+				"commonName": "Mole Crickets",
+				"title": "Gryllotalpidae - Mole Crickets",
+				"images": [
+					{
+						"slug": "gryllotalpidae-1",
+						"name": "Gryllotalpa",
+						"isSpec": true,
+						"sourceName": "'Gryllotalpa' spec"
+					}
+				]
+			},
+			{
+				"slug": "pyrgomorphidae",
+				"name": "Pyrgomorphidae",
+				"commonName": "Gaudy Grasshoppers",
+				"title": "Pyrgomorphidae - Gaudy Grasshoppers",
+				"images": [
+					{
+						"slug": "pyrgomorphidae-1",
+						"name": "Desmoptera",
+						"isSpec": true,
+						"sourceName": "'Desmoptera' spec"
+					},
+					{
+						"slug": "pyrgomorphidae-2",
+						"sourceName": "_DSC0057-1_qeijev"
+					},
+					{
+						"slug": "pyrgomorphidae-3",
+						"sourceName": "_DSC0066_sjndvh"
+					},
+					{
+						"slug": "pyrgomorphidae-4",
+						"sourceName": "_DSC0078-1_gzi2fl"
+					},
+					{
+						"slug": "pyrgomorphidae-5",
+						"sourceName": "_DSC0102_3_deea55"
+					},
+					{
+						"slug": "pyrgomorphidae-6",
+						"sourceName": "_DSC0144-1_lcueb5"
+					},
+					{
+						"slug": "pyrgomorphidae-7",
+						"sourceName": "_DSC0165_v4emni"
+					},
+					{
+						"slug": "pyrgomorphidae-8",
+						"sourceName": "_DSC0195_2_terut6"
+					},
+					{
+						"slug": "pyrgomorphidae-9",
+						"sourceName": "_DSC0232_rcj8m7"
+					},
+					{
+						"slug": "pyrgomorphidae-10",
+						"sourceName": "_DSC0234_a2dnje"
+					},
+					{
+						"slug": "pyrgomorphidae-11",
+						"sourceName": "_DSC0285_b9ptas"
+					},
+					{
+						"slug": "pyrgomorphidae-12",
+						"sourceName": "_DSC0286-1_kl5bwy"
+					},
+					{
+						"slug": "pyrgomorphidae-13",
+						"sourceName": "_DSC0672_fv2iz7"
+					},
+					{
+						"slug": "pyrgomorphidae-14",
+						"sourceName": "7_lmphbx"
+					},
+					{
+						"slug": "pyrgomorphidae-15",
+						"sourceName": "8_iypqcv"
+					},
+					{
+						"slug": "pyrgomorphidae-16",
+						"sourceName": "9_kywge9"
+					},
+					{
+						"slug": "pyrgomorphidae-17",
+						"sourceName": "17_uogwto"
+					},
+					{
+						"slug": "pyrgomorphidae-18",
+						"sourceName": "28_zh8kpg"
+					},
+					{
+						"slug": "pyrgomorphidae-19",
+						"sourceName": "Desmopterini (tribe)"
+					},
+					{
+						"slug": "pyrgomorphidae-20",
+						"sourceName": "Desmopterini (tribe) (2)"
+					},
+					{
+						"slug": "pyrgomorphidae-21",
+						"sourceName": "Desmopterini (tribe) (3)"
+					},
+					{
+						"slug": "pyrgomorphidae-22",
+						"sourceName": "Desmopterini (tribe) (4)"
+					},
+					{
+						"slug": "pyrgomorphidae-23",
+						"sourceName": "Desmopterini (tribe) (65)"
+					},
+					{
+						"slug": "pyrgomorphidae-24",
+						"sourceName": "Desmopterini_9_ymgumy"
+					},
+					{
+						"slug": "pyrgomorphidae-25",
+						"sourceName": "Desmopterini_pozlac"
+					}
+				]
+			},
+			{
+				"slug": "tetrigidae",
+				"name": "Tetrigidae",
+				"commonName": "Pygmy Grasshoppers",
+				"title": "Tetrigidae - Pygmy Grasshoppers",
+				"images": [
+					{
+						"slug": "tetrigidae-1",
+						"name": "Bufonides",
+						"isSpec": true,
+						"sourceName": "'Bufonides' spec"
+					},
+					{
+						"slug": "tetrigidae-2",
+						"name": "Bufonides",
+						"isSpec": true,
+						"sourceName": "'Bufonides' spec (59)"
+					},
+					{
+						"slug": "tetrigidae-3",
+						"name": "Bufonides",
+						"isSpec": true,
+						"sourceName": "'Bufonides' spec (60)"
+					},
+					{
+						"slug": "tetrigidae-4",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus'"
+					},
+					{
+						"slug": "tetrigidae-5",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus' (15)"
+					},
+					{
+						"slug": "tetrigidae-6",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus' (16)"
+					},
+					{
+						"slug": "tetrigidae-7",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus' (26)"
+					},
+					{
+						"slug": "tetrigidae-8",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus' (43)"
+					},
+					{
+						"slug": "tetrigidae-9",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus' (44)"
+					},
+					{
+						"slug": "tetrigidae-10",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus' (51)"
+					},
+					{
+						"slug": "tetrigidae-11",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus' (65)"
+					},
+					{
+						"slug": "tetrigidae-12",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus' (91)"
+					},
+					{
+						"slug": "tetrigidae-13",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus' (92)"
+					},
+					{
+						"slug": "tetrigidae-14",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus' (93)"
+					},
+					{
+						"slug": "tetrigidae-15",
+						"name": "Camelotettix curvinotus",
+						"sourceName": "'Camelotettix' 'curvinotus' (99)"
+					},
+					{
+						"slug": "tetrigidae-16",
+						"name": "Epitettix",
+						"isSpec": true,
+						"sourceName": "'Epitettix spec"
+					},
+					{
+						"slug": "tetrigidae-17",
+						"name": "Epitettix",
+						"isSpec": true,
+						"sourceName": "'Epitettix spec (2)"
+					},
+					{
+						"slug": "tetrigidae-18",
+						"name": "Eucriotettix molestus",
+						"sourceName": "'Eucriotettix' 'molestus'"
+					},
+					{
+						"slug": "tetrigidae-19",
+						"name": "Eucriotettix molestus",
+						"sourceName": "'Eucriotettix' 'molestus' (2)"
+					},
+					{
+						"slug": "tetrigidae-20",
+						"name": "Eucriotettix molestus",
+						"sourceName": "'Eucriotettix' 'molestus' (3)"
+					},
+					{
+						"slug": "tetrigidae-21",
+						"name": "Eucriotettix molestus",
+						"sourceName": "'Eucriotettix' 'molestus' (4)"
+					},
+					{
+						"slug": "tetrigidae-22",
+						"name": "Eucriotettix molestus",
+						"sourceName": "'Eucriotettix' 'molestus' (23)"
+					},
+					{
+						"slug": "tetrigidae-23",
+						"name": "Eucriotettix",
+						"isSpec": true,
+						"sourceName": "'Eucriotettix' spec"
+					},
+					{
+						"slug": "tetrigidae-24",
+						"name": "Eucriotettix",
+						"isSpec": true,
+						"sourceName": "Eucriotettix_spec_nc5xrq"
+					},
+					{
+						"slug": "tetrigidae-25",
+						"name": "Eucriotettix",
+						"isSpec": true,
+						"sourceName": "'Eucriotettix' spec (3)"
+					},
+					{
+						"slug": "tetrigidae-26",
+						"name": "Eucriotettix",
+						"isSpec": true,
+						"sourceName": "'Eucriotettix' spec (11)"
+					},
+					{
+						"slug": "tetrigidae-27",
+						"name": "Eucriotettix",
+						"isSpec": true,
+						"sourceName": "'Eucriotettix' spec (19)"
+					},
+					{
+						"slug": "tetrigidae-28",
+						"name": "Eucriotettix",
+						"isSpec": true,
+						"sourceName": "'Eucriotettix' spec (65)"
+					},
+					{
+						"slug": "tetrigidae-29",
+						"name": "Eucriotettix",
+						"isSpec": true,
+						"sourceName": "'Eucriotettix' spec (90)"
+					},
+					{
+						"slug": "tetrigidae-30",
+						"name": "Holoarcus",
+						"isSpec": true,
+						"sourceName": "'Holoarcus' spec"
+					},
+					{
+						"slug": "tetrigidae-31",
+						"name": "Holoarcus",
+						"isSpec": true,
+						"sourceName": "'Holoarcus' spec (2)"
+					},
+					{
+						"slug": "tetrigidae-32",
+						"name": "Holoarcus",
+						"isSpec": true,
+						"sourceName": "'Holoarcus' spec (3)"
+					},
+					{
+						"slug": "tetrigidae-33",
+						"name": "Holoarcus",
+						"isSpec": true,
+						"sourceName": "'Holoarcus' spec (43)"
+					},
+					{
+						"slug": "tetrigidae-34",
+						"name": "Holoarcus",
+						"isSpec": true,
+						"sourceName": "'Holoarcus' spec (64)"
+					},
+					{
+						"slug": "tetrigidae-35",
+						"name": "Holoarcus",
+						"isSpec": true,
+						"sourceName": "'Holoarcus' spec (71)"
+					},
+					{
+						"slug": "tetrigidae-36",
+						"name": "Holoarcus",
+						"isSpec": true,
+						"sourceName": "'Holoarcus' spec (91)"
+					},
+					{
+						"slug": "tetrigidae-37",
+						"name": "Holoarcus",
+						"isSpec": true,
+						"sourceName": "'Holoarcus' spec (92)"
+					},
+					{
+						"slug": "tetrigidae-38",
+						"name": "Loxilobus",
+						"isSpec": true,
+						"sourceName": "'Loxilobus' spec (14)"
+					},
+					{
+						"slug": "tetrigidae-39",
+						"name": "Loxilobus",
+						"isSpec": true,
+						"sourceName": "'Loxilobus' spec (77)"
+					},
+					{
+						"slug": "tetrigidae-40",
+						"name": "Melainotettix schlaginhaufeni",
+						"sourceName": "'Melainotettix' 'schlaginhaufeni'"
+					},
+					{
+						"slug": "tetrigidae-41",
+						"name": "Melainotettix",
+						"isSpec": true,
+						"sourceName": "'Melainotettix' spec"
+					},
+					{
+						"slug": "tetrigidae-42",
+						"name": "Melainotettix",
+						"isSpec": true,
+						"sourceName": "'Melainotettix' spec (2)"
+					},
+					{
+						"slug": "tetrigidae-43",
+						"name": "Melainotettix",
+						"isSpec": true,
+						"sourceName": "'Melainotettix' spec (67)"
+					},
+					{
+						"slug": "tetrigidae-44",
+						"name": "Melainotettix",
+						"isSpec": true,
+						"sourceName": "'Melainotettix' spec (68)"
+					},
+					{
+						"slug": "tetrigidae-45",
+						"name": "Melainotettix",
+						"isSpec": true,
+						"sourceName": "'Melainotettix' spec (81)"
+					},
+					{
+						"slug": "tetrigidae-46",
+						"name": "Melainotettix",
+						"isSpec": true,
+						"sourceName": "'Melainotettix' spec (82)"
+					},
+					{
+						"slug": "tetrigidae-47",
+						"name": "Melainotettix",
+						"isSpec": true,
+						"sourceName": "'Melainotettix' spec (95)"
+					},
+					{
+						"slug": "tetrigidae-48",
+						"name": "Ophiotettix",
+						"isSpec": true,
+						"sourceName": "'Ophiotettix' spec"
+					},
+					{
+						"slug": "tetrigidae-49",
+						"name": "Ophiotettix",
+						"isSpec": true,
+						"sourceName": "'Ophiotettix' spec (2)"
+					},
+					{
+						"slug": "tetrigidae-50",
+						"name": "Ophiotettix",
+						"isSpec": true,
+						"sourceName": "'Ophiotettix spec (2)"
+					},
+					{
+						"slug": "tetrigidae-51",
+						"name": "Ophiotettix",
+						"isSpec": true,
+						"sourceName": "'Ophiotettix spec (3)"
+					},
+					{
+						"slug": "tetrigidae-52",
+						"name": "Paratettix",
+						"isSpec": true,
+						"sourceName": "'Paratettix' spec (9)"
+					},
+					{
+						"slug": "tetrigidae-53",
+						"name": "Paratettix",
+						"isSpec": true,
+						"sourceName": "'Paratettix' spec (23)"
+					},
+					{
+						"slug": "tetrigidae-54",
+						"name": "Planotettix planus",
+						"sourceName": "'Planotettix' 'planus'"
+					},
+					{
+						"slug": "tetrigidae-55",
+						"name": "Planotettix planus",
+						"sourceName": "'Planotettix' 'planus' (2)"
+					},
+					{
+						"slug": "tetrigidae-56",
+						"name": "Planotettix planus",
+						"sourceName": "'Planotettix' 'planus' (3)"
+					},
+					{
+						"slug": "tetrigidae-57",
+						"name": "Planotettix planus",
+						"sourceName": "'Planotettix' 'planus' (65)"
+					},
+					{
+						"slug": "tetrigidae-58",
+						"name": "Planotettix planus",
+						"sourceName": "'Planotettix' 'planus' (66)"
+					},
+					{
+						"slug": "tetrigidae-59",
+						"name": "Scelimena novaeguineae",
+						"sourceName": "'Scelimena' 'novaeguineae'"
+					},
+					{
+						"slug": "tetrigidae-60",
+						"name": "Scelimena novaeguineae",
+						"sourceName": "'Scelimena' 'novaeguineae' (2)"
+					},
+					{
+						"slug": "tetrigidae-61",
+						"name": "Scelimena novaeguineae",
+						"sourceName": "'Scelimena' 'novaeguineae' (11)"
+					},
+					{
+						"slug": "tetrigidae-62",
+						"name": "Scelimena novaeguineae",
+						"sourceName": "'Scelimena' 'novaeguineae' (21)"
+					},
+					{
+						"slug": "tetrigidae-63",
+						"name": "Scelimena novaeguineae",
+						"sourceName": "'Scelimena' 'novaeguineae' (22)"
+					},
+					{
+						"slug": "tetrigidae-64",
+						"name": "Scelimena novaeguineae",
+						"sourceName": "'Scelimena' 'novaeguineae' (29)"
+					},
+					{
+						"slug": "tetrigidae-65",
+						"name": "Scelimena novaeguineae",
+						"sourceName": "'Scelimena' 'novaeguineae' (43)"
+					},
+					{
+						"slug": "tetrigidae-66",
+						"name": "Scelimena novaeguineae",
+						"sourceName": "'Scelimena' 'novaeguinea' (65)"
+					},
+					{
+						"slug": "tetrigidae-67",
+						"name": "Scelimena novaeguineae",
+						"sourceName": "'Scelimena' 'novaeguineae' (88)"
+					},
+					{
+						"slug": "tetrigidae-68",
+						"name": "Systolederus affinis",
+						"sourceName": "'Systolederus' 'affinis'"
+					},
+					{
+						"slug": "tetrigidae-69",
+						"name": "Systolederus affinis",
+						"sourceName": "'Systolederus' 'affinis' (2)"
+					},
+					{
+						"slug": "tetrigidae-70",
+						"name": "Systolederus affinis",
+						"sourceName": "'Systolederus' 'affinis' (31)"
+					},
+					{
+						"slug": "tetrigidae-71",
+						"name": "Systolederus affinis",
+						"sourceName": "'Systolederus' 'affinis' (33)"
+					},
+					{
+						"slug": "tetrigidae-72",
+						"name": "Systolederus affinis",
+						"sourceName": "'Systolederus' 'affinis' (56)"
+					},
+					{
+						"slug": "tetrigidae-73",
+						"name": "Systolederus affinis",
+						"sourceName": "'Systolederus' 'affinis' (81)"
+					},
+					{
+						"slug": "tetrigidae-74",
+						"name": "Systolederus affinis",
+						"sourceName": "'Systolederus' 'affinis' (91)"
+					},
+					{
+						"slug": "tetrigidae-75",
+						"name": "Systolederus affinis",
+						"sourceName": "'Systolederus' 'affinis' (93)"
+					},
+					{
+						"slug": "tetrigidae-76",
+						"name": "Systolederus",
+						"isSpec": true,
+						"sourceName": "'Systolederus' spec"
+					},
+					{
+						"slug": "tetrigidae-77",
+						"name": "Systolederus",
+						"isSpec": true,
+						"sourceName": "'Systolederus' spec (3)"
+					},
+					{
+						"slug": "tetrigidae-78",
+						"name": "Systolederus",
+						"isSpec": true,
+						"sourceName": "'Systolederus' spec (98)"
+					},
+					{
+						"slug": "tetrigidae-79",
+						"name": "Systolederus",
+						"isSpec": true,
+						"sourceName": "'Systolederus' spec (99)"
+					},
+					{
+						"slug": "tetrigidae-80",
+						"name": "Tegotettix novaeguineae",
+						"sourceName": "'Tegotettix' 'novaeguineae'"
+					},
+					{
+						"slug": "tetrigidae-81",
+						"name": "Tegotettix novaeguineae",
+						"sourceName": "'Tegotettix' 'novaeguineae' (2)"
+					},
+					{
+						"slug": "tetrigidae-82",
+						"sourceName": "_DSC0005_2_axuqni"
+					},
+					{
+						"slug": "tetrigidae-83",
+						"sourceName": "_DSC0011_ypiwyd"
+					},
+					{
+						"slug": "tetrigidae-84",
+						"sourceName": "_DSC0012_2_pwlszt"
+					},
+					{
+						"slug": "tetrigidae-85",
+						"sourceName": "_DSC0014_2_ckr3sq"
+					},
+					{
+						"slug": "tetrigidae-86",
+						"sourceName": "_DSC0015-1_nznyin"
+					},
+					{
+						"slug": "tetrigidae-87",
+						"sourceName": "_DSC0016_2_ufmg1p"
+					},
+					{
+						"slug": "tetrigidae-88",
+						"sourceName": "_DSC0023_uc5klc"
+					},
+					{
+						"slug": "tetrigidae-89",
+						"sourceName": "_DSC0050_mkh8bo"
+					},
+					{
+						"slug": "tetrigidae-90",
+						"sourceName": "_DSC0053_asmtly"
+					},
+					{
+						"slug": "tetrigidae-91",
+						"sourceName": "_DSC0064_wppl6i"
+					},
+					{
+						"slug": "tetrigidae-92",
+						"sourceName": "_DSC0075_fxzija"
+					},
+					{
+						"slug": "tetrigidae-93",
+						"sourceName": "_DSC0105_fpew64"
+					},
+					{
+						"slug": "tetrigidae-94",
+						"sourceName": "_DSC0111_2_c7wwuq"
+					},
+					{
+						"slug": "tetrigidae-95",
+						"sourceName": "_DSC0112_qn4x8m"
+					},
+					{
+						"slug": "tetrigidae-96",
+						"sourceName": "_DSC0116_ndcam6"
+					},
+					{
+						"slug": "tetrigidae-97",
+						"sourceName": "_DSC0122-1_lsz9ee"
+					},
+					{
+						"slug": "tetrigidae-98",
+						"sourceName": "_DSC0122_2_f1ltrh"
+					},
+					{
+						"slug": "tetrigidae-99",
+						"sourceName": "_DSC0124_ocixik"
+					},
+					{
+						"slug": "tetrigidae-100",
+						"sourceName": "_DSC0140_zrcb46"
+					},
+					{
+						"slug": "tetrigidae-101",
+						"sourceName": "_DSC0147_k7dftg"
+					},
+					{
+						"slug": "tetrigidae-102",
+						"sourceName": "_DSC0160_2_ijftq2"
+					},
+					{
+						"slug": "tetrigidae-103",
+						"sourceName": "_DSC0163_2_hpqd2k"
+					},
+					{
+						"slug": "tetrigidae-104",
+						"sourceName": "_DSC0171_jron1d"
+					},
+					{
+						"slug": "tetrigidae-105",
+						"sourceName": "_DSC0172_anaxf0"
+					},
+					{
+						"slug": "tetrigidae-106",
+						"sourceName": "_DSC0177_2_hsvkyd"
+					},
+					{
+						"slug": "tetrigidae-107",
+						"sourceName": "_DSC0178_kuk8n1"
+					},
+					{
+						"slug": "tetrigidae-108",
+						"sourceName": "_DSC0181_cniul7"
+					},
+					{
+						"slug": "tetrigidae-109",
+						"sourceName": "_DSC0184_2_fdvgk3"
+					},
+					{
+						"slug": "tetrigidae-110",
+						"sourceName": "_DSC0193_sdeoli"
+					},
+					{
+						"slug": "tetrigidae-111",
+						"sourceName": "_DSC0194_jq03gh"
+					},
+					{
+						"slug": "tetrigidae-112",
+						"sourceName": "_DSC0200_qilofp"
+					},
+					{
+						"slug": "tetrigidae-113",
+						"sourceName": "_DSC0214_dtuoom"
+					},
+					{
+						"slug": "tetrigidae-114",
+						"sourceName": "_DSC0214_libepz"
+					},
+					{
+						"slug": "tetrigidae-115",
+						"sourceName": "_DSC0226_2_vlh51h"
+					},
+					{
+						"slug": "tetrigidae-116",
+						"sourceName": "_DSC0227_hoexf3"
+					},
+					{
+						"slug": "tetrigidae-117",
+						"sourceName": "_DSC0250_quddw7"
+					},
+					{
+						"slug": "tetrigidae-118",
+						"sourceName": "_DSC0259_l0mfys"
+					},
+					{
+						"slug": "tetrigidae-119",
+						"sourceName": "_DSC0259_mlqmsh"
+					},
+					{
+						"slug": "tetrigidae-120",
+						"sourceName": "_DSC0260_t5bnxa"
+					},
+					{
+						"slug": "tetrigidae-121",
+						"sourceName": "_DSC0262_sranmm"
+					},
+					{
+						"slug": "tetrigidae-122",
+						"sourceName": "_DSC0273_2_ps6e5f"
+					},
+					{
+						"slug": "tetrigidae-123",
+						"sourceName": "_DSC0301_c5uape"
+					},
+					{
+						"slug": "tetrigidae-124",
+						"sourceName": "_DSC0306_pvof18"
+					},
+					{
+						"slug": "tetrigidae-125",
+						"sourceName": "_DSC0313_szlur0"
+					},
+					{
+						"slug": "tetrigidae-126",
+						"sourceName": "_DSC0530_kmd8mq"
+					},
+					{
+						"slug": "tetrigidae-127",
+						"sourceName": "_DSC0751_szazyx"
+					},
+					{
+						"slug": "tetrigidae-128",
+						"sourceName": "_DSC0754_jlg96k"
+					},
+					{
+						"slug": "tetrigidae-129",
+						"sourceName": "_DSC0933_rmp7xr"
+					},
+					{
+						"slug": "tetrigidae-130",
+						"sourceName": "_DSC0983_e2go6w"
+					},
+					{
+						"slug": "tetrigidae-131",
+						"sourceName": "1_tjxjxa"
+					},
+					{
+						"slug": "tetrigidae-132",
+						"sourceName": "2_qxthra"
+					},
+					{
+						"slug": "tetrigidae-133",
+						"sourceName": "3_q0n4yl"
+					},
+					{
+						"slug": "tetrigidae-134",
+						"sourceName": "5_e1o9ev"
+					},
+					{
+						"slug": "tetrigidae-135",
+						"sourceName": "6_ajpy08"
+					},
+					{
+						"slug": "tetrigidae-136",
+						"sourceName": "7_canyl1"
+					},
+					{
+						"slug": "tetrigidae-137",
+						"sourceName": "8_rq0yty"
+					},
+					{
+						"slug": "tetrigidae-138",
+						"sourceName": "9_qoktav"
+					},
+					{
+						"slug": "tetrigidae-139",
+						"sourceName": "10_guvxa2"
+					},
+					{
+						"slug": "tetrigidae-140",
+						"sourceName": "11_epop4v"
+					},
+					{
+						"slug": "tetrigidae-141",
+						"sourceName": "12_vk55wo"
+					},
+					{
+						"slug": "tetrigidae-142",
+						"sourceName": "13_mm0ia7"
+					},
+					{
+						"slug": "tetrigidae-143",
+						"sourceName": "14_xgapyx"
+					},
+					{
+						"slug": "tetrigidae-144",
+						"sourceName": "15_ib56fv"
+					},
+					{
+						"slug": "tetrigidae-145",
+						"sourceName": "16_fabz6d"
+					},
+					{
+						"slug": "tetrigidae-146",
+						"sourceName": "17_t2jy0x"
+					},
+					{
+						"slug": "tetrigidae-147",
+						"sourceName": "18_nqepod"
+					},
+					{
+						"slug": "tetrigidae-148",
+						"sourceName": "19_abqfce"
+					},
+					{
+						"slug": "tetrigidae-149",
+						"sourceName": "20_ti6gon"
+					},
+					{
+						"slug": "tetrigidae-150",
+						"sourceName": "21_kopvku"
+					},
+					{
+						"slug": "tetrigidae-151",
+						"sourceName": "22_ooaffv"
+					},
+					{
+						"slug": "tetrigidae-152",
+						"sourceName": "23_rtrhry"
+					},
+					{
+						"slug": "tetrigidae-153",
+						"sourceName": "24_yvnwtb"
+					},
+					{
+						"slug": "tetrigidae-154",
+						"sourceName": "25_pwfit2"
+					},
+					{
+						"slug": "tetrigidae-155",
+						"sourceName": "26_q1occh"
+					},
+					{
+						"slug": "tetrigidae-156",
+						"sourceName": "27_nwmm6x"
+					},
+					{
+						"slug": "tetrigidae-157",
+						"sourceName": "28_ahfdon"
+					},
+					{
+						"slug": "tetrigidae-158",
+						"sourceName": "29_nvg4f8"
+					},
+					{
+						"slug": "tetrigidae-159",
+						"sourceName": "30_areqwo"
+					},
+					{
+						"slug": "tetrigidae-160",
+						"sourceName": "31_gidkvf"
+					},
+					{
+						"slug": "tetrigidae-161",
+						"sourceName": "32_xov7ag"
+					},
+					{
+						"slug": "tetrigidae-162",
+						"sourceName": "33_acwxlm"
+					},
+					{
+						"slug": "tetrigidae-163",
+						"sourceName": "Tet_frf1tq"
+					},
+					{
+						"slug": "tetrigidae-164",
+						"sourceName": "Tetrigidae_sujbhq"
+					}
+				]
+			},
+			{
+				"slug": "tettigoniidae",
+				"name": "Tettigoniidae",
+				"commonName": "Katydids",
+				"title": "Tettigoniidae - Katydids",
+				"images": [
+					{
+						"slug": "tettigoniidae-1",
+						"name": "Hexacentrus",
+						"isSpec": true,
+						"sourceName": "'Hexacentrus' spec"
+					},
+					{
+						"slug": "tettigoniidae-2",
+						"name": "Phyllophora",
+						"isSpec": true,
+						"sourceName": "'Phyllophora' spec (1)"
+					},
+					{
+						"slug": "tettigoniidae-3",
+						"name": "Phyllophora",
+						"isSpec": true,
+						"sourceName": "'Phyllophora' spec (2)"
+					},
+					{
+						"slug": "tettigoniidae-4",
+						"name": "Phyllophora",
+						"isSpec": true,
+						"sourceName": "'Phyllophora' spec (3)"
+					},
+					{
+						"slug": "tettigoniidae-5",
+						"name": "Phyllophora",
+						"isSpec": true,
+						"sourceName": "'Phyllophora' spec (4)"
+					},
+					{
+						"slug": "tettigoniidae-6",
+						"name": "Phyllophora",
+						"isSpec": true,
+						"sourceName": "'Phyllophora' spec (5)"
+					},
+					{
+						"slug": "tettigoniidae-7",
+						"name": "Phyllophora",
+						"isSpec": true,
+						"sourceName": "'Phyllophora' spec (6)"
+					},
+					{
+						"slug": "tettigoniidae-8",
+						"sourceName": "_DSC0003_jx2uet"
+					},
+					{
+						"slug": "tettigoniidae-9",
+						"sourceName": "_DSC0006_ulpmwo"
+					},
+					{
+						"slug": "tettigoniidae-10",
+						"sourceName": "_DSC0016_mrqmmu"
+					},
+					{
+						"slug": "tettigoniidae-11",
+						"sourceName": "_DSC0021_gr87mf"
+					},
+					{
+						"slug": "tettigoniidae-12",
+						"sourceName": "_DSC0023-1_o0u4cx"
+					},
+					{
+						"slug": "tettigoniidae-13",
+						"sourceName": "_DSC0041_xo4jto"
+					},
+					{
+						"slug": "tettigoniidae-14",
+						"sourceName": "_DSC0042-1_a7p48s"
+					},
+					{
+						"slug": "tettigoniidae-15",
+						"sourceName": "_DSC0042_iot1al"
+					},
+					{
+						"slug": "tettigoniidae-16",
+						"sourceName": "_DSC0042_lygzx8"
+					},
+					{
+						"slug": "tettigoniidae-17",
+						"sourceName": "_DSC0042_mjxkxn"
+					},
+					{
+						"slug": "tettigoniidae-18",
+						"sourceName": "_DSC0044_2_dhvqep"
+					},
+					{
+						"slug": "tettigoniidae-19",
+						"sourceName": "_DSC0047_2_czirsy"
+					},
+					{
+						"slug": "tettigoniidae-20",
+						"sourceName": "_DSC0047_cxf2uc"
+					},
+					{
+						"slug": "tettigoniidae-21",
+						"sourceName": "_DSC0047_dhqxso"
+					},
+					{
+						"slug": "tettigoniidae-22",
+						"sourceName": "_DSC0047_fuzeqk"
+					},
+					{
+						"slug": "tettigoniidae-23",
+						"sourceName": "_DSC0054_2_zi4nj5"
+					},
+					{
+						"slug": "tettigoniidae-24",
+						"sourceName": "_DSC0056_c9opkt"
+					},
+					{
+						"slug": "tettigoniidae-25",
+						"sourceName": "_DSC0058_nrfpes"
+					},
+					{
+						"slug": "tettigoniidae-26",
+						"sourceName": "_DSC0061_5_gkhzur"
+					},
+					{
+						"slug": "tettigoniidae-27",
+						"sourceName": "_DSC0071-1_rwijsd"
+					},
+					{
+						"slug": "tettigoniidae-28",
+						"sourceName": "_DSC0071_2_khtidb"
+					},
+					{
+						"slug": "tettigoniidae-29",
+						"sourceName": "_DSC0075_stb6mn"
+					},
+					{
+						"slug": "tettigoniidae-30",
+						"sourceName": "_DSC0078_3_g4tamn"
+					},
+					{
+						"slug": "tettigoniidae-31",
+						"sourceName": "_DSC0084_2_hcpwea"
+					},
+					{
+						"slug": "tettigoniidae-32",
+						"sourceName": "_DSC0087_2_kokvyn"
+					},
+					{
+						"slug": "tettigoniidae-33",
+						"sourceName": "_DSC0087_a3unjp"
+					},
+					{
+						"slug": "tettigoniidae-34",
+						"sourceName": "_DSC0097_dhxkj6"
+					},
+					{
+						"slug": "tettigoniidae-35",
+						"sourceName": "_DSC0106_omnnqn"
+					},
+					{
+						"slug": "tettigoniidae-36",
+						"sourceName": "_DSC0111_nwfrd9"
+					},
+					{
+						"slug": "tettigoniidae-37",
+						"sourceName": "_DSC0118_fvuf90"
+					},
+					{
+						"slug": "tettigoniidae-38",
+						"sourceName": "_DSC0119_lwvprz"
+					},
+					{
+						"slug": "tettigoniidae-39",
+						"sourceName": "_DSC0125_x4kd6o"
+					},
+					{
+						"slug": "tettigoniidae-40",
+						"sourceName": "_DSC0126-1_hk9any"
+					},
+					{
+						"slug": "tettigoniidae-41",
+						"sourceName": "_DSC0126_lk0ydd"
+					},
+					{
+						"slug": "tettigoniidae-42",
+						"sourceName": "_DSC0128-2_iguhsp"
+					},
+					{
+						"slug": "tettigoniidae-43",
+						"sourceName": "_DSC0129_2_c8x0bh"
+					},
+					{
+						"slug": "tettigoniidae-44",
+						"sourceName": "_DSC0130_hadvt4"
+					},
+					{
+						"slug": "tettigoniidae-45",
+						"sourceName": "_DSC0132_jdjk5m"
+					},
+					{
+						"slug": "tettigoniidae-46",
+						"sourceName": "_DSC0142_osqdr8"
+					},
+					{
+						"slug": "tettigoniidae-47",
+						"sourceName": "_DSC0152_ejppkt"
+					},
+					{
+						"slug": "tettigoniidae-48",
+						"sourceName": "_DSC0155_2_jxhdui"
+					},
+					{
+						"slug": "tettigoniidae-49",
+						"sourceName": "_DSC0158_offhzb"
+					},
+					{
+						"slug": "tettigoniidae-50",
+						"sourceName": "_DSC0167_c12v5v"
+					},
+					{
+						"slug": "tettigoniidae-51",
+						"sourceName": "_DSC0168_vl2xcv"
+					},
+					{
+						"slug": "tettigoniidae-52",
+						"sourceName": "_DSC0183_ei32ay"
+					},
+					{
+						"slug": "tettigoniidae-53",
+						"sourceName": "_DSC0186_f1f3sp"
+					},
+					{
+						"slug": "tettigoniidae-54",
+						"sourceName": "_DSC0195_io1ag0"
+					},
+					{
+						"slug": "tettigoniidae-55",
+						"sourceName": "_DSC0197_2_abrszj"
+					},
+					{
+						"slug": "tettigoniidae-56",
+						"sourceName": "_DSC0198_2_axcvwd"
+					},
+					{
+						"slug": "tettigoniidae-57",
+						"sourceName": "_DSC0199_iw78oq"
+					},
+					{
+						"slug": "tettigoniidae-58",
+						"sourceName": "_DSC0202_2_jzewm5"
+					},
+					{
+						"slug": "tettigoniidae-59",
+						"sourceName": "_DSC0203_hmehzk"
+					},
+					{
+						"slug": "tettigoniidae-60",
+						"sourceName": "_DSC0205_2_bhit04"
+					},
+					{
+						"slug": "tettigoniidae-61",
+						"sourceName": "_DSC0205_spftxx"
+					},
+					{
+						"slug": "tettigoniidae-62",
+						"sourceName": "_DSC0207_2_lttaen"
+					},
+					{
+						"slug": "tettigoniidae-63",
+						"sourceName": "_DSC0208_sscaod"
+					},
+					{
+						"slug": "tettigoniidae-64",
+						"sourceName": "_DSC0209_mde92e"
+					},
+					{
+						"slug": "tettigoniidae-65",
+						"sourceName": "_DSC0211_ocg9nt"
+					},
+					{
+						"slug": "tettigoniidae-66",
+						"sourceName": "_DSC0212_gab1su"
+					},
+					{
+						"slug": "tettigoniidae-67",
+						"sourceName": "_DSC0247_sztgfb"
+					},
+					{
+						"slug": "tettigoniidae-68",
+						"sourceName": "_DSC0264_g9jiua"
+					},
+					{
+						"slug": "tettigoniidae-69",
+						"sourceName": "_DSC0301_m1m35d"
+					},
+					{
+						"slug": "tettigoniidae-70",
+						"sourceName": "_DSC0304-1_zva3vn"
+					},
+					{
+						"slug": "tettigoniidae-71",
+						"sourceName": "_DSC0316-1_o0o55z"
+					},
+					{
+						"slug": "tettigoniidae-72",
+						"sourceName": "_DSC0321-1_o3nsiu"
+					},
+					{
+						"slug": "tettigoniidae-73",
+						"sourceName": "_DSC0326-1_d0aaff"
+					},
+					{
+						"slug": "tettigoniidae-74",
+						"sourceName": "_DSC0414_aaudfm"
+					},
+					{
+						"slug": "tettigoniidae-75",
+						"sourceName": "_DSC0415_ca6ajm"
+					},
+					{
+						"slug": "tettigoniidae-76",
+						"sourceName": "_DSC0436_aemgxl"
+					},
+					{
+						"slug": "tettigoniidae-77",
+						"sourceName": "_DSC0447_dewzhu"
+					},
+					{
+						"slug": "tettigoniidae-78",
+						"sourceName": "_DSC0466_cf1hfs"
+					},
+					{
+						"slug": "tettigoniidae-79",
+						"sourceName": "_DSC0490_ilr0l1"
+					},
+					{
+						"slug": "tettigoniidae-80",
+						"sourceName": "_DSC0495_obyywr"
+					},
+					{
+						"slug": "tettigoniidae-81",
+						"sourceName": "_DSC0499_2_bqeeuh"
+					},
+					{
+						"slug": "tettigoniidae-82",
+						"sourceName": "_DSC0504_ldsf8o"
+					},
+					{
+						"slug": "tettigoniidae-83",
+						"sourceName": "_DSC0529_rwmjy3"
+					},
+					{
+						"slug": "tettigoniidae-84",
+						"sourceName": "_DSC0547_k1qfpo"
+					},
+					{
+						"slug": "tettigoniidae-85",
+						"sourceName": "_DSC0549_inxcuv"
+					},
+					{
+						"slug": "tettigoniidae-86",
+						"sourceName": "_DSC0625_xcvexe"
+					},
+					{
+						"slug": "tettigoniidae-87",
+						"sourceName": "_DSC0627_o2tbfq"
+					},
+					{
+						"slug": "tettigoniidae-88",
+						"sourceName": "_DSC0648_bbk101"
+					},
+					{
+						"slug": "tettigoniidae-89",
+						"sourceName": "_DSC0655_p4bijl"
+					},
+					{
+						"slug": "tettigoniidae-90",
+						"sourceName": "_DSC0673_hwsops"
+					},
+					{
+						"slug": "tettigoniidae-91",
+						"sourceName": "_DSC0698_krz1t6"
+					},
+					{
+						"slug": "tettigoniidae-92",
+						"sourceName": "_DSC0703_vlnvcn"
+					},
+					{
+						"slug": "tettigoniidae-93",
+						"sourceName": "_DSC0723_nkzliq"
+					},
+					{
+						"slug": "tettigoniidae-94",
+						"sourceName": "_DSC0735_uatzmg"
+					},
+					{
+						"slug": "tettigoniidae-95",
+						"sourceName": "1_glynff"
+					},
+					{
+						"slug": "tettigoniidae-96",
+						"sourceName": "2_puceqw"
+					},
+					{
+						"slug": "tettigoniidae-97",
+						"sourceName": "2_suqehs"
+					},
+					{
+						"slug": "tettigoniidae-98",
+						"sourceName": "3_m7vwir"
+					},
+					{
+						"slug": "tettigoniidae-99",
+						"sourceName": "4_myjphm"
+					},
+					{
+						"slug": "tettigoniidae-100",
+						"sourceName": "5_loyxbk"
+					},
+					{
+						"slug": "tettigoniidae-101",
+						"sourceName": "5_vrukp7"
+					},
+					{
+						"slug": "tettigoniidae-102",
+						"sourceName": "6_aol6gj"
+					},
+					{
+						"slug": "tettigoniidae-103",
+						"sourceName": "7_o7jnwz"
+					},
+					{
+						"slug": "tettigoniidae-104",
+						"sourceName": "8_mnnx1z"
+					},
+					{
+						"slug": "tettigoniidae-105",
+						"sourceName": "9_fb3rum"
+					},
+					{
+						"slug": "tettigoniidae-106",
+						"sourceName": "10_ezqhvc"
+					},
+					{
+						"slug": "tettigoniidae-107",
+						"sourceName": "12_stumhz"
+					},
+					{
+						"slug": "tettigoniidae-108",
+						"sourceName": "13_utsi4w"
+					},
+					{
+						"slug": "tettigoniidae-109",
+						"sourceName": "14_uimr1k"
+					},
+					{
+						"slug": "tettigoniidae-110",
+						"sourceName": "15_t47huh"
+					},
+					{
+						"slug": "tettigoniidae-111",
+						"sourceName": "16_a0jaqt"
+					},
+					{
+						"slug": "tettigoniidae-112",
+						"sourceName": "18_odf7hk"
+					},
+					{
+						"slug": "tettigoniidae-113",
+						"sourceName": "19_e5ppfi"
+					},
+					{
+						"slug": "tettigoniidae-114",
+						"sourceName": "20_w1fjgi"
+					},
+					{
+						"slug": "tettigoniidae-115",
+						"sourceName": "21_oaroqo"
+					},
+					{
+						"slug": "tettigoniidae-116",
+						"sourceName": "87_t8zyxa"
+					}
+				]
+			}
+		]
+	}
+}

@@ -3,22 +3,21 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import { data } from "@/data/diptera.json";
 import fly from "@/public/fly.png";
-import { NavName } from "@/utils/models";
 
 export const metadata: Metadata = {
-	title: "Diptera - Flies | Insects of Papua New Guinea",
-	description:
-		"Explore the diversity of fly species in Papua New Guinea, as well as their ecological roles as pollinators, decomposers, and predators.",
+	title: data.title,
+	description: data.description,
 };
 
 export default function Diptera() {
 	return (
 		<>
-			<MobileSubnav name={NavName.diptera} />
+			<MobileSubnav name={data.name} />
 			<div className="page-wrapper">
 				<article className="article-container">
-					<PageHeader text="Diptera - Flies" src={fly} altText="Fly" />
+					<PageHeader text={data.title} src={fly} altText="Fly" />
 					<section className="intro">
 						<div className="intro-text">
 							<p>
@@ -36,9 +35,9 @@ export default function Diptera() {
 								lapping.
 							</p>
 						</div>
-						<Subnav name={NavName.diptera} />
+						<Subnav name={data.name} />
 					</section>
-					<ImageGallery name={NavName.diptera} />
+					<ImageGallery name={data.name} />
 				</article>
 			</div>
 		</>

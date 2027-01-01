@@ -3,26 +3,21 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import { data } from "@/data/mantodea.json";
 import mantis from "@/public/mantis.png";
-import { NavName } from "@/utils/models";
 
 export const metadata: Metadata = {
-	title: "Mantodea - Mantises | Insects of Papua New Guinea",
-	description:
-		"Discover Papua New Guinea's Praying Mantises: Explore Mantodea, predatory insects with distinctive features, through text and an image gallery.",
+	title: data.title,
+	description: data.description,
 };
 
 export default function Mantodea() {
 	return (
 		<>
-			<MobileSubnav name={NavName.mantodea} />
+			<MobileSubnav name={data.name} />
 			<div className="page-wrapper">
 				<article className="article-container">
-					<PageHeader
-						text="Mantodea - Mantises"
-						src={mantis}
-						altText="Mantis"
-					/>
+					<PageHeader text={data.title} src={mantis} altText="Mantis" />
 					<section className="intro">
 						<div className="intro-text">
 							<p>
@@ -41,9 +36,9 @@ export default function Mantodea() {
 								behaviour and characteristic &quot;prayer-like&quot; pose.
 							</p>
 						</div>
-						<Subnav name={NavName.mantodea} />
+						<Subnav name={data.name} />
 					</section>
-					<ImageGallery name={NavName.mantodea} />
+					<ImageGallery name={data.name} />
 				</article>
 			</div>
 		</>

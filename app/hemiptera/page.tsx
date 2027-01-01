@@ -3,27 +3,21 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import { data } from "@/data/hemiptera.json";
 import bug from "@/public/bug.png";
-import { NavName } from "@/utils/models";
 
 export const metadata: Metadata = {
-	title:
-		"Hemiptera - True Bugs, Hoppers, Aphids, and Allies | Insects of Papua New Guinea",
-	description:
-		"Explore the Hemiptera species of Papua New Guinea, diverse insects with piercing-sucking mouthparts, through text and an image gallery.",
+	title: data.title,
+	description: data.description,
 };
 
 export default function Hemiptera() {
 	return (
 		<>
-			<MobileSubnav name={NavName.hemiptera} />
+			<MobileSubnav name={data.name} />
 			<div className="page-wrapper">
 				<article className="article-container">
-					<PageHeader
-						text="Hemiptera - True Bugs, Hoppers, Aphids, and Allies"
-						src={bug}
-						altText="Bug"
-					/>
+					<PageHeader text={data.title} src={bug} altText="Bug" />
 					<section className="intro">
 						<div className="intro-text">
 							<p>
@@ -45,9 +39,9 @@ export default function Hemiptera() {
 								camouflage or defensive structures.
 							</p>
 						</div>
-						<Subnav name={NavName.hemiptera} />
+						<Subnav name={data.name} />
 					</section>
-					<ImageGallery name={NavName.hemiptera} />
+					<ImageGallery name={data.name} />
 				</article>
 			</div>
 		</>

@@ -3,22 +3,21 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import { data } from "@/data/damselflies.json";
 import damselfly from "@/public/damselfly.png";
-import { NavName } from "@/utils/models";
 
 export const metadata: Metadata = {
-	title: "Damselflies | Insects of Papua New Guinea",
-	description:
-		"Explore Papua New Guinea's Damselflies: Learn about these delicate insects, their graceful flight, and their aquatic habitats through text and an image gallery.",
+	title: data.title,
+	description: data.description,
 };
 
 export default function Damselflies() {
 	return (
 		<>
-			<MobileSubnav name={NavName.damselflies} />
+			<MobileSubnav name={data.name} />
 			<div className="page-wrapper">
 				<article className="article-container">
-					<PageHeader text="Damselflies" src={damselfly} altText="Damselfly" />
+					<PageHeader text={data.title} src={damselfly} altText="Damselfly" />
 					<section className="intro">
 						<div className="intro-text">
 							<p>
@@ -38,9 +37,9 @@ export default function Damselflies() {
 								their eyes.
 							</p>
 						</div>
-						<Subnav name={NavName.damselflies} />
+						<Subnav name={data.name} />
 					</section>
-					<ImageGallery name={NavName.damselflies} />
+					<ImageGallery name={data.name} />
 				</article>
 			</div>
 		</>

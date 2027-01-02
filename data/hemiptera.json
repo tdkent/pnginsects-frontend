@@ -1,0 +1,1755 @@
+{
+	"data": {
+		"name": "Hemiptera",
+		"slug": "hemiptera",
+		"commonName": "True Bugs, Hoppers, Aphids, and Allies",
+		"title": "Hemiptera - True Bugs, Hoppers, Aphids, and Allies",
+		"description": "See photos of true bugs, hoppers and aphids (Hemiptera) from Papua New Guinea, with tips on identifying them by mouthparts, wings, body shape and colour.",
+		"families": [
+			{
+				"slug": "acanthosomatidae",
+				"name": "Acanthosomatidae",
+				"commonName": "Shield Bugs",
+				"title": "Acanthosomatidae - Shield Bugs",
+				"images": [
+					{
+						"slug": "acanthosomatidae-1",
+						"name": "Lypecramorpha",
+						"isSpec": true,
+						"sourceName": "'Lypecramorpha' spec"
+					},
+					{
+						"slug": "acanthosomatidae-2",
+						"name": "Lypecramorpha",
+						"isSpec": true,
+						"sourceName": "'Lypecramorpha' spec (2)"
+					},
+					{
+						"slug": "acanthosomatidae-3",
+						"name": "Plisthenes",
+						"isSpec": true,
+						"sourceName": "'Plisthenes' spec"
+					},
+					{
+						"slug": "acanthosomatidae-4",
+						"sourceName": "1_g5qaig"
+					},
+					{
+						"slug": "acanthosomatidae-5",
+						"sourceName": "2_fdtun8"
+					},
+					{
+						"slug": "acanthosomatidae-6",
+						"sourceName": "Axiagastini (tribe)"
+					}
+				]
+			},
+			{
+				"slug": "alydidae",
+				"name": "Alydidae",
+				"commonName": "Broad-headed Bugs",
+				"title": "Alydidae - Broad-headed Bugs",
+				"images": [
+					{
+						"slug": "alydidae-1",
+						"name": "Leptocorisa",
+						"isSpec": true,
+						"sourceName": "'Leptocorisa' spec"
+					},
+					{
+						"slug": "alydidae-2",
+						"name": "Leptocorisa",
+						"isSpec": true,
+						"sourceName": "'Leptocorisa' spec (3)"
+					},
+					{
+						"slug": "alydidae-3",
+						"name": "Leptocorisa",
+						"isSpec": true,
+						"sourceName": "'Leptocorisa' spec (4)"
+					},
+					{
+						"slug": "alydidae-4",
+						"name": "Leptocorisa",
+						"isSpec": true,
+						"sourceName": "'Leptocorisa' spec (41)"
+					},
+					{
+						"slug": "alydidae-5",
+						"name": "Leptocorisa",
+						"isSpec": true,
+						"sourceName": "'Leptocorisa' spec (42)"
+					},
+					{
+						"slug": "alydidae-6",
+						"name": "Noliphus",
+						"isSpec": true,
+						"sourceName": "'Noliphus' spec (41)"
+					},
+					{
+						"slug": "alydidae-7",
+						"name": "Riptortus",
+						"isSpec": true,
+						"sourceName": "'Riptortus' spec (41)"
+					},
+					{
+						"slug": "alydidae-8",
+						"sourceName": "_DSC0100_2_ebmtfb"
+					},
+					{
+						"slug": "alydidae-9",
+						"sourceName": "1_hpt3yl"
+					},
+					{
+						"slug": "alydidae-10",
+						"sourceName": "2_acv6t7"
+					}
+				]
+			},
+			{
+				"slug": "aphididae",
+				"name": "Aphididae",
+				"commonName": "Aphids",
+				"title": "Aphididae - Aphids",
+				"images": [
+					{
+						"slug": "aphididae-1",
+						"sourceName": "_DSC0079_nbf7uh"
+					},
+					{
+						"slug": "aphididae-2",
+						"sourceName": "_DSC0084_plhyf5"
+					},
+					{
+						"slug": "aphididae-3",
+						"sourceName": "1_mj9tzy"
+					}
+				]
+			},
+			{
+				"slug": "aphrophoridae",
+				"name": "Aphrophoridae",
+				"title": "Aphrophoridae",
+				"images": [
+					{
+						"slug": "aphrophoridae-1",
+						"sourceName": "_DSC0041_2_tisczw"
+					},
+					{
+						"slug": "aphrophoridae-2",
+						"sourceName": "5_ik3wlt"
+					},
+					{
+						"slug": "aphrophoridae-3",
+						"sourceName": "10_iezcxe"
+					}
+				]
+			},
+			{
+				"slug": "aradidae",
+				"name": "Aradidae",
+				"commonName": "Flat Bugs",
+				"title": "Aradidae - Flat Bugs",
+				"images": [
+					{
+						"slug": "aradidae-1",
+						"sourceName": "_DSC0018_qxuzht"
+					},
+					{
+						"slug": "aradidae-2",
+						"sourceName": "1_gllfbw"
+					},
+					{
+						"slug": "aradidae-3",
+						"sourceName": "1_yvcjop"
+					},
+					{
+						"slug": "aradidae-4",
+						"sourceName": "2_hujnxn"
+					},
+					{
+						"slug": "aradidae-5",
+						"sourceName": "35_qfe8uz"
+					}
+				]
+			},
+			{
+				"slug": "cercopidae",
+				"name": "Cercopidae",
+				"commonName": "Froghoppers",
+				"title": "Cercopidae - Froghoppers",
+				"images": [
+					{
+						"slug": "cercopidae-1",
+						"sourceName": "_DSC0157_3_vbrvzn"
+					},
+					{
+						"slug": "cercopidae-2",
+						"sourceName": "_DSC0190-1_3_yila8f"
+					},
+					{
+						"slug": "cercopidae-3",
+						"sourceName": "_DSC0190_2_y1xs7s"
+					},
+					{
+						"slug": "cercopidae-4",
+						"sourceName": "_DSC0214_ay4vit"
+					},
+					{
+						"slug": "cercopidae-5",
+						"sourceName": "_DSC0251-1_pwhond"
+					},
+					{
+						"slug": "cercopidae-6",
+						"sourceName": "_DSC0251_bcfwui"
+					},
+					{
+						"slug": "cercopidae-7",
+						"sourceName": "_DSC0339_smhwwg"
+					},
+					{
+						"slug": "cercopidae-8",
+						"sourceName": "_DSC0438_vvaes2"
+					},
+					{
+						"slug": "cercopidae-9",
+						"sourceName": "9_stkees"
+					},
+					{
+						"slug": "cercopidae-10",
+						"sourceName": "12_shwm9p"
+					},
+					{
+						"slug": "cercopidae-11",
+						"sourceName": "13_mareae"
+					}
+				]
+			},
+			{
+				"slug": "cicadellidae",
+				"name": "Cicadellidae",
+				"commonName": "Typical Leafhoppers",
+				"title": "Cicadellidae - Typical Leafhoppers",
+				"images": [
+					{
+						"slug": "cicadellidae-1",
+						"name": "Tartessus",
+						"isSpec": true,
+						"sourceName": "'Tartessus' spec"
+					},
+					{
+						"slug": "cicadellidae-2",
+						"sourceName": "_DSC0014_sj62xn"
+					},
+					{
+						"slug": "cicadellidae-3",
+						"sourceName": "_DSC0018_zprym5"
+					},
+					{
+						"slug": "cicadellidae-4",
+						"sourceName": "_DSC0023_2_-_Copy_vgbhfk"
+					},
+					{
+						"slug": "cicadellidae-5",
+						"sourceName": "_DSC0085_kbkszh"
+					},
+					{
+						"slug": "cicadellidae-6",
+						"sourceName": "_DSC0149_ohj4xg"
+					},
+					{
+						"slug": "cicadellidae-7",
+						"sourceName": "_DSC0178_iwqhan"
+					},
+					{
+						"slug": "cicadellidae-8",
+						"sourceName": "_DSC0179_lp0x9d"
+					},
+					{
+						"slug": "cicadellidae-9",
+						"sourceName": "_DSC0181_fgas2a"
+					},
+					{
+						"slug": "cicadellidae-10",
+						"sourceName": "_DSC0182_2_kctava"
+					},
+					{
+						"slug": "cicadellidae-11",
+						"sourceName": "_DSC0185_2_aydn3z"
+					},
+					{
+						"slug": "cicadellidae-12",
+						"sourceName": "_DSC0207_pkg0kq"
+					},
+					{
+						"slug": "cicadellidae-13",
+						"sourceName": "_DSC0382_hbgpih"
+					},
+					{
+						"slug": "cicadellidae-14",
+						"sourceName": "1_jsidag"
+					},
+					{
+						"slug": "cicadellidae-15",
+						"sourceName": "2_jcnmbe"
+					},
+					{
+						"slug": "cicadellidae-16",
+						"sourceName": "3_hqnfkx"
+					},
+					{
+						"slug": "cicadellidae-17",
+						"sourceName": "3_qu3cbj"
+					},
+					{
+						"slug": "cicadellidae-18",
+						"sourceName": "4_gqqtbz"
+					},
+					{
+						"slug": "cicadellidae-19",
+						"sourceName": "5_rhrywk"
+					},
+					{
+						"slug": "cicadellidae-20",
+						"sourceName": "6_rrp4rf"
+					},
+					{
+						"slug": "cicadellidae-21",
+						"sourceName": "7_f9yhlr"
+					},
+					{
+						"slug": "cicadellidae-22",
+						"sourceName": "7_qwygsr"
+					},
+					{
+						"slug": "cicadellidae-23",
+						"sourceName": "8_iz1big"
+					},
+					{
+						"slug": "cicadellidae-24",
+						"sourceName": "8_toqgql"
+					},
+					{
+						"slug": "cicadellidae-25",
+						"sourceName": "9_kigd1o"
+					},
+					{
+						"slug": "cicadellidae-26",
+						"sourceName": "10_kpsswk"
+					},
+					{
+						"slug": "cicadellidae-27",
+						"sourceName": "11_kc64ss"
+					},
+					{
+						"slug": "cicadellidae-28",
+						"sourceName": "12_ckfzfj"
+					},
+					{
+						"slug": "cicadellidae-29",
+						"sourceName": "12_ungc78"
+					},
+					{
+						"slug": "cicadellidae-30",
+						"sourceName": "13_gwwsk2"
+					},
+					{
+						"slug": "cicadellidae-31",
+						"sourceName": "14_lm8g3d"
+					},
+					{
+						"slug": "cicadellidae-32",
+						"sourceName": "15_e2ahsw"
+					},
+					{
+						"slug": "cicadellidae-33",
+						"sourceName": "20_lalqf0"
+					},
+					{
+						"slug": "cicadellidae-34",
+						"sourceName": "Cicadellini (tribe)"
+					}
+				]
+			},
+			{
+				"slug": "cicadidae",
+				"name": "Cicadidae",
+				"commonName": "Typical Cicadas",
+				"title": "Cicadidae - Typical Cicadas",
+				"images": [
+					{
+						"slug": "cicadidae-1",
+						"name": "Cosmopsaltria",
+						"isSpec": true,
+						"sourceName": "'Cosmopsaltria' spec"
+					},
+					{
+						"slug": "cicadidae-2",
+						"sourceName": "_DSC0093_3_shvzhl"
+					},
+					{
+						"slug": "cicadidae-3",
+						"sourceName": "_DSC0275-1_bgpq2w"
+					},
+					{
+						"slug": "cicadidae-4",
+						"sourceName": "_DSC0291_uy897f"
+					},
+					{
+						"slug": "cicadidae-5",
+						"sourceName": "_DSC0651_qzpzce"
+					},
+					{
+						"slug": "cicadidae-6",
+						"sourceName": "1_dosazw"
+					},
+					{
+						"slug": "cicadidae-7",
+						"sourceName": "4_dhcydo"
+					}
+				]
+			},
+			{
+				"slug": "cicadomorpha",
+				"name": "Cicadomorpha (Infraorder)",
+				"commonName": "Spittlebugs and Froghoppers",
+				"title": "Cicadomorpha (Infraorder) - Spittlebugs and Froghoppers",
+				"images": [
+					{
+						"slug": "cicadomorpha-1",
+						"sourceName": "_DSC0060_2_jksmkb"
+					},
+					{
+						"slug": "cicadomorpha-2",
+						"sourceName": "_DSC0114_2_csszzd"
+					},
+					{
+						"slug": "cicadomorpha-3",
+						"sourceName": "3_f97xtg"
+					},
+					{
+						"slug": "cicadomorpha-4",
+						"sourceName": "6_q9adjg"
+					},
+					{
+						"slug": "cicadomorpha-5",
+						"sourceName": "11_wh9cr9"
+					}
+				]
+			},
+			{
+				"slug": "cixiidae",
+				"name": "Cixiidae",
+				"title": "Cixiidae",
+				"images": [
+					{
+						"slug": "cixiidae-1",
+						"name": "Andes",
+						"isSpec": true,
+						"sourceName": "'Andes' spec"
+					},
+					{
+						"slug": "cixiidae-2",
+						"sourceName": "5_qji3gj"
+					},
+					{
+						"slug": "cixiidae-3",
+						"sourceName": "Cixiidae_y2dzv5"
+					}
+				]
+			},
+			{
+				"slug": "colobathristidae",
+				"name": "Colobathristidae",
+				"title": "Colobathristidae",
+				"images": [
+					{
+						"slug": "colobathristidae-1",
+						"sourceName": "_DSC0228_qmn7yf"
+					},
+					{
+						"slug": "colobathristidae-2",
+						"sourceName": "1_uvxurw"
+					}
+				]
+			},
+			{
+				"slug": "coreidae",
+				"name": "Coreidae",
+				"commonName": "Leaf-footed Bugs",
+				"title": "Coreidae - Leaf-footed Bugs",
+				"images": [
+					{
+						"slug": "coreidae-1",
+						"name": "Cletomorpha",
+						"isSpec": true,
+						"sourceName": "'Cletomorpha' spec"
+					},
+					{
+						"slug": "coreidae-2",
+						"name": "Priocnemicoris",
+						"isSpec": true,
+						"sourceName": "'Priocnemicoris' spec (31)"
+					},
+					{
+						"slug": "coreidae-3",
+						"name": "Pternistria",
+						"isSpec": true,
+						"sourceName": "'Pternistria' spec (2)"
+					},
+					{
+						"slug": "coreidae-4",
+						"name": "Pternistria",
+						"isSpec": true,
+						"sourceName": "'Pternistria' spec (3)"
+					},
+					{
+						"slug": "coreidae-5",
+						"name": "Pternistria",
+						"isSpec": true,
+						"sourceName": "'Pternistria' spec (4)"
+					},
+					{
+						"slug": "coreidae-6",
+						"name": "Pternistria",
+						"isSpec": true,
+						"sourceName": "'Pternistria' spec (5)"
+					},
+					{
+						"slug": "coreidae-7",
+						"name": "Pternistria",
+						"isSpec": true,
+						"sourceName": "'Pternistria' spec (9)"
+					},
+					{
+						"slug": "coreidae-8",
+						"name": "Pternistria",
+						"isSpec": true,
+						"sourceName": "'Pternistria' spec (41)"
+					},
+					{
+						"slug": "coreidae-9",
+						"name": "Pternistria",
+						"isSpec": true,
+						"sourceName": "'Pternistria' spec (42)"
+					},
+					{
+						"slug": "coreidae-10",
+						"name": "Pternistria",
+						"isSpec": true,
+						"sourceName": "'Pternistria' spec (43)"
+					},
+					{
+						"slug": "coreidae-11",
+						"name": "Pternistria",
+						"isSpec": true,
+						"sourceName": "'Pternistria' spec (45)"
+					},
+					{
+						"slug": "coreidae-12",
+						"name": "Pternistria",
+						"isSpec": true,
+						"sourceName": "'Pternistria' spec (69)"
+					},
+					{
+						"slug": "coreidae-13",
+						"sourceName": "_DSC0090_yngy5s"
+					},
+					{
+						"slug": "coreidae-14",
+						"sourceName": "_DSC0217_yjysr7"
+					},
+					{
+						"slug": "coreidae-15",
+						"sourceName": "_DSC0239_llmbql"
+					},
+					{
+						"slug": "coreidae-16",
+						"sourceName": "_DSC0390_yi4ss9"
+					},
+					{
+						"slug": "coreidae-17",
+						"sourceName": "_DSC0589_ddaj0r"
+					},
+					{
+						"slug": "coreidae-18",
+						"sourceName": "_DSC0683_jiwqmp"
+					},
+					{
+						"slug": "coreidae-19",
+						"sourceName": "_DSC0851_2_aysjke"
+					},
+					{
+						"slug": "coreidae-20",
+						"sourceName": "1_gdx5w0_qwezyz"
+					},
+					{
+						"slug": "coreidae-21",
+						"sourceName": "1_nagdsm_vrhhii"
+					},
+					{
+						"slug": "coreidae-22",
+						"sourceName": "1_xknoop"
+					},
+					{
+						"slug": "coreidae-23",
+						"sourceName": "2_h3tzlf_shekwh"
+					},
+					{
+						"slug": "coreidae-24",
+						"sourceName": "2_hmvpgm"
+					},
+					{
+						"slug": "coreidae-25",
+						"sourceName": "2_no4pgo_ewfuxj"
+					},
+					{
+						"slug": "coreidae-26",
+						"sourceName": "3_edozor"
+					},
+					{
+						"slug": "coreidae-27",
+						"sourceName": "3_hlvdjx"
+					},
+					{
+						"slug": "coreidae-28",
+						"sourceName": "4_n7i31f_m2midi"
+					},
+					{
+						"slug": "coreidae-29",
+						"sourceName": "4_ydfulr"
+					},
+					{
+						"slug": "coreidae-30",
+						"sourceName": "5_q60rx9_zqrtec"
+					},
+					{
+						"slug": "coreidae-31",
+						"sourceName": "Clavigrallini (tribe)"
+					},
+					{
+						"slug": "coreidae-32",
+						"sourceName": "Cloresmini_tribe_duxd0p"
+					},
+					{
+						"slug": "coreidae-33",
+						"sourceName": "Coreinae_subfamily_xgvzff"
+					},
+					{
+						"slug": "coreidae-34",
+						"sourceName": "Mictini (tribe)"
+					},
+					{
+						"slug": "coreidae-35",
+						"sourceName": "Mictini (tribe) (2)"
+					}
+				]
+			},
+			{
+				"slug": "derbidae",
+				"name": "Derbidae",
+				"title": "Derbidae",
+				"images": [
+					{
+						"slug": "derbidae-1",
+						"name": "Rhotana",
+						"isSpec": true,
+						"sourceName": "'Rhotana' spec"
+					},
+					{
+						"slug": "derbidae-2",
+						"name": "Rhotana",
+						"isSpec": true,
+						"sourceName": "'Rhotana' spec (69)"
+					},
+					{
+						"slug": "derbidae-3",
+						"name": "Rhotana",
+						"isSpec": true,
+						"sourceName": "'Rhotana' spec (98)"
+					},
+					{
+						"slug": "derbidae-4",
+						"name": "Saccharodite",
+						"isSpec": true,
+						"sourceName": "'Saccharodite' spec"
+					},
+					{
+						"slug": "derbidae-5",
+						"sourceName": "_DSC0022_kemnij"
+					},
+					{
+						"slug": "derbidae-6",
+						"sourceName": "_DSC0023_hxtq90"
+					},
+					{
+						"slug": "derbidae-7",
+						"sourceName": "_DSC0072_-_Copy_tsuh2e"
+					},
+					{
+						"slug": "derbidae-8",
+						"sourceName": "_DSC0088_2_qsncxf"
+					},
+					{
+						"slug": "derbidae-9",
+						"sourceName": "1_sgvpl0"
+					},
+					{
+						"slug": "derbidae-10",
+						"sourceName": "2_ozdknp"
+					},
+					{
+						"slug": "derbidae-11",
+						"sourceName": "16_ak7ytl"
+					}
+				]
+			},
+			{
+				"slug": "dictyopharidae",
+				"name": "Dictyopharidae",
+				"title": "Dictyopharidae",
+				"images": [
+					{
+						"slug": "dictyopharidae-1",
+						"name": "Arjuna scriba",
+						"sourceName": "'Arjuna' 'scriba' (2)"
+					},
+					{
+						"slug": "dictyopharidae-2",
+						"name": "Arjuna scriba",
+						"sourceName": "'Arjuna' 'scriba' (3)"
+					},
+					{
+						"slug": "dictyopharidae-3",
+						"name": "Arjuna scriba",
+						"sourceName": "'Arjuna' 'scriba' (4)"
+					},
+					{
+						"slug": "dictyopharidae-4",
+						"name": "Arjuna scriba",
+						"sourceName": "'Arjuna' 'scriba' (6)"
+					},
+					{
+						"slug": "dictyopharidae-5",
+						"name": "Arjuna scriba",
+						"sourceName": "'Arjuna' 'scriba' (8)"
+					},
+					{
+						"slug": "dictyopharidae-6",
+						"name": "Arjuna scriba",
+						"sourceName": "'Arjuna' 'scriba' (87)"
+					},
+					{
+						"slug": "dictyopharidae-7",
+						"name": "Arjuna scriba",
+						"sourceName": "'Arjuna' 'scriba' (91)"
+					},
+					{
+						"slug": "dictyopharidae-8",
+						"sourceName": "2_ofdsth"
+					},
+					{
+						"slug": "dictyopharidae-9",
+						"sourceName": "4_b8xub7"
+					},
+					{
+						"slug": "dictyopharidae-10",
+						"sourceName": "5_oeq3qf"
+					},
+					{
+						"slug": "dictyopharidae-11",
+						"sourceName": "7_bnht2z"
+					}
+				]
+			},
+			{
+				"slug": "dinidoridae",
+				"name": "Dinidoridae",
+				"title": "Dinidoridae",
+				"images": [
+					{
+						"slug": "dinidoridae-1",
+						"name": "Megymenum",
+						"isSpec": true,
+						"sourceName": "'Megymenum' spec"
+					},
+					{
+						"slug": "dinidoridae-2",
+						"name": "Megymenum",
+						"isSpec": true,
+						"sourceName": "'Megymenum' spec (31)"
+					},
+					{
+						"slug": "dinidoridae-3",
+						"name": "Megymenum",
+						"isSpec": true,
+						"sourceName": "'Megymenum' spec (32)"
+					},
+					{
+						"slug": "dinidoridae-4",
+						"name": "Megymenum",
+						"isSpec": true,
+						"sourceName": "'Megymenum' spec (33)"
+					},
+					{
+						"slug": "dinidoridae-5",
+						"name": "Megymenum",
+						"isSpec": true,
+						"sourceName": "'Megymenum' spec (35)"
+					}
+				]
+			},
+			{
+				"slug": "family-unknown",
+				"name": "Family Unknown",
+				"title": "Family Unknown",
+				"images": [
+					{
+						"slug": "family-unknown-1",
+						"sourceName": "_DSC0030_ehdawu"
+					},
+					{
+						"slug": "family-unknown-2",
+						"sourceName": "_DSC0035_mbvy4a"
+					},
+					{
+						"slug": "family-unknown-3",
+						"sourceName": "_DSC0043_nw1sdi"
+					},
+					{
+						"slug": "family-unknown-4",
+						"sourceName": "_DSC0099_ow4ybl"
+					},
+					{
+						"slug": "family-unknown-5",
+						"sourceName": "2_fyagsg"
+					},
+					{
+						"slug": "family-unknown-6",
+						"sourceName": "2_zyohjy"
+					},
+					{
+						"slug": "family-unknown-7",
+						"sourceName": "3_ushosp"
+					}
+				]
+			},
+			{
+				"slug": "flatidae",
+				"name": "Flatidae",
+				"title": "Flatidae",
+				"images": [
+					{
+						"slug": "flatidae-1",
+						"name": "Colgar surrectum",
+						"sourceName": "'Colgar' 'surrectum'"
+					},
+					{
+						"slug": "flatidae-2",
+						"name": "Colgar",
+						"isSpec": true,
+						"sourceName": "'Colgar' spec"
+					},
+					{
+						"slug": "flatidae-3",
+						"name": "Colgar",
+						"isSpec": true,
+						"sourceName": "'Colgar' spec (2)"
+					},
+					{
+						"slug": "flatidae-4",
+						"name": "Neodaksha quadriguttatta",
+						"sourceName": "'Neodaksha' 'quadriguttatta'"
+					},
+					{
+						"slug": "flatidae-5",
+						"name": "Taparella amata",
+						"sourceName": "'Taparella' 'amata'"
+					},
+					{
+						"slug": "flatidae-6",
+						"sourceName": "_DSC0131_zgxkdo"
+					},
+					{
+						"slug": "flatidae-7",
+						"sourceName": "_DSC0197_www5z8"
+					},
+					{
+						"slug": "flatidae-8",
+						"sourceName": "_DSC0402_accjas"
+					},
+					{
+						"slug": "flatidae-9",
+						"sourceName": "_DSC0851_kpsyix"
+					},
+					{
+						"slug": "flatidae-10",
+						"sourceName": "1_hbf8j4"
+					}
+				]
+			},
+			{
+				"slug": "fulgoridae",
+				"name": "Fulgoridae",
+				"commonName": "Lanternflies",
+				"title": "Fulgoridae - Lanternflies",
+				"images": [
+					{
+						"slug": "fulgoridae-1",
+						"name": "Neolieftinckana",
+						"isSpec": true,
+						"sourceName": "'Neolieftinckana' spec"
+					},
+					{
+						"slug": "fulgoridae-2",
+						"name": "Neolieftinckana",
+						"isSpec": true,
+						"sourceName": "'Neolieftinckana' spec (2)"
+					},
+					{
+						"slug": "fulgoridae-3",
+						"name": "Neolieftinckana",
+						"isSpec": true,
+						"sourceName": "'Neolieftinckana' spec (8)"
+					},
+					{
+						"slug": "fulgoridae-4",
+						"sourceName": "_DSC0030_2_sglrka"
+					},
+					{
+						"slug": "fulgoridae-5",
+						"sourceName": "_DSC0036_lrfhe3"
+					},
+					{
+						"slug": "fulgoridae-6",
+						"sourceName": "_DSC0219_yp13bu"
+					},
+					{
+						"slug": "fulgoridae-7",
+						"sourceName": "1_aptn09"
+					},
+					{
+						"slug": "fulgoridae-8",
+						"sourceName": "lant_moqiol"
+					}
+				]
+			},
+			{
+				"slug": "gelastocoridae",
+				"name": "Gelastocoridae",
+				"commonName": "Toad Bugs",
+				"title": "Gelastocoridae - Toad Bugs",
+				"images": [
+					{
+						"slug": "gelastocoridae-1",
+						"name": "Nerthra",
+						"isSpec": true,
+						"sourceName": "'Nerthra' spec"
+					},
+					{
+						"slug": "gelastocoridae-2",
+						"sourceName": "_DSC0198_dpeevc"
+					}
+				]
+			},
+			{
+				"slug": "gerridae",
+				"name": "Gerridae",
+				"commonName": "Pond Skaters",
+				"title": "Gerridae - Pond Skaters",
+				"images": [
+					{
+						"slug": "gerridae-1",
+						"name": "Limnometra",
+						"isSpec": true,
+						"sourceName": "'Limnometra' spec"
+					},
+					{
+						"slug": "gerridae-2",
+						"name": "Limnometra",
+						"isSpec": true,
+						"sourceName": "'Limnometra' spec (2)"
+					},
+					{
+						"slug": "gerridae-3",
+						"name": "Limnometra",
+						"isSpec": true,
+						"sourceName": "'Limnometra' spec (41)"
+					},
+					{
+						"slug": "gerridae-4",
+						"name": "Ptilomera",
+						"isSpec": true,
+						"sourceName": "'Ptilomera' spec (2)"
+					},
+					{
+						"slug": "gerridae-5",
+						"name": "Ptilomera",
+						"isSpec": true,
+						"sourceName": "'Ptilomera' spec (3)"
+					},
+					{
+						"slug": "gerridae-6",
+						"name": "Ptilomera",
+						"isSpec": true,
+						"sourceName": "'Ptilomera' spec (91)"
+					},
+					{
+						"slug": "gerridae-7",
+						"sourceName": "_DSC0091_vvhozy"
+					},
+					{
+						"slug": "gerridae-8",
+						"sourceName": "_DSC0098_jx9qfx"
+					},
+					{
+						"slug": "gerridae-9",
+						"sourceName": "_DSC0112_odj10s"
+					},
+					{
+						"slug": "gerridae-10",
+						"sourceName": "_DSC0133_bbtzfw"
+					}
+				]
+			},
+			{
+				"slug": "heterogastridae",
+				"name": "Heterogastridae",
+				"title": "Heterogastridae",
+				"images": [
+					{
+						"slug": "heterogastridae-1",
+						"sourceName": "_DSC0051_pncm7f"
+					}
+				]
+			},
+			{
+				"slug": "hopper-nymphs",
+				"name": "Hopper Nymphs",
+				"title": "Hopper Nymphs",
+				"images": [
+					{
+						"slug": "hopper-nymphs-1",
+						"sourceName": "1_irzwkq"
+					},
+					{
+						"slug": "hopper-nymphs-2",
+						"sourceName": "2_n3doaf"
+					},
+					{
+						"slug": "hopper-nymphs-3",
+						"sourceName": "3_go4obo"
+					},
+					{
+						"slug": "hopper-nymphs-4",
+						"sourceName": "4_ozsdoi"
+					},
+					{
+						"slug": "hopper-nymphs-5",
+						"sourceName": "5_ks9lxk"
+					},
+					{
+						"slug": "hopper-nymphs-6",
+						"sourceName": "6_rnwpcs"
+					},
+					{
+						"slug": "hopper-nymphs-7",
+						"sourceName": "7_ts9vfd"
+					},
+					{
+						"slug": "hopper-nymphs-8",
+						"sourceName": "8_g6w3xv"
+					},
+					{
+						"slug": "hopper-nymphs-9",
+						"sourceName": "9_nlbpsa"
+					}
+				]
+			},
+			{
+				"slug": "largidae",
+				"name": "Largidae",
+				"commonName": "Bordered Plant Bugs",
+				"title": "Largidae - Bordered Plant Bugs",
+				"images": [
+					{
+						"slug": "largidae-1",
+						"name": "Delacampius",
+						"isSpec": true,
+						"sourceName": "'Delacampius' spec"
+					},
+					{
+						"slug": "largidae-2",
+						"sourceName": "1_kscotj"
+					},
+					{
+						"slug": "largidae-3",
+						"sourceName": "2_omqv12"
+					},
+					{
+						"slug": "largidae-4",
+						"sourceName": "3_ozhamp"
+					},
+					{
+						"slug": "largidae-5",
+						"sourceName": "Largidae_equfcp"
+					}
+				]
+			},
+			{
+				"slug": "lophopidae",
+				"name": "Lophopidae",
+				"title": "Lophopidae",
+				"images": [
+					{
+						"slug": "lophopidae-1",
+						"name": "Lophops fusca",
+						"sourceName": "'Lophops' 'fusca'"
+					}
+				]
+			},
+			{
+				"slug": "lygaeidae",
+				"name": "Lygaeidae",
+				"commonName": "Seed Bugs",
+				"title": "Lygaeidae - Seed Bugs",
+				"images": [
+					{
+						"slug": "lygaeidae-1",
+						"name": "Astacops",
+						"isSpec": true,
+						"sourceName": "'Astacops' spec"
+					},
+					{
+						"slug": "lygaeidae-2",
+						"name": "Graptostethus",
+						"isSpec": true,
+						"sourceName": "'Graptostethus' spec"
+					},
+					{
+						"slug": "lygaeidae-3",
+						"sourceName": "_DSC0071_ktlrzi"
+					},
+					{
+						"slug": "lygaeidae-4",
+						"sourceName": "'Thunbergia' spec (31)"
+					}
+				]
+			},
+			{
+				"slug": "meenoplidae",
+				"name": "Meenoplidae",
+				"title": "Meenoplidae",
+				"images": [
+					{
+						"slug": "meenoplidae-1",
+						"name": "Nisia",
+						"isSpec": true,
+						"sourceName": "'Nisia' spec"
+					},
+					{
+						"slug": "meenoplidae-2",
+						"name": "Nisia",
+						"isSpec": true,
+						"sourceName": "'Nisia' spec (2)"
+					},
+					{
+						"slug": "meenoplidae-3",
+						"name": "Nisia",
+						"isSpec": true,
+						"sourceName": "'Nisia' spec (41)"
+					},
+					{
+						"slug": "meenoplidae-4",
+						"name": "Nisia",
+						"isSpec": true,
+						"sourceName": "'Nisia' spec (42)"
+					},
+					{
+						"slug": "meenoplidae-5",
+						"sourceName": "_DSC0352_qyf1qy"
+					}
+				]
+			},
+			{
+				"slug": "membracidae",
+				"name": "Membracidae",
+				"title": "Membracidae",
+				"images": [
+					{
+						"slug": "membracidae-1",
+						"sourceName": "19_zmmbrk"
+					}
+				]
+			},
+			{
+				"slug": "miridae",
+				"name": "Miridae",
+				"commonName": "Plant Bugs",
+				"title": "Miridae - Plant Bugs",
+				"images": [
+					{
+						"slug": "miridae-1",
+						"name": "Prodromus",
+						"isSpec": true,
+						"sourceName": "'Prodromus' spec (2)"
+					},
+					{
+						"slug": "miridae-2",
+						"name": "Prodromus",
+						"isSpec": true,
+						"sourceName": "'Prodromus' spec (3)"
+					},
+					{
+						"slug": "miridae-3",
+						"sourceName": "_DSC0022_wfk5oj"
+					},
+					{
+						"slug": "miridae-4",
+						"sourceName": "_DSC0038_rmkofh"
+					},
+					{
+						"slug": "miridae-5",
+						"sourceName": "_DSC0134_w5aksc"
+					},
+					{
+						"slug": "miridae-6",
+						"sourceName": "Miridae_srgppa"
+					}
+				]
+			},
+			{
+				"slug": "nabidae",
+				"name": "Nabidae",
+				"commonName": "Damsel Bugs",
+				"title": "Nabidae - Damsel Bugs",
+				"images": [
+					{
+						"slug": "nabidae-1",
+						"sourceName": "_DSC0102_xghg9t"
+					}
+				]
+			},
+			{
+				"slug": "nogodinidae",
+				"name": "Nogodinidae",
+				"title": "Nogodinidae",
+				"images": [
+					{
+						"slug": "nogodinidae-1",
+						"name": "Lollius",
+						"isSpec": true,
+						"sourceName": "'Lollius' spec"
+					}
+				]
+			},
+			{
+				"slug": "nymphs",
+				"name": "Nymphs",
+				"title": "Nymphs",
+				"images": [
+					{
+						"slug": "nymphs-1",
+						"sourceName": "_DSC0036_2_cfb7gz"
+					},
+					{
+						"slug": "nymphs-2",
+						"sourceName": "_DSC0119_2_pvnwyv"
+					},
+					{
+						"slug": "nymphs-3",
+						"sourceName": "_DSC0161_2_ftkfmf"
+					},
+					{
+						"slug": "nymphs-4",
+						"sourceName": "_DSC0161_sxp30d"
+					},
+					{
+						"slug": "nymphs-5",
+						"sourceName": "_DSC0170-1_oilke6"
+					},
+					{
+						"slug": "nymphs-6",
+						"sourceName": "_DSC0170_ayv8my"
+					},
+					{
+						"slug": "nymphs-7",
+						"sourceName": "_DSC0173_ioaui4"
+					},
+					{
+						"slug": "nymphs-8",
+						"sourceName": "_DSC0180_fkltmv"
+					},
+					{
+						"slug": "nymphs-9",
+						"sourceName": "_DSC0182_t6tfcb"
+					},
+					{
+						"slug": "nymphs-10",
+						"sourceName": "_DSC0189_p1l7vz"
+					},
+					{
+						"slug": "nymphs-11",
+						"sourceName": "_DSC0393_tug1bf"
+					}
+				]
+			},
+			{
+				"slug": "pentatomidae",
+				"name": "Pentatomidae",
+				"commonName": "Stink Bugs",
+				"title": "Pentatomidae - Stink Bugs",
+				"images": [
+					{
+						"slug": "pentatomidae-1",
+						"name": "Agapophyta",
+						"isSpec": true,
+						"sourceName": "'Agapophyta' spec"
+					},
+					{
+						"slug": "pentatomidae-2",
+						"name": "Glaucias",
+						"isSpec": true,
+						"sourceName": "'Glaucias' spec"
+					},
+					{
+						"slug": "pentatomidae-3",
+						"name": "Glaucias",
+						"isSpec": true,
+						"sourceName": "'Glaucias' spec (31)"
+					},
+					{
+						"slug": "pentatomidae-4",
+						"name": "Plautia",
+						"isSpec": true,
+						"sourceName": "'Plautia' spec"
+					},
+					{
+						"slug": "pentatomidae-5",
+						"sourceName": "_DSC0037_uohpx0"
+					},
+					{
+						"slug": "pentatomidae-6",
+						"sourceName": "2_hxm2z3"
+					},
+					{
+						"slug": "pentatomidae-7",
+						"sourceName": "Antestiini_tribe_nqpq17"
+					},
+					{
+						"slug": "pentatomidae-8",
+						"sourceName": "Menidini (tribe)"
+					},
+					{
+						"slug": "pentatomidae-9",
+						"sourceName": "Menidini (tribe) (2)"
+					},
+					{
+						"slug": "pentatomidae-10",
+						"sourceName": "Menidini (tribe) (3)"
+					},
+					{
+						"slug": "pentatomidae-11",
+						"sourceName": "Menidini (tribe) (65)"
+					}
+				]
+			},
+			{
+				"slug": "plataspidae",
+				"name": "Plataspidae",
+				"commonName": "Pill Bugs",
+				"title": "Plataspidae - Pill Bugs",
+				"images": [
+					{
+						"slug": "plataspidae-1",
+						"sourceName": "_DSC0034_2_mljnig"
+					}
+				]
+			},
+			{
+				"slug": "pyrrhocoridae",
+				"name": "Pyrrhocoridae",
+				"commonName": "Red Bugs",
+				"title": "Pyrrhocoridae - Red Bugs",
+				"images": [
+					{
+						"slug": "pyrrhocoridae-1",
+						"name": "Dindymus",
+						"isSpec": true,
+						"sourceName": "'Dindymus' spec (31)"
+					},
+					{
+						"slug": "pyrrhocoridae-2",
+						"name": "Dindymus",
+						"isSpec": true,
+						"sourceName": "'Dindymus' spec (32)"
+					},
+					{
+						"slug": "pyrrhocoridae-3",
+						"name": "Dindymus",
+						"isSpec": true,
+						"sourceName": "'Dindymus' spec (33)"
+					},
+					{
+						"slug": "pyrrhocoridae-4",
+						"name": "Dindymus",
+						"isSpec": true,
+						"sourceName": "'Dindymus' spec (35)"
+					},
+					{
+						"slug": "pyrrhocoridae-5",
+						"name": "Dysdercus fuscomaculatus",
+						"sourceName": "'Dysdercus' 'fuscomaculatus'"
+					},
+					{
+						"slug": "pyrrhocoridae-6",
+						"name": "Paraectatops ruficosta",
+						"sourceName": "'Paraectatops' 'ruficosta'"
+					},
+					{
+						"slug": "pyrrhocoridae-7",
+						"sourceName": "6_ayzmrh"
+					},
+					{
+						"slug": "pyrrhocoridae-8",
+						"sourceName": "41_i5347h"
+					}
+				]
+			},
+			{
+				"slug": "reduviidae",
+				"name": "Reduviidae",
+				"commonName": "Assassin Bugs",
+				"title": "Reduviidae - Assassin Bugs",
+				"images": [
+					{
+						"slug": "reduviidae-1",
+						"name": "Euagoras",
+						"isSpec": true,
+						"sourceName": "'Euagoras' spec (41)"
+					},
+					{
+						"slug": "reduviidae-2",
+						"sourceName": "_DSC0015_2_ayhwdy"
+					},
+					{
+						"slug": "reduviidae-3",
+						"sourceName": "_DSC0018_2_o9dyro"
+					},
+					{
+						"slug": "reduviidae-4",
+						"sourceName": "_DSC0076_2_il2vqi"
+					},
+					{
+						"slug": "reduviidae-5",
+						"sourceName": "_DSC0096_rj7ihr"
+					},
+					{
+						"slug": "reduviidae-6",
+						"sourceName": "_DSC0099_2_ttnwrk"
+					},
+					{
+						"slug": "reduviidae-7",
+						"sourceName": "_DSC0101_b9eqil"
+					},
+					{
+						"slug": "reduviidae-8",
+						"sourceName": "_DSC0138_ebav3l"
+					},
+					{
+						"slug": "reduviidae-9",
+						"sourceName": "_DSC0140_2_eja3hq"
+					},
+					{
+						"slug": "reduviidae-10",
+						"sourceName": "_DSC0155_etqxdh"
+					},
+					{
+						"slug": "reduviidae-11",
+						"sourceName": "_DSC0663_gkwsyf"
+					},
+					{
+						"slug": "reduviidae-12",
+						"sourceName": "_DSC0667_kcimmm"
+					},
+					{
+						"slug": "reduviidae-13",
+						"sourceName": "_DSC0675_asvunz"
+					},
+					{
+						"slug": "reduviidae-14",
+						"sourceName": "_DSC0678_kmcbiv"
+					},
+					{
+						"slug": "reduviidae-15",
+						"sourceName": "1_nvu0rm"
+					},
+					{
+						"slug": "reduviidae-16",
+						"sourceName": "2_ywfoea"
+					},
+					{
+						"slug": "reduviidae-17",
+						"sourceName": "Harpactorini (tribe)"
+					},
+					{
+						"slug": "reduviidae-18",
+						"sourceName": "Harpactorini (tribe) (3)"
+					},
+					{
+						"slug": "reduviidae-19",
+						"sourceName": "Harpactorini (tribe) (4)"
+					},
+					{
+						"slug": "reduviidae-20",
+						"sourceName": "Harpactorini (tribe) (5)"
+					},
+					{
+						"slug": "reduviidae-21",
+						"sourceName": "Harpactorini (tribe) (68)"
+					},
+					{
+						"slug": "reduviidae-22",
+						"sourceName": "Harpactorini (tribe) (69)"
+					},
+					{
+						"slug": "reduviidae-23",
+						"sourceName": "Harpactorini_2_eheirp"
+					},
+					{
+						"slug": "reduviidae-24",
+						"sourceName": "Harpactorini_pfuwfb"
+					}
+				]
+			},
+			{
+				"slug": "rhyparochromidae",
+				"name": "Rhyparochromidae",
+				"commonName": "Dirt-colored Seed Bugs",
+				"title": "Rhyparochromidae - Dirt-colored Seed Bugs",
+				"images": [
+					{
+						"slug": "rhyparochromidae-1",
+						"name": "Pactye ciconia",
+						"sourceName": "'Pactye' 'ciconia'"
+					},
+					{
+						"slug": "rhyparochromidae-2",
+						"sourceName": "_DSC0014_ircks7"
+					}
+				]
+			},
+			{
+				"slug": "ricaniidae",
+				"name": "Ricaniidae",
+				"title": "Ricaniidae",
+				"images": [
+					{
+						"slug": "ricaniidae-1",
+						"name": "Euricania discigutta",
+						"sourceName": "'Euricania' 'discigutta'"
+					},
+					{
+						"slug": "ricaniidae-2",
+						"name": "Euricania discigutta",
+						"sourceName": "'Euricania' 'discigutta' (31)"
+					},
+					{
+						"slug": "ricaniidae-3",
+						"name": "Euricania discigutta",
+						"sourceName": "'Euricania' 'discigutta' (32)"
+					},
+					{
+						"slug": "ricaniidae-4",
+						"name": "Euricania discigutta",
+						"sourceName": "'Euricania' 'discigutta' (39)"
+					},
+					{
+						"slug": "ricaniidae-5",
+						"name": "Euricania splendida",
+						"sourceName": "'Euricania' 'splendida'"
+					},
+					{
+						"slug": "ricaniidae-6",
+						"name": "Euricania splendida",
+						"sourceName": "'Euricania' 'splendida' (2)"
+					},
+					{
+						"slug": "ricaniidae-7",
+						"name": "Euricania",
+						"isSpec": true,
+						"sourceName": "'Euricania' (spec)"
+					},
+					{
+						"slug": "ricaniidae-8",
+						"name": "Euricania",
+						"isSpec": true,
+						"sourceName": "'Euricania' spec"
+					},
+					{
+						"slug": "ricaniidae-9",
+						"name": "Euricania",
+						"isSpec": true,
+						"sourceName": "'Euricania' spec (2)"
+					},
+					{
+						"slug": "ricaniidae-10",
+						"name": "Euricania",
+						"isSpec": true,
+						"sourceName": "'Euricania' spec (3)"
+					},
+					{
+						"slug": "ricaniidae-11",
+						"name": "Ricanula",
+						"isSpec": true,
+						"sourceName": "'Ricanula' (spec) (5)"
+					},
+					{
+						"slug": "ricaniidae-12",
+						"name": "Ricanula",
+						"isSpec": true,
+						"sourceName": "'Ricanula' (spec) (6)"
+					},
+					{
+						"slug": "ricaniidae-13",
+						"sourceName": "_DSC0023_-_Copy_wfq179"
+					},
+					{
+						"slug": "ricaniidae-14",
+						"sourceName": "_DSC0044_rx8afh"
+					},
+					{
+						"slug": "ricaniidae-15",
+						"sourceName": "_DSC0054_3_-_Copy_ntd5ny"
+					},
+					{
+						"slug": "ricaniidae-16",
+						"sourceName": "_DSC0064_qz63fx"
+					},
+					{
+						"slug": "ricaniidae-17",
+						"sourceName": "_DSC0087_3_wteqdc"
+					},
+					{
+						"slug": "ricaniidae-18",
+						"sourceName": "_DSC0094_mdsdmv"
+					},
+					{
+						"slug": "ricaniidae-19",
+						"sourceName": "_DSC0128_zuutgk"
+					},
+					{
+						"slug": "ricaniidae-20",
+						"sourceName": "_DSC0519_ivclyx"
+					},
+					{
+						"slug": "ricaniidae-21",
+						"sourceName": "_DSC0542-1_zah41o"
+					},
+					{
+						"slug": "ricaniidae-22",
+						"sourceName": "_DSC0545_yyicnj"
+					},
+					{
+						"slug": "ricaniidae-23",
+						"sourceName": "4_io7dkl_gbvdbl"
+					},
+					{
+						"slug": "ricaniidae-24",
+						"sourceName": "4_ycpx8g_ym9gp2"
+					},
+					{
+						"slug": "ricaniidae-25",
+						"sourceName": "5_blzahn_q6srsm"
+					},
+					{
+						"slug": "ricaniidae-26",
+						"sourceName": "6_wj8qcu_zc7psf"
+					},
+					{
+						"slug": "ricaniidae-27",
+						"sourceName": "9_elvrye_ghwbti"
+					},
+					{
+						"slug": "ricaniidae-28",
+						"sourceName": "10_eq010c"
+					},
+					{
+						"slug": "ricaniidae-29",
+						"sourceName": "13_cuxcga_tsum8s"
+					},
+					{
+						"slug": "ricaniidae-30",
+						"sourceName": "14_fol02s_qj3vao"
+					},
+					{
+						"slug": "ricaniidae-31",
+						"sourceName": "18_ullug3"
+					},
+					{
+						"slug": "ricaniidae-32",
+						"sourceName": "20_ajdrza_vjc8d9"
+					},
+					{
+						"slug": "ricaniidae-33",
+						"sourceName": "21_bcdaqh_ftkrrg"
+					}
+				]
+			},
+			{
+				"slug": "scutteleridae",
+				"name": "Scutteleridae",
+				"commonName": "Jewel Bugs",
+				"title": "Scutteleridae - Jewel Bugs",
+				"images": [
+					{
+						"slug": "scutteleridae-1",
+						"sourceName": "_DSC0025_uy05fi"
+					},
+					{
+						"slug": "scutteleridae-2",
+						"sourceName": "_DSC0026_py4e8o"
+					},
+					{
+						"slug": "scutteleridae-3",
+						"sourceName": "2_o2upfc"
+					}
+				]
+			},
+			{
+				"slug": "tessaratomidae",
+				"name": "Tessaratomidae",
+				"title": "Tessaratomidae",
+				"images": [
+					{
+						"slug": "tessaratomidae-1",
+						"name": "Lyramorpha",
+						"isSpec": true,
+						"sourceName": "'Lyramorpha' spec"
+					},
+					{
+						"slug": "tessaratomidae-2",
+						"name": "Oncomeris flavicor",
+						"sourceName": "'Oncomeris' 'flavicor'"
+					},
+					{
+						"slug": "tessaratomidae-3",
+						"sourceName": "_DSC0282_cftwrs"
+					}
+				]
+			},
+			{
+				"slug": "veliidae",
+				"name": "Veliidae",
+				"commonName": "Ripple Bugs",
+				"title": "Veliidae - Ripple Bugs",
+				"images": [
+					{
+						"slug": "veliidae-1",
+						"sourceName": "_DSC0199_gfov8l"
+					}
+				]
+			}
+		]
+	}
+}

@@ -3,22 +3,21 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import { data } from "@/data/moths.json";
 import moth from "@/public/moth.png";
-import { NavName } from "@/utils/models";
 
 export const metadata: Metadata = {
-	title: "Moths | Insects of Papua New Guinea",
-	description:
-		"Explore the diversity of Moths in Papua New Guinea with text and an image gallery, focusing on these nocturnal insects and their varied characteristics.",
+	title: data.title,
+	description: data.description,
 };
 
 export default function Moths() {
 	return (
 		<>
-			<MobileSubnav name={NavName.moths} />
+			<MobileSubnav name={data.name} />
 			<div className="page-wrapper">
 				<article className="article-container">
-					<PageHeader text="Moths" src={moth} altText="Moth" />
+					<PageHeader text={data.title} src={moth} altText="Moth" />
 					<section className="intro">
 						<div className="intro-text">
 							<p>
@@ -35,9 +34,9 @@ export default function Moths() {
 								observe their body shape, wing structure and antennae.
 							</p>
 						</div>
-						<Subnav name={NavName.moths} />
+						<Subnav name={data.name} />
 					</section>
-					<ImageGallery name={NavName.moths} />
+					<ImageGallery name={data.name} />
 				</article>
 			</div>
 		</>

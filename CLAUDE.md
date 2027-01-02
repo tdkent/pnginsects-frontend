@@ -51,15 +51,25 @@ Set in `.env.local` and read in `utils/lib/constants.ts`:
 
 **Data flow.** `getImages(endpoint)` in `utils/funcs/index.tsx` is the only data fetch. On each order page, three async server components (`MobileSubnav`, `Subnav`, `ImageGallery`) call it independently with the same `name`; it is wrapped in React `cache()`, so they share one request. Each passes its data to a `*Contents` client component. The response type is `CloudinaryResources` in `utils/models/index.ts`: `sections` drives the subnavs, `resources` drives the gallery.
 
-**`NavName` is the key that ties things together.** The lowercased enum value is the backend endpoint, the nav label and the URL segment. Lepidoptera and Odonata are only parents: their pages are nested (`/lepidoptera/moths`), but the endpoint is just the child name (`moths`). The enum key `dragonfiles` is a typo; its value, `"Dragonflies"`, is correct.
+**The page name ties things together.** Each order page passes `data.name` from its JSON file to the three components; the nav and the home page use `NavName` (`utils/models/index.ts`). The two must match: the value is the nav label and, lowercased, the URL segment and backend endpoint. Lepidoptera and Odonata are only parents: their pages are nested (`/lepidoptera/moths`), but the endpoint is just the child name (`moths`). The enum key `dragonfiles` is a typo; its value, `"Dragonflies"`, is correct.
+
+**Order data.** `data/<endpoint>.json` holds each order page's `name`, `title` (used for the page heading and `<title>`; the root layout's template adds the site name) and `description` (meta description). The intro text is still in the page. `families` and their `images` aren't used yet: the gallery and subnavs still come from the backend. Conventions in those lists:
+
+- Family slugs are unique within a file and sorted; image slugs are `<family-slug>-<n>`, numbered from 1 in list order, so reordering or inserting images changes them.
+- `sourceName` is the original Cloudinary filename without its extension. Keep it exactly as it is, typos included; spelling fixes go in `name`.
+- `isSpec: true` means only the genus is known. Images without a genus or species usually have only `slug` and `sourceName`, even if the filename gives a tribe or subfamily.
+- Exact duplicate photos and deleted (0-byte) Cloudinary placeholders are left out, so counts can be lower than the backend's.
+
+The originals are in the gitignored `images/` folder, so it may be missing. Most are named by image slug.
 
 **Adding an order page** means updating all of these:
 
 1. `NavName` in `utils/models/index.ts`
 2. `links` in `components/layout/Navbar.tsx`
 3. `validPaths` in `components/layout/BackToTop.tsx`, or the desktop back-to-top button stays hidden
-4. a new `app/<order>/page.tsx`, copied from an existing order page
-5. the backend, which must serve the matching endpoint
+4. `data/<endpoint>.json`, with the same `name` as in `NavName`
+5. a new `app/<order>/page.tsx`, copied from an existing order page
+6. the backend, which must serve the matching endpoint
 
 **Section names double as anchors.** Subnav links go to `#<section>`, matching the `id={sectionName}` set in `ImageGalleryContents`. The subnavs also use them as React keys, so they must be unique within a page. The section name `"Tiles"` is special: it renders without a heading or border.
 

@@ -17,7 +17,10 @@ const playfairDisplay = Playfair_Display({
 
 export const metadata: Metadata = {
 	applicationName: "Insects of Papua New Guinea",
-	title: "Insects of Papua New Guinea",
+	title: {
+		template: "%s | Insects of Papua New Guinea",
+		default: "Insects of Papua New Guinea",
+	},
 	description:
 		"A collection of images of over 1000 insect species documented in Papua New Guinea.",
 	authors: [{ name: "James Wareing" }],

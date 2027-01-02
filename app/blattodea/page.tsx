@@ -3,26 +3,21 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import { data } from "@/data/blattodea.json";
 import termite from "@/public/termite.png";
-import { NavName } from "@/utils/models";
 
 export const metadata: Metadata = {
-	title: "Blattodea - Cockroaches and Termites | Insects of Papua New Guinea",
-	description:
-		"Explore Blattodea: ancient insects with flattened bodies, long antennae, and powerful legs. Discover their ecological roles, adaptations, and fossil history dating back over 300 million years.",
+	title: data.title,
+	description: data.description,
 };
 
 export default function Blattodea() {
 	return (
 		<>
-			<MobileSubnav name={NavName.blattodea} />
+			<MobileSubnav name={data.name} />
 			<div className="page-wrapper">
 				<article className="article-container">
-					<PageHeader
-						text="Blattodea - Cockroaches and Termites"
-						src={termite}
-						altText="Termite"
-					/>
+					<PageHeader text={data.title} src={termite} altText="Termite" />
 					<section className="intro">
 						<div className="intro-text">
 							<p>
@@ -56,9 +51,9 @@ export default function Blattodea() {
 								protection.
 							</p>
 						</div>
-						<Subnav name={NavName.blattodea} />
+						<Subnav name={data.name} />
 					</section>
-					<ImageGallery name={NavName.blattodea} />
+					<ImageGallery name={data.name} />
 				</article>
 			</div>
 		</>

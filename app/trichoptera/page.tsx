@@ -4,26 +4,21 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import { data } from "@/data/trichoptera.json";
 import caddisfly from "@/public/caddisfly.png";
-import { NavName } from "@/utils/models";
 
 export const metadata: Metadata = {
-	title: "Trichoptera - Caddisflies | Insects of Papua New Guinea",
-	description:
-		"Explore Papua New Guinea's Caddisflies: Discover Trichoptera through text and an image gallery, focusing on their distinctive tent-like shape.",
+	title: data.title,
+	description: data.description,
 };
 
 export default function Trichoptera() {
 	return (
 		<>
-			<MobileSubnav name={NavName.trichoptera} />
+			<MobileSubnav name={data.name} />
 			<div className="page-wrapper">
 				<article className="article-container">
-					<PageHeader
-						text="Trichoptera - Caddisflies"
-						src={caddisfly}
-						altText="Caddisfly"
-					/>
+					<PageHeader text={data.title} src={caddisfly} altText="Caddisfly" />
 					<section className="intro">
 						<div className="intro-text">
 							<p>
@@ -43,9 +38,9 @@ export default function Trichoptera() {
 								from translucent to dark brown or black.
 							</p>
 						</div>
-						<Subnav name={NavName.trichoptera} />
+						<Subnav name={data.name} />
 					</section>
-					<ImageGallery name={NavName.trichoptera} />
+					<ImageGallery name={data.name} />
 				</article>
 			</div>
 		</>

@@ -1,0 +1,222 @@
+{
+	"data": {
+		"name": "Mantodea",
+		"slug": "mantodea",
+		"commonName": "Mantises",
+		"title": "Mantodea - Mantises",
+		"description": "See photos of praying mantises (Mantodea) from Papua New Guinea, with tips on identifying them by head shape, front legs, body shape and colour.",
+		"families": [
+			{
+				"slug": "family-unknown",
+				"name": "Family Unknown",
+				"title": "Family Unknown",
+				"images": [
+					{
+						"slug": "family-unknown-1",
+						"sourceName": "1_yuh4my"
+					},
+					{
+						"slug": "family-unknown-2",
+						"sourceName": "2_htovys"
+					},
+					{
+						"slug": "family-unknown-3",
+						"sourceName": "8_rpmveh"
+					}
+				]
+			},
+			{
+				"slug": "mantidae",
+				"name": "Mantidae",
+				"commonName": "Mantids",
+				"title": "Mantidae - Mantids",
+				"images": [
+					{
+						"slug": "mantidae-1",
+						"name": "Hierodula",
+						"isSpec": true,
+						"sourceName": "'Hierodula' spec"
+					},
+					{
+						"slug": "mantidae-2",
+						"name": "Hierodula",
+						"isSpec": true,
+						"sourceName": "'Hierodula' spec (2)"
+					},
+					{
+						"slug": "mantidae-3",
+						"name": "Hierodula",
+						"isSpec": true,
+						"sourceName": "'Hierodula' spec (3)"
+					},
+					{
+						"slug": "mantidae-4",
+						"name": "Hierodula",
+						"isSpec": true,
+						"sourceName": "'Hierodula' spec (4)"
+					},
+					{
+						"slug": "mantidae-5",
+						"name": "Hierodula",
+						"isSpec": true,
+						"sourceName": "'Hierodula' spec (29)"
+					},
+					{
+						"slug": "mantidae-6",
+						"name": "Orthodera",
+						"isSpec": true,
+						"sourceName": "'Orthodera' spec"
+					},
+					{
+						"slug": "mantidae-7",
+						"name": "Tamolanica tamolana",
+						"sourceName": "'Tamolanica' 'tamolana'"
+					},
+					{
+						"slug": "mantidae-8",
+						"name": "Tamolanica",
+						"isSpec": true,
+						"sourceName": "'Tamolanica' spec"
+					},
+					{
+						"slug": "mantidae-9",
+						"sourceName": "_DSC0003_b3z19l"
+					},
+					{
+						"slug": "mantidae-10",
+						"sourceName": "_DSC0006_oejul7"
+					},
+					{
+						"slug": "mantidae-11",
+						"sourceName": "_DSC0007_dfh8i3"
+					},
+					{
+						"slug": "mantidae-12",
+						"sourceName": "_DSC0012_lerfgz"
+					},
+					{
+						"slug": "mantidae-13",
+						"sourceName": "_DSC0014_vfi53x"
+					},
+					{
+						"slug": "mantidae-14",
+						"sourceName": "_DSC0019_hmkxhk"
+					},
+					{
+						"slug": "mantidae-15",
+						"sourceName": "_DSC0020_tln1f3"
+					},
+					{
+						"slug": "mantidae-16",
+						"sourceName": "_DSC0078-1_yxzgwa"
+					},
+					{
+						"slug": "mantidae-17",
+						"sourceName": "_DSC0095_tneelx"
+					},
+					{
+						"slug": "mantidae-18",
+						"sourceName": "_DSC0146_fuggkp"
+					},
+					{
+						"slug": "mantidae-19",
+						"sourceName": "_DSC0160_z86cuw"
+					},
+					{
+						"slug": "mantidae-20",
+						"sourceName": "_DSC0164_kj9snf"
+					},
+					{
+						"slug": "mantidae-21",
+						"sourceName": "_DSC0166_fsi3et"
+					},
+					{
+						"slug": "mantidae-22",
+						"sourceName": "_DSC0173_uvy8sn"
+					},
+					{
+						"slug": "mantidae-23",
+						"sourceName": "_DSC0177_rbhnn7"
+					},
+					{
+						"slug": "mantidae-24",
+						"sourceName": "_DSC0189_hjcnup"
+					},
+					{
+						"slug": "mantidae-25",
+						"sourceName": "_DSC0190_2_rwmd4c"
+					},
+					{
+						"slug": "mantidae-26",
+						"sourceName": "_DSC0190_3_qtjkvj"
+					},
+					{
+						"slug": "mantidae-27",
+						"sourceName": "_DSC0190_l5xvjh"
+					},
+					{
+						"slug": "mantidae-28",
+						"sourceName": "_DSC0192_kjfuq7"
+					},
+					{
+						"slug": "mantidae-29",
+						"sourceName": "_DSC0239-1_bgp8jh"
+					},
+					{
+						"slug": "mantidae-30",
+						"sourceName": "_DSC0239_k4yvw5"
+					},
+					{
+						"slug": "mantidae-31",
+						"sourceName": "_DSC0257_dtdib9"
+					},
+					{
+						"slug": "mantidae-32",
+						"sourceName": "_DSC0562_xevsi1"
+					},
+					{
+						"slug": "mantidae-33",
+						"sourceName": "_DSC0565_kxtjtf"
+					},
+					{
+						"slug": "mantidae-34",
+						"sourceName": "3_ozaoba"
+					},
+					{
+						"slug": "mantidae-35",
+						"sourceName": "4_jdak3w"
+					},
+					{
+						"slug": "mantidae-36",
+						"sourceName": "5_inj3ux"
+					},
+					{
+						"slug": "mantidae-37",
+						"sourceName": "6_ypxatc"
+					},
+					{
+						"slug": "mantidae-38",
+						"sourceName": "9_oxeimo"
+					},
+					{
+						"slug": "mantidae-39",
+						"sourceName": "Hierodulini (tribe)"
+					}
+				]
+			},
+			{
+				"slug": "nanomantidae",
+				"name": "Nanomantidae",
+				"title": "Nanomantidae",
+				"images": [
+					{
+						"slug": "nanomantidae-1",
+						"name": "Stenomantis",
+						"isSpec": true,
+						"sourceName": "'Stenomantis' spec"
+					}
+				]
+			}
+		]
+	}
+}

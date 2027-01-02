@@ -3,24 +3,22 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import { data } from "@/data/orthoptera.json";
 import grasshopper from "@/public/grasshopper.png";
-import { NavName } from "@/utils/models";
 
 export const metadata: Metadata = {
-	title:
-		"Orthoptera - Grasshoppers, Crickets, and Katydids | Insects of Papua New Guinea",
-	description:
-		"Discover Papua New Guinea's Orthoptera: Explore grasshoppers, crickets, and katydids through text and an image gallery.",
+	title: data.title,
+	description: data.description,
 };
 
 export default function Orthoptera() {
 	return (
 		<>
-			<MobileSubnav name={NavName.orthoptera} />
+			<MobileSubnav name={data.name} />
 			<div className="page-wrapper">
 				<article className="article-container">
 					<PageHeader
-						text="Orthoptera - Grasshoppers, Crickets, and Katydids"
+						text={data.title}
 						src={grasshopper}
 						altText="Grasshopper"
 					/>
@@ -43,9 +41,9 @@ export default function Orthoptera() {
 								wings.
 							</p>
 						</div>
-						<Subnav name={NavName.orthoptera} />
+						<Subnav name={data.name} />
 					</section>
-					<ImageGallery name={NavName.orthoptera} />
+					<ImageGallery name={data.name} />
 				</article>
 			</div>
 		</>

@@ -1,0 +1,963 @@
+{
+	"data": {
+		"name": "Diptera",
+		"slug": "diptera",
+		"commonName": "Flies",
+		"title": "Diptera - Flies",
+		"description": "See photos of flies (Diptera) from Papua New Guinea, with tips on identifying them by their single pair of wings, body shape, eyes, antennae and mouthparts.",
+		"families": [
+			{
+				"slug": "asilidae",
+				"name": "Asilidae",
+				"commonName": "Robber Flies",
+				"title": "Asilidae - Robber Flies",
+				"images": [
+					{
+						"slug": "asilidae-1",
+						"name": "Promachus",
+						"isSpec": true,
+						"sourceName": "'Promachus' spec (6)"
+					},
+					{
+						"slug": "asilidae-2",
+						"name": "Promachus",
+						"isSpec": true,
+						"sourceName": "'Promachus' spec (8)"
+					},
+					{
+						"slug": "asilidae-3",
+						"name": "Promachus",
+						"isSpec": true,
+						"sourceName": "'Promachus' spec (9)"
+					},
+					{
+						"slug": "asilidae-4",
+						"sourceName": "_DSC0066_zmnxpw"
+					},
+					{
+						"slug": "asilidae-5",
+						"sourceName": "_DSC0125-1_stjrs7"
+					},
+					{
+						"slug": "asilidae-6",
+						"sourceName": "_DSC0170_x1ssgg"
+					},
+					{
+						"slug": "asilidae-7",
+						"sourceName": "Ommatiini (tribe)"
+					}
+				]
+			},
+			{
+				"slug": "bibionidae",
+				"name": "Bibionidae",
+				"commonName": "March Flies",
+				"title": "Bibionidae - March Flies",
+				"images": [
+					{
+						"slug": "bibionidae-1",
+						"name": "Plecia",
+						"isSpec": true,
+						"sourceName": "'Plecia' spec"
+					},
+					{
+						"slug": "bibionidae-2",
+						"name": "Plecia",
+						"isSpec": true,
+						"sourceName": "'Plecia' spec (2)"
+					},
+					{
+						"slug": "bibionidae-3",
+						"name": "Plecia",
+						"isSpec": true,
+						"sourceName": "'Plecia' spec (3)"
+					},
+					{
+						"slug": "bibionidae-4",
+						"sourceName": "_DSC0006_h2lgsv"
+					},
+					{
+						"slug": "bibionidae-5",
+						"sourceName": "_DSC0129_axonke"
+					},
+					{
+						"slug": "bibionidae-6",
+						"sourceName": "2_a9yhem"
+					}
+				]
+			},
+			{
+				"slug": "bombyliidae",
+				"name": "Bombyliidae",
+				"commonName": "Bee Flies",
+				"title": "Bombyliidae - Bee Flies",
+				"images": [
+					{
+						"slug": "bombyliidae-1",
+						"sourceName": "_DSC0042_rlvxig"
+					}
+				]
+			},
+			{
+				"slug": "calliphoridae",
+				"name": "Calliphoridae",
+				"commonName": "Blow Flies",
+				"title": "Calliphoridae - Blow Flies",
+				"images": [
+					{
+						"slug": "calliphoridae-1",
+						"name": "Chrysomya",
+						"isSpec": true,
+						"sourceName": "'Chrysomya' spec"
+					},
+					{
+						"slug": "calliphoridae-2",
+						"name": "Lucilia",
+						"isSpec": true,
+						"sourceName": "'Lucilia' spec"
+					}
+				]
+			},
+			{
+				"slug": "ceratopogonidae",
+				"name": "Ceratopogonidae",
+				"commonName": "Biting Midges",
+				"title": "Ceratopogonidae - Biting Midges",
+				"images": [
+					{
+						"slug": "ceratopogonidae-1",
+						"sourceName": "_DSC0038_uanhlh"
+					},
+					{
+						"slug": "ceratopogonidae-2",
+						"sourceName": "_DSC0264_tht9iv"
+					},
+					{
+						"slug": "ceratopogonidae-3",
+						"sourceName": "2_gecxtm"
+					}
+				]
+			},
+			{
+				"slug": "chironomidae",
+				"name": "Chironomidae",
+				"commonName": "Non-biting Midges",
+				"title": "Chironomidae - Non-biting Midges",
+				"images": [
+					{
+						"slug": "chironomidae-1",
+						"sourceName": "_DSC0032_y0nmpf"
+					},
+					{
+						"slug": "chironomidae-2",
+						"sourceName": "_DSC0034_o2qwer"
+					},
+					{
+						"slug": "chironomidae-3",
+						"sourceName": "_DSC0044_2_f3srmz"
+					},
+					{
+						"slug": "chironomidae-4",
+						"sourceName": "_DSC0055_akglws"
+					},
+					{
+						"slug": "chironomidae-5",
+						"sourceName": "_DSC0061_3_l1mgdt"
+					},
+					{
+						"slug": "chironomidae-6",
+						"sourceName": "_DSC0121_ok1u3w"
+					}
+				]
+			},
+			{
+				"slug": "ctenostylidae",
+				"name": "Ctenostylidae",
+				"title": "Ctenostylidae",
+				"images": [
+					{
+						"slug": "ctenostylidae-1",
+						"sourceName": "4_tx7ijq"
+					}
+				]
+			},
+			{
+				"slug": "culicidae",
+				"name": "Culicidae",
+				"commonName": "Mosquitoes",
+				"title": "Culicidae - Mosquitoes",
+				"images": [
+					{
+						"slug": "culicidae-1",
+						"name": "Armigeres",
+						"isSpec": true,
+						"sourceName": "'Armigeres' spec"
+					},
+					{
+						"slug": "culicidae-2",
+						"name": "Armigeres",
+						"isSpec": true,
+						"sourceName": "'Armigeres' spec (2)"
+					},
+					{
+						"slug": "culicidae-3",
+						"sourceName": "_DSC0026-1_d5aq3g"
+					},
+					{
+						"slug": "culicidae-4",
+						"sourceName": "_DSC0026_rm0uhs"
+					}
+				]
+			},
+			{
+				"slug": "dolichopodidae",
+				"name": "Dolichopodidae",
+				"commonName": "Long-legged Flies",
+				"title": "Dolichopodidae - Long-legged Flies",
+				"images": [
+					{
+						"slug": "dolichopodidae-1",
+						"sourceName": "_DSC0032_2_aerix1"
+					},
+					{
+						"slug": "dolichopodidae-2",
+						"sourceName": "_DSC0135_n0qkno"
+					},
+					{
+						"slug": "dolichopodidae-3",
+						"sourceName": "_DSC0184_uwupt7"
+					},
+					{
+						"slug": "dolichopodidae-4",
+						"sourceName": "_DSC0216_musmj6"
+					},
+					{
+						"slug": "dolichopodidae-5",
+						"sourceName": "_DSC0250_q2n5df"
+					},
+					{
+						"slug": "dolichopodidae-6",
+						"sourceName": "1_va9t0e"
+					},
+					{
+						"slug": "dolichopodidae-7",
+						"sourceName": "1_zubhws"
+					},
+					{
+						"slug": "dolichopodidae-8",
+						"sourceName": "2_cqv7lw"
+					},
+					{
+						"slug": "dolichopodidae-9",
+						"sourceName": "3_lajzjw"
+					},
+					{
+						"slug": "dolichopodidae-10",
+						"sourceName": "4_uhuaa0"
+					},
+					{
+						"slug": "dolichopodidae-11",
+						"sourceName": "5_gioapc"
+					},
+					{
+						"slug": "dolichopodidae-12",
+						"sourceName": "7_nhohet"
+					}
+				]
+			},
+			{
+				"slug": "drosophilidae",
+				"name": "Drosophilidae",
+				"commonName": "Vinegar and Fruit Flies",
+				"title": "Drosophilidae - Vinegar and Fruit Flies",
+				"images": [
+					{
+						"slug": "drosophilidae-1",
+						"sourceName": "_DSC0273_zoqypf"
+					}
+				]
+			},
+			{
+				"slug": "ephydridae",
+				"name": "Ephydridae",
+				"commonName": "Shore Flies",
+				"title": "Ephydridae - Shore Flies",
+				"images": [
+					{
+						"slug": "ephydridae-1",
+						"sourceName": "_DSC0232_u1qnkg"
+					},
+					{
+						"slug": "ephydridae-2",
+						"sourceName": "_DSC0240_bd4dfy"
+					}
+				]
+			},
+			{
+				"slug": "family-unknown",
+				"name": "Family Unknown",
+				"title": "Family Unknown",
+				"images": [
+					{
+						"slug": "family-unknown-1",
+						"sourceName": "_DSC0002_xwzb97"
+					},
+					{
+						"slug": "family-unknown-2",
+						"sourceName": "_DSC0007_2_a9jahk"
+					},
+					{
+						"slug": "family-unknown-3",
+						"sourceName": "_DSC0010_3_u6znt1"
+					},
+					{
+						"slug": "family-unknown-4",
+						"sourceName": "_DSC0020_2_ezzzv5"
+					},
+					{
+						"slug": "family-unknown-5",
+						"sourceName": "_DSC0052_2_bnhgfi"
+					},
+					{
+						"slug": "family-unknown-6",
+						"sourceName": "_DSC0080_iaicow"
+					},
+					{
+						"slug": "family-unknown-7",
+						"sourceName": "_DSC0086_bszhjh"
+					},
+					{
+						"slug": "family-unknown-8",
+						"sourceName": "_DSC0090_pcp4xi"
+					},
+					{
+						"slug": "family-unknown-9",
+						"sourceName": "_DSC0092_ccqiv7"
+					},
+					{
+						"slug": "family-unknown-10",
+						"sourceName": "_DSC0095_fqqlry"
+					},
+					{
+						"slug": "family-unknown-11",
+						"sourceName": "_DSC0117_3_tzuqdy"
+					},
+					{
+						"slug": "family-unknown-12",
+						"sourceName": "_DSC0175_rznq4c"
+					},
+					{
+						"slug": "family-unknown-13",
+						"sourceName": "_DSC0181_fbdwsm"
+					},
+					{
+						"slug": "family-unknown-14",
+						"sourceName": "_DSC0319_umhugm"
+					},
+					{
+						"slug": "family-unknown-15",
+						"sourceName": "1_i50rph"
+					},
+					{
+						"slug": "family-unknown-16",
+						"sourceName": "2_plt6i0"
+					},
+					{
+						"slug": "family-unknown-17",
+						"sourceName": "3_edvy2t"
+					},
+					{
+						"slug": "family-unknown-18",
+						"sourceName": "5_xl0ldc"
+					},
+					{
+						"slug": "family-unknown-19",
+						"sourceName": "15_nqtbgr"
+					},
+					{
+						"slug": "family-unknown-20",
+						"sourceName": "17_nwzaj8"
+					},
+					{
+						"slug": "family-unknown-21",
+						"sourceName": "18_ox8vlz"
+					},
+					{
+						"slug": "family-unknown-22",
+						"sourceName": "19_uir83r"
+					},
+					{
+						"slug": "family-unknown-23",
+						"sourceName": "20_of5dhe"
+					}
+				]
+			},
+			{
+				"slug": "lauxaniidae",
+				"name": "Lauxaniidae",
+				"title": "Lauxaniidae",
+				"images": [
+					{
+						"slug": "lauxaniidae-1",
+						"name": "Mettinia subocellifera",
+						"sourceName": "'Mettinia' 'subocellifera'"
+					},
+					{
+						"slug": "lauxaniidae-2",
+						"sourceName": "_DSC0065_fgoshq"
+					},
+					{
+						"slug": "lauxaniidae-3",
+						"sourceName": "_DSC0067_o04bac"
+					},
+					{
+						"slug": "lauxaniidae-4",
+						"sourceName": "_DSC0071_mdb8vm"
+					},
+					{
+						"slug": "lauxaniidae-5",
+						"sourceName": "large_1_bg4f1p"
+					}
+				]
+			},
+			{
+				"slug": "limoniidae",
+				"name": "Limoniidae",
+				"title": "Limoniidae",
+				"images": [
+					{
+						"slug": "limoniidae-1",
+						"name": "Conosia",
+						"isSpec": true,
+						"sourceName": "'Conosia' spec"
+					},
+					{
+						"slug": "limoniidae-2",
+						"name": "Gynoplistia",
+						"isSpec": true,
+						"sourceName": "'Gynoplistia' spec"
+					},
+					{
+						"slug": "limoniidae-3",
+						"name": "Styringomyia",
+						"isSpec": true,
+						"sourceName": "'Styringomyia' spec"
+					},
+					{
+						"slug": "limoniidae-4",
+						"name": "Styringomyia",
+						"isSpec": true,
+						"sourceName": "'Styringomyia' spec (2)"
+					},
+					{
+						"slug": "limoniidae-5",
+						"name": "Trentepohlia",
+						"isSpec": true,
+						"sourceName": "'Trentepohlia' spec (2)"
+					},
+					{
+						"slug": "limoniidae-6",
+						"sourceName": "_DSC0021_2_b22e3i"
+					},
+					{
+						"slug": "limoniidae-7",
+						"sourceName": "_DSC0030_po0w2d"
+					},
+					{
+						"slug": "limoniidae-8",
+						"sourceName": "_DSC0031_ahccl8"
+					},
+					{
+						"slug": "limoniidae-9",
+						"sourceName": "_DSC0035_uhbixb"
+					},
+					{
+						"slug": "limoniidae-10",
+						"sourceName": "_DSC0060_oidbtn"
+					},
+					{
+						"slug": "limoniidae-11",
+						"sourceName": "_DSC0063_xeodqp"
+					},
+					{
+						"slug": "limoniidae-12",
+						"sourceName": "_DSC0077-1_tim3s1"
+					},
+					{
+						"slug": "limoniidae-13",
+						"sourceName": "_DSC0087_nrpvny"
+					},
+					{
+						"slug": "limoniidae-14",
+						"sourceName": "_DSC0096_vrr1kw"
+					},
+					{
+						"slug": "limoniidae-15",
+						"sourceName": "1_cbgsb2"
+					},
+					{
+						"slug": "limoniidae-16",
+						"sourceName": "1_y6f7ns"
+					},
+					{
+						"slug": "limoniidae-17",
+						"sourceName": "6_vrw89c"
+					},
+					{
+						"slug": "limoniidae-18",
+						"sourceName": "10_ffwgjc"
+					},
+					{
+						"slug": "limoniidae-19",
+						"sourceName": "11_aeusmb"
+					},
+					{
+						"slug": "limoniidae-20",
+						"sourceName": "11_dqdzdu"
+					},
+					{
+						"slug": "limoniidae-21",
+						"sourceName": "12_fzngcb"
+					}
+				]
+			},
+			{
+				"slug": "micropezidae",
+				"name": "Micropezidae",
+				"commonName": "Stilt-legged Flies",
+				"title": "Micropezidae - Stilt-legged Flies",
+				"images": [
+					{
+						"slug": "micropezidae-1",
+						"sourceName": "_DSC0157_2_gmzvsu"
+					},
+					{
+						"slug": "micropezidae-2",
+						"sourceName": "1_p7plho"
+					},
+					{
+						"slug": "micropezidae-3",
+						"sourceName": "7_kudbfc"
+					},
+					{
+						"slug": "micropezidae-4",
+						"sourceName": "Family_-_Micropezidae_qlchmz"
+					},
+					{
+						"slug": "micropezidae-5",
+						"sourceName": "Family_Micropezidae_vuvruq"
+					}
+				]
+			},
+			{
+				"slug": "muscidae",
+				"name": "Muscidae",
+				"title": "Muscidae",
+				"images": [
+					{
+						"slug": "muscidae-1",
+						"name": "Neomyia",
+						"isSpec": true,
+						"sourceName": "'Neomyia' spec (2)"
+					},
+					{
+						"slug": "muscidae-2",
+						"name": "Neomyia",
+						"isSpec": true,
+						"sourceName": "'Neomyia' spec (3)"
+					},
+					{
+						"slug": "muscidae-3",
+						"sourceName": "_DSC0074_r8kmnr"
+					},
+					{
+						"slug": "muscidae-4",
+						"sourceName": "_DSC0078_hl1wtu"
+					}
+				]
+			},
+			{
+				"slug": "neriidae",
+				"name": "Neriidae",
+				"commonName": "Banana Flies",
+				"title": "Neriidae - Banana Flies",
+				"images": [
+					{
+						"slug": "neriidae-1",
+						"sourceName": "_DSC0103-1_sno2fv"
+					},
+					{
+						"slug": "neriidae-2",
+						"sourceName": "_DSC0103_cjnysm"
+					},
+					{
+						"slug": "neriidae-3",
+						"sourceName": "_DSC0110_zqjcqe"
+					},
+					{
+						"slug": "neriidae-4",
+						"sourceName": "_DSC0156_adgoue"
+					}
+				]
+			},
+			{
+				"slug": "platystomatidae",
+				"name": "Platystomatidae",
+				"commonName": "Signal Flies",
+				"title": "Platystomatidae - Signal Flies",
+				"images": [
+					{
+						"slug": "platystomatidae-1",
+						"name": "Cleitamia astrolabei",
+						"sourceName": "'Cleitamia' 'astrolabei'"
+					},
+					{
+						"slug": "platystomatidae-2",
+						"name": "Cleitamia",
+						"isSpec": true,
+						"sourceName": "'Cleitamia' spec"
+					},
+					{
+						"slug": "platystomatidae-3",
+						"name": "Cleitamia",
+						"isSpec": true,
+						"sourceName": "'Cleitamia' spec (9)"
+					},
+					{
+						"slug": "platystomatidae-4",
+						"name": "Euprosopia impingens",
+						"sourceName": "'Euprosopia' 'impingens'"
+					},
+					{
+						"slug": "platystomatidae-5",
+						"name": "Euprosopia impingens",
+						"sourceName": "'Euprosopia' 'impingens' (2)"
+					},
+					{
+						"slug": "platystomatidae-6",
+						"name": "Euprosopia impingens",
+						"sourceName": "'Euprosopia' 'impingens' (3)"
+					},
+					{
+						"slug": "platystomatidae-7",
+						"name": "Lamprogaster",
+						"isSpec": true,
+						"sourceName": "'Lamprogaster' spec"
+					},
+					{
+						"slug": "platystomatidae-8",
+						"name": "Naupoda",
+						"isSpec": true,
+						"sourceName": "'Naupoda' spec (9)"
+					},
+					{
+						"slug": "platystomatidae-9",
+						"name": "Scholastes",
+						"isSpec": true,
+						"sourceName": "'Scholastes' spec"
+					},
+					{
+						"slug": "platystomatidae-10",
+						"name": "Scholastes",
+						"isSpec": true,
+						"sourceName": "'Scholastes' spec (2)"
+					},
+					{
+						"slug": "platystomatidae-11",
+						"sourceName": "_DSC0040_2_xoy9na"
+					},
+					{
+						"slug": "platystomatidae-12",
+						"sourceName": "_DSC0042_2_renuni"
+					},
+					{
+						"slug": "platystomatidae-13",
+						"sourceName": "_DSC0049_pyvcr7"
+					},
+					{
+						"slug": "platystomatidae-14",
+						"sourceName": "_DSC0076_2_meobdv"
+					},
+					{
+						"slug": "platystomatidae-15",
+						"sourceName": "_DSC0136_2_bfq5lj"
+					},
+					{
+						"slug": "platystomatidae-16",
+						"sourceName": "_DSC0180-2_twcveb"
+					},
+					{
+						"slug": "platystomatidae-17",
+						"sourceName": "_DSC0180_puggxe"
+					}
+				]
+			},
+			{
+				"slug": "psychodidae",
+				"name": "Psychodidae",
+				"commonName": "Moth and Sand Flies",
+				"title": "Psychodidae - Moth and Sand Flies",
+				"images": [
+					{
+						"slug": "psychodidae-1",
+						"sourceName": "_DSC0063_2_a47q2t"
+					},
+					{
+						"slug": "psychodidae-2",
+						"sourceName": "_DSC0067_2_jwckg1"
+					},
+					{
+						"slug": "psychodidae-3",
+						"sourceName": "_DSC0072_o5w4n7"
+					},
+					{
+						"slug": "psychodidae-4",
+						"sourceName": "Psychodinae (subfamily)"
+					},
+					{
+						"slug": "psychodidae-5",
+						"sourceName": "Psychodinae (subfamily) (2)"
+					},
+					{
+						"slug": "psychodidae-6",
+						"sourceName": "Psychodinae (subfamily) (3)"
+					}
+				]
+			},
+			{
+				"slug": "rhagionidae",
+				"name": "Rhagionidae",
+				"commonName": "Snipe Flies",
+				"title": "Rhagionidae - Snipe Flies",
+				"images": [
+					{
+						"slug": "rhagionidae-1",
+						"name": "Chrysopilus",
+						"isSpec": true,
+						"sourceName": "'Chrysopilus' spec"
+					},
+					{
+						"slug": "rhagionidae-2",
+						"sourceName": "_DSC0141_wm6cvu"
+					}
+				]
+			},
+			{
+				"slug": "rhiniidae",
+				"name": "Rhiniidae",
+				"commonName": "Nose Flies",
+				"title": "Rhiniidae - Nose Flies",
+				"images": [
+					{
+						"slug": "rhiniidae-1",
+						"sourceName": "_DSC0072_rurhfp"
+					},
+					{
+						"slug": "rhiniidae-2",
+						"sourceName": "_DSC0082_rvdycd"
+					}
+				]
+			},
+			{
+				"slug": "sarcophagidae",
+				"name": "Sarcophagidae",
+				"commonName": "Flesh Flies and Satellite Flies",
+				"title": "Sarcophagidae - Flesh Flies and Satellite Flies",
+				"images": [
+					{
+						"slug": "sarcophagidae-1",
+						"sourceName": "_DSC0255-1_rtlbyu"
+					}
+				]
+			},
+			{
+				"slug": "sciaridae",
+				"name": "Sciaridae",
+				"commonName": "Dark-winged Fungus Gnats",
+				"title": "Sciaridae - Dark-winged Fungus Gnats",
+				"images": [
+					{
+						"slug": "sciaridae-1",
+						"sourceName": "_DSC0007_v7tpyk"
+					},
+					{
+						"slug": "sciaridae-2",
+						"sourceName": "_DSC0010_kjfjgc"
+					},
+					{
+						"slug": "sciaridae-3",
+						"sourceName": "_DSC0034_3_pfnqvk"
+					},
+					{
+						"slug": "sciaridae-4",
+						"sourceName": "_DSC0084_3_fdmamc"
+					},
+					{
+						"slug": "sciaridae-5",
+						"sourceName": "_DSC0088_oimg3v"
+					},
+					{
+						"slug": "sciaridae-6",
+						"sourceName": "_DSC0097_vzjjct"
+					},
+					{
+						"slug": "sciaridae-7",
+						"sourceName": "1_wpwy6y"
+					}
+				]
+			},
+			{
+				"slug": "sepsidae",
+				"name": "Sepsidae",
+				"commonName": "Black Scavenger Flies",
+				"title": "Sepsidae - Black Scavenger Flies",
+				"images": [
+					{
+						"slug": "sepsidae-1",
+						"sourceName": "_DSC0057_mqfc9u"
+					}
+				]
+			},
+			{
+				"slug": "stratiomyidae",
+				"name": "Stratiomyidae",
+				"commonName": "Soldier Flies",
+				"title": "Stratiomyidae - Soldier Flies",
+				"images": [
+					{
+						"slug": "stratiomyidae-1",
+						"name": "Evaza",
+						"isSpec": true,
+						"sourceName": "'Evaza' spec"
+					},
+					{
+						"slug": "stratiomyidae-2",
+						"name": "Gabaza",
+						"isSpec": true,
+						"sourceName": "'Gabaza' spec"
+					}
+				]
+			},
+			{
+				"slug": "syrphidae",
+				"name": "Syrphidae",
+				"commonName": "Hover Flies",
+				"title": "Syrphidae - Hover Flies",
+				"images": [
+					{
+						"slug": "syrphidae-1",
+						"sourceName": "_DSC0206_rexqn0"
+					},
+					{
+						"slug": "syrphidae-2",
+						"sourceName": "3_ldxydx"
+					},
+					{
+						"slug": "syrphidae-3",
+						"sourceName": "5_ckb0f9"
+					},
+					{
+						"slug": "syrphidae-4",
+						"sourceName": "6_jkvqbj"
+					},
+					{
+						"slug": "syrphidae-5",
+						"sourceName": "7_vlgdfg"
+					}
+				]
+			},
+			{
+				"slug": "tabanidae",
+				"name": "Tabanidae",
+				"commonName": "Horse and Deer Flies",
+				"title": "Tabanidae - Horse and Deer Flies",
+				"images": [
+					{
+						"slug": "tabanidae-1",
+						"sourceName": "1_pdbfwp"
+					}
+				]
+			},
+			{
+				"slug": "tachinidae",
+				"name": "Tachinidae",
+				"commonName": "Bristle Flies",
+				"title": "Tachinidae - Bristle Flies",
+				"images": [
+					{
+						"slug": "tachinidae-1",
+						"sourceName": "_DSC0043_mlwmvd"
+					},
+					{
+						"slug": "tachinidae-2",
+						"sourceName": "3_gtbpm8"
+					}
+				]
+			},
+			{
+				"slug": "tephritidae",
+				"name": "Tephritidae",
+				"commonName": "Fruit Flies",
+				"title": "Tephritidae - Fruit Flies",
+				"images": [
+					{
+						"slug": "tephritidae-1",
+						"name": "Acanthonevrini",
+						"sourceName": "'Acanthonevrini' (tribe)"
+					},
+					{
+						"slug": "tephritidae-2",
+						"name": "Sphaeniscus atilius",
+						"sourceName": "'Sphaeniscus' 'atilius'"
+					},
+					{
+						"slug": "tephritidae-3",
+						"name": "Sphaeniscus atilius",
+						"sourceName": "'Sphaeniscus' 'atilius' (2)"
+					},
+					{
+						"slug": "tephritidae-4",
+						"name": "Themaroides quadrifera",
+						"sourceName": "'Themaroides' 'quadrifera'"
+					}
+				]
+			},
+			{
+				"slug": "tipulidae",
+				"name": "Tipulidae",
+				"commonName": "Large Crane Flies",
+				"title": "Tipulidae - Large Crane Flies",
+				"images": [
+					{
+						"slug": "tipulidae-1",
+						"name": "Nephrotoma",
+						"isSpec": true,
+						"sourceName": "'Nephrotoma' spec"
+					},
+					{
+						"slug": "tipulidae-2",
+						"name": "Nephrotoma",
+						"isSpec": true,
+						"sourceName": "'Nephrotoma' spec (2)"
+					},
+					{
+						"slug": "tipulidae-3",
+						"sourceName": "_DSC0094_kpndhc"
+					},
+					{
+						"slug": "tipulidae-4",
+						"sourceName": "2"
+					},
+					{
+						"slug": "tipulidae-5",
+						"sourceName": "2_plkbtd"
+					},
+					{
+						"slug": "tipulidae-6",
+						"sourceName": "Tipulidae_pfrxuw"
+					}
+				]
+			}
+		]
+	}
+}

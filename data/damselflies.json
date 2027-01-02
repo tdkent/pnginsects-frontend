@@ -1,0 +1,140 @@
+{
+	"data": {
+		"name": "Damselflies",
+		"slug": "damselflies",
+		"title": "Damselflies",
+		"description": "See photos of damselflies from Papua New Guinea, with tips on identifying them by body shape, wings, eyes and colour patterns.",
+		"families": [
+			{
+				"slug": "calopterygidae",
+				"name": "Calopterygidae",
+				"commonName": "Broad-winged Damselflies",
+				"title": "Calopterygidae - Broad-winged Damselflies",
+				"images": [
+					{
+						"slug": "calopterygidae-1",
+						"name": "Neurobasis",
+						"isSpec": true,
+						"sourceName": "'Neurobasis' spec"
+					},
+					{
+						"slug": "calopterygidae-2",
+						"name": "Neurobasis",
+						"isSpec": true,
+						"sourceName": "'Neurobasis' spec (3)"
+					},
+					{
+						"slug": "calopterygidae-3",
+						"name": "Neurobasis",
+						"isSpec": true,
+						"sourceName": "'Neurobasis' spec (4)"
+					},
+					{
+						"slug": "calopterygidae-4",
+						"name": "Neurobasis",
+						"isSpec": true,
+						"sourceName": "'Neurobasis' spec (5)"
+					},
+					{
+						"slug": "calopterygidae-5",
+						"name": "Neurobasis",
+						"isSpec": true,
+						"sourceName": "'Neurobasis' spec (6)"
+					},
+					{
+						"slug": "calopterygidae-6",
+						"name": "Rhinocypha tincta",
+						"sourceName": "'Rhinocypha' 'tincta'"
+					},
+					{
+						"slug": "calopterygidae-7",
+						"name": "Rhinocypha tincta",
+						"sourceName": "'Rhinocypha' 'tincta' (3)"
+					},
+					{
+						"slug": "calopterygidae-8",
+						"name": "Rhinocypha tincta",
+						"sourceName": "'Rhinocypha' 'tincta' (9)"
+					},
+					{
+						"slug": "calopterygidae-9",
+						"name": "Rhinocypha tincta",
+						"sourceName": "'Rhinocypha' 'tincta' (10)"
+					},
+					{
+						"slug": "calopterygidae-10",
+						"name": "Rhinocypha tincta amanda",
+						"sourceName": "'Rhinocypha' 'tincta' 'amanda'"
+					},
+					{
+						"slug": "calopterygidae-11",
+						"sourceName": "7_isvslr"
+					}
+				]
+			},
+			{
+				"slug": "coenagrionidae",
+				"name": "Coenagrionidae",
+				"commonName": "Narrow-winged Damselflies",
+				"title": "Coenagrionidae - Narrow-winged Damselflies",
+				"images": [
+					{
+						"slug": "coenagrionidae-1",
+						"name": "Agriocnemis",
+						"isSpec": true,
+						"sourceName": "'Agriocnemis' spec"
+					}
+				]
+			},
+			{
+				"slug": "family-unknown",
+				"name": "Family Unknown",
+				"title": "Family Unknown",
+				"images": [
+					{
+						"slug": "family-unknown-1",
+						"sourceName": "_DSC0051_hfqajx"
+					},
+					{
+						"slug": "family-unknown-2",
+						"sourceName": "_DSC0068_2_g8lhqs"
+					},
+					{
+						"slug": "family-unknown-3",
+						"sourceName": "_DSC0070_q6aq9r"
+					},
+					{
+						"slug": "family-unknown-4",
+						"sourceName": "_DSC0094_rhmmhp"
+					},
+					{
+						"slug": "family-unknown-5",
+						"sourceName": "_DSC0117_scrxgx"
+					},
+					{
+						"slug": "family-unknown-6",
+						"sourceName": "_DSC0121_vnv1ft"
+					},
+					{
+						"slug": "family-unknown-7",
+						"sourceName": "1_ipncof"
+					}
+				]
+			},
+			{
+				"slug": "platycnemididae",
+				"name": "Platycnemididae",
+				"commonName": "White-legged Damselflies",
+				"title": "Platycnemididae - White-legged Damselflies",
+				"images": [
+					{
+						"slug": "platycnemididae-1",
+						"name": "Idiocnemis",
+						"isSpec": true,
+						"sourceName": "'Idiocnemis' spec"
+					}
+				]
+			}
+		]
+	}
+}

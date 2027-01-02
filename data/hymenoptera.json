@@ -1,0 +1,687 @@
+{
+	"data": {
+		"name": "Hymenoptera",
+		"slug": "hymenoptera",
+		"commonName": "Bees, Wasps and Ants",
+		"title": "Hymenoptera - Bees, Wasps and Ants",
+		"description": "See photos of bees, wasps and ants (Hymenoptera) from Papua New Guinea, with tips on identifying them by wings, waist, body hair, colour and size.",
+		"families": [
+			{
+				"slug": "agaonidae",
+				"name": "Agaonidae",
+				"commonName": "Fig Wasps",
+				"title": "Agaonidae - Fig Wasps",
+				"images": [
+					{
+						"slug": "agaonidae-1",
+						"sourceName": "1_tmekba"
+					}
+				]
+			},
+			{
+				"slug": "apidae",
+				"name": "Apidae",
+				"commonName": "Honey Bees, Bumble Bees, and Allies",
+				"title": "Apidae - Honey Bees, Bumble Bees, and Allies",
+				"images": [
+					{
+						"slug": "apidae-1",
+						"name": "Apis cerana",
+						"sourceName": "'Apis' ' cerana' (2)"
+					},
+					{
+						"slug": "apidae-2",
+						"name": "Apis cerana",
+						"sourceName": "'Apis' ' cerana' (3)"
+					},
+					{
+						"slug": "apidae-3",
+						"name": "Apis cerana",
+						"sourceName": "'Apis' ' cerana' (4)"
+					},
+					{
+						"slug": "apidae-4",
+						"name": "Thyreus nitidulus nitidulus",
+						"sourceName": "'Thyreus' 'nitidilus' 'nitidilus'"
+					},
+					{
+						"slug": "apidae-5",
+						"name": "Thyreus nitidulus",
+						"sourceName": "'Thyreus' 'nitidulus'"
+					}
+				]
+			},
+			{
+				"slug": "chrysididae",
+				"name": "Chrysididae",
+				"commonName": "Cuckoo Wasps",
+				"title": "Chrysididae - Cuckoo Wasps",
+				"images": [
+					{
+						"slug": "chrysididae-1",
+						"name": "Chrysis",
+						"isSpec": true,
+						"sourceName": "'Chrysis' spec (2)"
+					},
+					{
+						"slug": "chrysididae-2",
+						"name": "Chrysis",
+						"isSpec": true,
+						"sourceName": "'Chrysis' spec (3)"
+					},
+					{
+						"slug": "chrysididae-3",
+						"name": "Chrysis",
+						"isSpec": true,
+						"sourceName": "'Chrysis' spec (5)"
+					},
+					{
+						"slug": "chrysididae-4",
+						"name": "Chrysis",
+						"isSpec": true,
+						"sourceName": "'Chrysis' spec (6)"
+					}
+				]
+			},
+			{
+				"slug": "cynipidae",
+				"name": "Cynipidae",
+				"commonName": "Gall Wasps",
+				"title": "Cynipidae - Gall Wasps",
+				"images": [
+					{
+						"slug": "cynipidae-1",
+						"sourceName": "_DSC0155_gdeylw"
+					},
+					{
+						"slug": "cynipidae-2",
+						"sourceName": "_DSC0156_poqx40"
+					}
+				]
+			},
+			{
+				"slug": "family-unknown",
+				"name": "Family Unknown",
+				"title": "Family Unknown",
+				"images": [
+					{
+						"slug": "family-unknown-1",
+						"sourceName": "_DSC0008_yvogq9"
+					},
+					{
+						"slug": "family-unknown-2",
+						"sourceName": "_DSC0009_xjxazm"
+					},
+					{
+						"slug": "family-unknown-3",
+						"sourceName": "_DSC0219_mlbkpa"
+					},
+					{
+						"slug": "family-unknown-4",
+						"sourceName": "_DSC0220_ul7pjl"
+					},
+					{
+						"slug": "family-unknown-5",
+						"sourceName": "2_ctjngy"
+					},
+					{
+						"slug": "family-unknown-6",
+						"sourceName": "8_iygdwu"
+					}
+				]
+			},
+			{
+				"slug": "formicidae",
+				"name": "Formicidae",
+				"commonName": "Ants",
+				"title": "Formicidae - Ants",
+				"images": [
+					{
+						"slug": "formicidae-1",
+						"name": "Anonychomyrma tigris",
+						"sourceName": "'Anonychomyrma' 'tigris'"
+					},
+					{
+						"slug": "formicidae-2",
+						"name": "Carebara",
+						"isSpec": true,
+						"sourceName": "'Carebara' spec"
+					},
+					{
+						"slug": "formicidae-3",
+						"name": "Chariomyrma",
+						"isSpec": true,
+						"sourceName": "'Chariomyrma' spec (2)"
+					},
+					{
+						"slug": "formicidae-4",
+						"name": "Chariomyrma",
+						"isSpec": true,
+						"sourceName": "'Chariomyrma' spec (95)"
+					},
+					{
+						"slug": "formicidae-5",
+						"name": "Colobopsis",
+						"isSpec": true,
+						"sourceName": "'Colobopsis' spec"
+					},
+					{
+						"slug": "formicidae-6",
+						"name": "Myrma",
+						"isSpec": true,
+						"sourceName": "'Myrma' spec"
+					},
+					{
+						"slug": "formicidae-7",
+						"name": "Odontomachus rufithorax",
+						"sourceName": "'Odontomachus' 'rufithorax'"
+					},
+					{
+						"slug": "formicidae-8",
+						"name": "Odontomachus",
+						"isSpec": true,
+						"sourceName": "'Odontomachus' spec"
+					},
+					{
+						"slug": "formicidae-9",
+						"name": "Odontomachus",
+						"isSpec": true,
+						"sourceName": "'Odontomachus' spec (56)"
+					},
+					{
+						"slug": "formicidae-10",
+						"name": "Odontomachus",
+						"isSpec": true,
+						"sourceName": "'Odontomachus' spec (90)"
+					},
+					{
+						"slug": "formicidae-11",
+						"name": "Odontomachus",
+						"isSpec": true,
+						"sourceName": "'Odontomachus' spec (97)"
+					},
+					{
+						"slug": "formicidae-12",
+						"name": "Oecophylla smaragdina",
+						"sourceName": "'Oecophylla' 'smaragdina'"
+					},
+					{
+						"slug": "formicidae-13",
+						"name": "Paratrechina longicornis",
+						"sourceName": "'Paratrechina' 'longicornis'"
+					},
+					{
+						"slug": "formicidae-14",
+						"name": "Podomyrma",
+						"isSpec": true,
+						"sourceName": "'Podomyrma' spec"
+					},
+					{
+						"slug": "formicidae-15",
+						"name": "Polyrhachis bellicosa",
+						"sourceName": "'Polyrhachis' 'bellicosa'"
+					},
+					{
+						"slug": "formicidae-16",
+						"name": "Polyrhachis bellicosa",
+						"sourceName": "'Polyrhachis' 'bellicosa' (21)"
+					},
+					{
+						"slug": "formicidae-17",
+						"name": "Polyrhachis bellicosa",
+						"sourceName": "'Polyrhachis' 'bellicosa' (29)"
+					},
+					{
+						"slug": "formicidae-18",
+						"name": "Polyrhachis bihamata",
+						"sourceName": "'Polyrhachis' 'bihamata'"
+					},
+					{
+						"slug": "formicidae-19",
+						"name": "Polyrhachis sericata",
+						"sourceName": "'Polyrhachis' 'sericata'"
+					},
+					{
+						"slug": "formicidae-20",
+						"name": "Polyrhachis sericata",
+						"sourceName": "'Polyrhachis' 'sericata' (2)"
+					},
+					{
+						"slug": "formicidae-21",
+						"name": "Polyrhachis sericata",
+						"sourceName": "'Polyrhachis' 'sericata' (3)"
+					},
+					{
+						"slug": "formicidae-22",
+						"name": "Polyrhachis sericata",
+						"sourceName": "'Polyrhachis' 'sericata' (4)"
+					},
+					{
+						"slug": "formicidae-23",
+						"name": "Polyrhachis sexspinosa",
+						"sourceName": "'Polyrhachis' 'sexspinosa"
+					},
+					{
+						"slug": "formicidae-24",
+						"name": "Polyrhachis sexspinosa",
+						"sourceName": "'Polyrhachis' 'sexspinosa' (29)"
+					},
+					{
+						"slug": "formicidae-25",
+						"name": "Polyrhachis",
+						"isSpec": true,
+						"sourceName": "'Polyrhachis' spec (24)"
+					},
+					{
+						"slug": "formicidae-26",
+						"name": "Polyrhachis",
+						"isSpec": true,
+						"sourceName": "'Polyrhachis' spec (28)"
+					},
+					{
+						"slug": "formicidae-27",
+						"name": "Polyrhachis",
+						"isSpec": true,
+						"sourceName": "'Polyrhachis' spec (29)"
+					},
+					{
+						"slug": "formicidae-28",
+						"name": "Rhytidoponera",
+						"isSpec": true,
+						"sourceName": "'Rhytidoponera' spec"
+					},
+					{
+						"slug": "formicidae-29",
+						"sourceName": "_DSC0028_2_bauxmc"
+					},
+					{
+						"slug": "formicidae-30",
+						"sourceName": "_DSC0029_axsqxd"
+					},
+					{
+						"slug": "formicidae-31",
+						"sourceName": "_DSC0059_yihzxz"
+					},
+					{
+						"slug": "formicidae-32",
+						"sourceName": "_DSC0065_xowpj1"
+					},
+					{
+						"slug": "formicidae-33",
+						"sourceName": "_DSC0075_bxia7t"
+					},
+					{
+						"slug": "formicidae-34",
+						"sourceName": "_DSC0091_tulxhx"
+					},
+					{
+						"slug": "formicidae-35",
+						"sourceName": "_DSC0093_m1hxtj"
+					},
+					{
+						"slug": "formicidae-36",
+						"sourceName": "_DSC0094_3_qyoazo"
+					},
+					{
+						"slug": "formicidae-37",
+						"sourceName": "_DSC0172_2_rx27yx"
+					},
+					{
+						"slug": "formicidae-38",
+						"sourceName": "_DSC0192_cuyvrj"
+					},
+					{
+						"slug": "formicidae-39",
+						"sourceName": "1_c4apye"
+					}
+				]
+			},
+			{
+				"slug": "ichneumonidae",
+				"name": "Ichneumonidae",
+				"commonName": "Ichneumonid Wasps",
+				"title": "Ichneumonidae - Ichneumonid Wasps",
+				"images": [
+					{
+						"slug": "ichneumonidae-1",
+						"name": "Enicospilus",
+						"isSpec": true,
+						"sourceName": "'Enicospilus' spec"
+					},
+					{
+						"slug": "ichneumonidae-2",
+						"name": "Netelia",
+						"isSpec": true,
+						"sourceName": "'Netalia' spec"
+					},
+					{
+						"slug": "ichneumonidae-3",
+						"sourceName": "_DSC0017_k7o3ox"
+					},
+					{
+						"slug": "ichneumonidae-4",
+						"sourceName": "4_fhdefk"
+					},
+					{
+						"slug": "ichneumonidae-5",
+						"sourceName": "4_jonfb2"
+					},
+					{
+						"slug": "ichneumonidae-6",
+						"sourceName": "4_lh1jhf"
+					},
+					{
+						"slug": "ichneumonidae-7",
+						"sourceName": "5_f9rjxn"
+					},
+					{
+						"slug": "ichneumonidae-8",
+						"sourceName": "6_tuqglc"
+					}
+				]
+			},
+			{
+				"slug": "megachilidae",
+				"name": "Megachilidae",
+				"commonName": "Mason, Leafcutter, Carder, and Resin Bees",
+				"title": "Megachilidae - Mason, Leafcutter, Carder, and Resin Bees",
+				"images": [
+					{
+						"slug": "megachilidae-1",
+						"name": "Lithurgus",
+						"isSpec": true,
+						"sourceName": "'Lithurgus'' spec (2)"
+					},
+					{
+						"slug": "megachilidae-2",
+						"name": "Lithurgus",
+						"isSpec": true,
+						"sourceName": "'Lithurgus'' spec (6)"
+					},
+					{
+						"slug": "megachilidae-3",
+						"name": "Megachile",
+						"isSpec": true,
+						"sourceName": "'Megachile' spec (2)"
+					},
+					{
+						"slug": "megachilidae-4",
+						"name": "Megachile",
+						"isSpec": true,
+						"sourceName": "'Megachile' spec (3)"
+					},
+					{
+						"slug": "megachilidae-5",
+						"name": "Megachile",
+						"isSpec": true,
+						"sourceName": "'Megachile' spec (9)"
+					},
+					{
+						"slug": "megachilidae-6",
+						"name": "Megachile",
+						"isSpec": true,
+						"sourceName": "'Megachile' spec (91)"
+					},
+					{
+						"slug": "megachilidae-7",
+						"sourceName": "_DSC0142_cjf2f4"
+					},
+					{
+						"slug": "megachilidae-8",
+						"sourceName": "_DSC0148_hrp1jg"
+					},
+					{
+						"slug": "megachilidae-9",
+						"sourceName": "_DSC0149_m6w0dh"
+					}
+				]
+			},
+			{
+				"slug": "mutillidae",
+				"name": "Mutillidae",
+				"commonName": "Velvet Ants",
+				"title": "Mutillidae - Velvet Ants",
+				"images": [
+					{
+						"slug": "mutillidae-1",
+						"name": "Ephutomorpha paradisiaca",
+						"sourceName": "'Ephutomorpha' 'paradisiaca'"
+					}
+				]
+			},
+			{
+				"slug": "pompilidae",
+				"name": "Pompilidae",
+				"commonName": "Spider Wasps",
+				"title": "Pompilidae - Spider Wasps",
+				"images": [
+					{
+						"slug": "pompilidae-1",
+						"name": "Leptodialepis",
+						"isSpec": true,
+						"sourceName": "'Leptodialepis' spec"
+					},
+					{
+						"slug": "pompilidae-2",
+						"sourceName": "_DSC0008-1_fuhekg"
+					},
+					{
+						"slug": "pompilidae-3",
+						"sourceName": "_DSC0008_2_nhoppg"
+					},
+					{
+						"slug": "pompilidae-4",
+						"sourceName": "_DSC0022_bq9i7u"
+					},
+					{
+						"slug": "pompilidae-5",
+						"sourceName": "_DSC0025_bz6ka8"
+					},
+					{
+						"slug": "pompilidae-6",
+						"sourceName": "_DSC0234_u0ochc"
+					},
+					{
+						"slug": "pompilidae-7",
+						"sourceName": "_DSC0236_ey39dz"
+					},
+					{
+						"slug": "pompilidae-8",
+						"sourceName": "2_l8gr1x"
+					},
+					{
+						"slug": "pompilidae-9",
+						"sourceName": "3_bwkaed"
+					},
+					{
+						"slug": "pompilidae-10",
+						"sourceName": "3_mgjfjr"
+					},
+					{
+						"slug": "pompilidae-11",
+						"sourceName": "3_nxijxj"
+					},
+					{
+						"slug": "pompilidae-12",
+						"sourceName": "4_mqmihz"
+					},
+					{
+						"slug": "pompilidae-13",
+						"sourceName": "SW_dl3dx9"
+					}
+				]
+			},
+			{
+				"slug": "scoliidae",
+				"name": "Scoliidae",
+				"commonName": "Scoliid Wasps",
+				"title": "Scoliidae - Scoliid Wasps",
+				"images": [
+					{
+						"slug": "scoliidae-1",
+						"sourceName": "_DSC0150_pbnsa3"
+					},
+					{
+						"slug": "scoliidae-2",
+						"sourceName": "1_tb5ujv"
+					}
+				]
+			},
+			{
+				"slug": "sphecidae",
+				"name": "Sphecidae",
+				"commonName": "Thread-waisted Wasps",
+				"title": "Sphecidae - Thread-waisted Wasps",
+				"images": [
+					{
+						"slug": "sphecidae-1",
+						"name": "Isodontia",
+						"isSpec": true,
+						"sourceName": "'Isodontia' spec"
+					},
+					{
+						"slug": "sphecidae-2",
+						"sourceName": "5_ypg28z"
+					},
+					{
+						"slug": "sphecidae-3",
+						"sourceName": "10_bqsr4y"
+					},
+					{
+						"slug": "sphecidae-4",
+						"sourceName": "11_zcwwed"
+					},
+					{
+						"slug": "sphecidae-5",
+						"sourceName": "12_piahgb"
+					}
+				]
+			},
+			{
+				"slug": "vespidae",
+				"name": "Vespidae",
+				"commonName": "Hornets, Paper Wasps, Potter Wasps, and Allies",
+				"title": "Vespidae - Hornets, Paper Wasps, Potter Wasps, and Allies",
+				"images": [
+					{
+						"slug": "vespidae-1",
+						"name": "Eudiscoelius viridis",
+						"sourceName": "'Eudiscoelius' 'viridis'"
+					},
+					{
+						"slug": "vespidae-2",
+						"name": "Eudiscoelius",
+						"isSpec": true,
+						"sourceName": "Eudiscoelius_spec_kifryg"
+					},
+					{
+						"slug": "vespidae-3",
+						"name": "Polistes",
+						"isSpec": true,
+						"sourceName": "'Polistes' spec"
+					},
+					{
+						"slug": "vespidae-4",
+						"name": "Polistes",
+						"isSpec": true,
+						"sourceName": "Polistes_spec_2_ufp4p9"
+					},
+					{
+						"slug": "vespidae-5",
+						"name": "Polistes",
+						"isSpec": true,
+						"sourceName": "'Polistes' spec (20)"
+					},
+					{
+						"slug": "vespidae-6",
+						"name": "Polistes",
+						"isSpec": true,
+						"sourceName": "'Polistes' spec (21)"
+					},
+					{
+						"slug": "vespidae-7",
+						"name": "Polistes",
+						"isSpec": true,
+						"sourceName": "'Polistes' spec (22)"
+					},
+					{
+						"slug": "vespidae-8",
+						"name": "Polistes",
+						"isSpec": true,
+						"sourceName": "'Polistes' spec (23)"
+					},
+					{
+						"slug": "vespidae-9",
+						"name": "Polistes",
+						"isSpec": true,
+						"sourceName": "'Polistes' spec (26)"
+					},
+					{
+						"slug": "vespidae-10",
+						"name": "Rhynchium mirabile expolitum",
+						"sourceName": "'Rhynchium' 'mirabile' 'expolitum'"
+					},
+					{
+						"slug": "vespidae-11",
+						"name": "Rhynchium mirabile expolitum",
+						"sourceName": "'Rhynchium' 'mirabile' 'expolitum' (2)"
+					},
+					{
+						"slug": "vespidae-12",
+						"name": "Rhynchium mirabile expolitum",
+						"sourceName": "'Rhynchium' 'mirabile' 'expolitum' (8)"
+					},
+					{
+						"slug": "vespidae-13",
+						"name": "Ropalidia",
+						"isSpec": true,
+						"sourceName": "'Ropalidia' spec"
+					},
+					{
+						"slug": "vespidae-14",
+						"name": "Ropalidia",
+						"isSpec": true,
+						"sourceName": "'Ropalidia' spec (2)"
+					},
+					{
+						"slug": "vespidae-15",
+						"name": "Ropalidia",
+						"isSpec": true,
+						"sourceName": "'Ropalidia' spec (91)"
+					},
+					{
+						"slug": "vespidae-16",
+						"name": "Ropalidia",
+						"isSpec": true,
+						"sourceName": "'Ropalidia' spec (92)"
+					},
+					{
+						"slug": "vespidae-17",
+						"name": "Vespa affinis",
+						"sourceName": "'Vespa' 'affinis'"
+					},
+					{
+						"slug": "vespidae-18",
+						"sourceName": "_DSC0409-2_tstjrc"
+					},
+					{
+						"slug": "vespidae-19",
+						"sourceName": "1_n2s5yh"
+					},
+					{
+						"slug": "vespidae-20",
+						"sourceName": "2pottmas2_kkczof"
+					},
+					{
+						"slug": "vespidae-21",
+						"sourceName": "6_u98obo"
+					},
+					{
+						"slug": "vespidae-22",
+						"sourceName": "7_zmlmdu"
+					}
+				]
+			}
+		]
+	}
+}

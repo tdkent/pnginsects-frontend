@@ -1,0 +1,171 @@
+{
+	"data": {
+		"name": "Dragonflies",
+		"slug": "dragonflies",
+		"title": "Dragonflies",
+		"description": "See photos of dragonflies from Papua New Guinea, with tips on identifying them by body shape, eyes and the position of their wings at rest.",
+		"families": [
+			{
+				"slug": "libellulidae",
+				"name": "Libellulidae",
+				"commonName": "Skimmers",
+				"title": "Libellulidae - Skimmers",
+				"images": [
+					{
+						"slug": "libellulidae-1",
+						"name": "Agrionoptera insignis",
+						"sourceName": "'Agrionoptera' 'insignis'"
+					},
+					{
+						"slug": "libellulidae-2",
+						"name": "Diplacina",
+						"isSpec": true,
+						"sourceName": "'Diplacina' spec"
+					},
+					{
+						"slug": "libellulidae-3",
+						"name": "Nannophlebia",
+						"isSpec": true,
+						"sourceName": "'Nannophlebia' spec"
+					},
+					{
+						"slug": "libellulidae-4",
+						"name": "Neurothemis decora",
+						"sourceName": "'Neurothemis' 'decora'"
+					},
+					{
+						"slug": "libellulidae-5",
+						"name": "Neurothemis decora",
+						"sourceName": "'Neurothemis' 'decora' (2)"
+					},
+					{
+						"slug": "libellulidae-6",
+						"name": "Neurothemis papuensis",
+						"sourceName": "'Neurothemis' 'papuensis'"
+					},
+					{
+						"slug": "libellulidae-7",
+						"name": "Neurothemis papuensis",
+						"sourceName": "'Neurothemis' 'papuensis' (2)"
+					},
+					{
+						"slug": "libellulidae-8",
+						"name": "Neurothemis papuensis",
+						"sourceName": "'Neurothemis' 'papuensis' (3)"
+					},
+					{
+						"slug": "libellulidae-9",
+						"name": "Neurothemis stigmatizans",
+						"sourceName": "'Neurothemis' 'stigmatizans'"
+					},
+					{
+						"slug": "libellulidae-10",
+						"name": "Neurothemis stigmatizans bramina",
+						"sourceName": "'Neurothemis' 'stigmatizans' ssp. 'bramina'"
+					},
+					{
+						"slug": "libellulidae-11",
+						"name": "Neurothemis stigmatizans bramina",
+						"sourceName": "'Neurothemis' 'stigmatizans' ssp. 'bramina' (2)"
+					},
+					{
+						"slug": "libellulidae-12",
+						"name": "Neurothemis",
+						"isSpec": true,
+						"sourceName": "'Neurothemis' spec (11)"
+					},
+					{
+						"slug": "libellulidae-13",
+						"name": "Neurothemis",
+						"isSpec": true,
+						"sourceName": "'Neurothemis' spec (12)"
+					},
+					{
+						"slug": "libellulidae-14",
+						"name": "Orthetrum glaucum",
+						"commonName": "Blue Marsh Hawk",
+						"sourceName": "'Orthetrum' 'glaucum' - Blue Marsh Hawk"
+					},
+					{
+						"slug": "libellulidae-15",
+						"name": "Orthetrum serapia",
+						"sourceName": "'Orthetrum' 'serapia'"
+					},
+					{
+						"slug": "libellulidae-16",
+						"name": "Orthetrum villosovittatum",
+						"sourceName": "'Orthetrum' 'villosovittatum'"
+					},
+					{
+						"slug": "libellulidae-17",
+						"name": "Orthetrum villosovittatum",
+						"commonName": "Fiery Skimmer",
+						"sourceName": "'Orthetrum' 'villosovittatum' - Fiery Skimmer"
+					},
+					{
+						"slug": "libellulidae-18",
+						"name": "Orthetrum villosovittatum",
+						"sourceName": "'Orthetrum' 'villosovittatum' (2)"
+					},
+					{
+						"slug": "libellulidae-19",
+						"name": "Orthetrum villosovittatum",
+						"sourceName": "'Orthetrum' 'villosovittatum' (3)"
+					},
+					{
+						"slug": "libellulidae-20",
+						"name": "Protorthemis coronata",
+						"sourceName": "'Protorthemis' 'coronata'"
+					},
+					{
+						"slug": "libellulidae-21",
+						"name": "Protorthemis coronata",
+						"sourceName": "'Protorthemis' 'coronata' (2)"
+					},
+					{
+						"slug": "libellulidae-22",
+						"name": "Tetrathemis irregularis",
+						"commonName": "Rainforest Elf",
+						"sourceName": "'Tetrathemis' 'irregularis' - Rainforest Elf"
+					},
+					{
+						"slug": "libellulidae-23",
+						"sourceName": "_DSC0054_2_zycpme"
+					},
+					{
+						"slug": "libellulidae-24",
+						"sourceName": "_DSC0236_cgsifo"
+					},
+					{
+						"slug": "libellulidae-25",
+						"sourceName": "_DSC0243_m9kgob"
+					},
+					{
+						"slug": "libellulidae-26",
+						"sourceName": "2_mncezw"
+					},
+					{
+						"slug": "libellulidae-27",
+						"sourceName": "3_vw2s2b"
+					},
+					{
+						"slug": "libellulidae-28",
+						"sourceName": "5_biko5g"
+					},
+					{
+						"slug": "libellulidae-29",
+						"sourceName": "6_jpw88h"
+					},
+					{
+						"slug": "libellulidae-30",
+						"sourceName": "7_u95xcy"
+					},
+					{
+						"slug": "libellulidae-31",
+						"sourceName": "8_qka7ce"
+					}
+				]
+			}
+		]
+	}
+}

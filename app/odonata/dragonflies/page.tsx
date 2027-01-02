@@ -3,31 +3,30 @@ import ImageGallery from "@/components/images/ImageGallery";
 import MobileSubnav from "@/components/pages/MobileSubnav";
 import PageHeader from "@/components/pages/PageHeader";
 import Subnav from "@/components/pages/Subnav";
+import { data } from "@/data/dragonflies.json";
 import dragonfly from "@/public/dragonfly.png";
-import { NavName } from "@/utils/models";
 
 export const metadata: Metadata = {
-	title: "Dragonflies | Insects of Papua New Guinea",
-	description:
-		"Explore Papua New Guinea's unique dragonflies through text and an image gallery.",
+	title: data.title,
+	description: data.description,
 };
 
 export default function Dragonflies() {
 	return (
 		<>
-			<MobileSubnav name={NavName.dragonfiles} />
+			<MobileSubnav name={data.name} />
 			<div className="page-wrapper">
 				<article className="article-container">
-					<PageHeader text="Dragonflies" src={dragonfly} altText="Dragonfly" />
+					<PageHeader text={data.title} src={dragonfly} altText="Dragonfly" />
 					<section className="intro">
 						<div className="intro-text">
 							<p>
 								Dragonflies belong to the order Odonata. Dragonflies are
 								commonly found near freshwater habitats, where they lay their
 								eggs and spend their nymph stage underwater. There are around
-								175 species in New Guinea, its satellite islands and the Bismark
-								Archipelago. Most species and some genera are not found
-								elsehwere.
+								175 species in New Guinea, its satellite islands and the
+								Bismarck Archipelago. Most species and some genera are not found
+								elsewhere.
 							</p>
 							<p>
 								<strong>Identification Tips:</strong> To identify dragonflies,
@@ -38,9 +37,9 @@ export default function Dragonflies() {
 								Ictinogomphus australis)
 							</p>
 						</div>
-						<Subnav name={NavName.dragonfiles} />
+						<Subnav name={data.name} />
 					</section>
-					<ImageGallery name={NavName.dragonfiles} />
+					<ImageGallery name={data.name} />
 				</article>
 			</div>
 		</>

@@ -1,0 +1,1905 @@
+{
+	"data": {
+		"name": "Butterflies",
+		"slug": "butterflies",
+		"title": "Butterflies",
+		"description": "See photos of butterflies from Papua New Guinea, with tips on identifying them by body shape, wings, clubbed antennae and colour patterns.",
+		"families": [
+			{
+				"slug": "hesperiidae",
+				"name": "Hesperiidae",
+				"commonName": "Skippers",
+				"title": "Hesperiidae - Skippers",
+				"images": [
+					{
+						"slug": "hesperiidae-1",
+						"name": "Allora doleschallii",
+						"commonName": "Peacock Awl",
+						"sourceName": "'Allora' 'doleschallii' - Peacock Awl"
+					},
+					{
+						"slug": "hesperiidae-2",
+						"name": "Arrhenes dschilus",
+						"commonName": "Scrub Darter",
+						"sourceName": "'Arrhenes' 'dschilus' - Scrub Darter"
+					},
+					{
+						"slug": "hesperiidae-3",
+						"name": "Arrhenes dschilus",
+						"commonName": "Scrub Darter",
+						"sourceName": "'Arrhenes' 'dschilus' - Scrub Darter (21)"
+					},
+					{
+						"slug": "hesperiidae-4",
+						"name": "Arrhenes marnas",
+						"commonName": "Swamp Darter",
+						"sourceName": "'Arrhenes' 'marnas' - Swamp Darter (34)"
+					},
+					{
+						"slug": "hesperiidae-5",
+						"name": "Choaspes hemixanthus",
+						"commonName": "Orange Red Skirt",
+						"sourceName": "'Choaspes' 'hemixanthus' - Orange Red Skirt"
+					},
+					{
+						"slug": "hesperiidae-6",
+						"name": "Choaspes hemixanthus",
+						"commonName": "Orange Red Skirt",
+						"sourceName": "'Choaspes' 'hemixanthus' - Orange Red Skirt (2)"
+					},
+					{
+						"slug": "hesperiidae-7",
+						"name": "Mimene miltias",
+						"sourceName": "'Mimene' 'miltias'"
+					},
+					{
+						"slug": "hesperiidae-8",
+						"name": "Mimene miltias",
+						"sourceName": "'Mimene' 'miltias' (2)"
+					},
+					{
+						"slug": "hesperiidae-9",
+						"name": "Notocrypta renardi",
+						"sourceName": "'Notocrypta' 'renardi' (25)"
+					},
+					{
+						"slug": "hesperiidae-10",
+						"name": "Notocrypta renardi",
+						"sourceName": "'Notocrypta' 'renardi' (26)"
+					},
+					{
+						"slug": "hesperiidae-11",
+						"name": "Notocrypta renardi",
+						"sourceName": "'Notocrypta' 'renardi' (28)"
+					},
+					{
+						"slug": "hesperiidae-12",
+						"name": "Notocrypta renardi",
+						"sourceName": "'Notocrypta' 'renardi' (29)"
+					},
+					{
+						"slug": "hesperiidae-13",
+						"name": "Notocrypta",
+						"isSpec": true,
+						"sourceName": "'Notocrypta' spec"
+					},
+					{
+						"slug": "hesperiidae-14",
+						"name": "Notocrypta",
+						"isSpec": true,
+						"sourceName": "'Notocrypta' spec (2)"
+					},
+					{
+						"slug": "hesperiidae-15",
+						"name": "Notocrypta",
+						"isSpec": true,
+						"sourceName": "'Notocrypta' spec (3)"
+					},
+					{
+						"slug": "hesperiidae-16",
+						"name": "Notocrypta",
+						"isSpec": true,
+						"sourceName": "'Notocrypta' spec (5)"
+					},
+					{
+						"slug": "hesperiidae-17",
+						"name": "Notocrypta",
+						"isSpec": true,
+						"sourceName": "'Notocrypta' spec (6)"
+					},
+					{
+						"slug": "hesperiidae-18",
+						"name": "Ocybadistes ardea",
+						"commonName": "Dark Orange Dart",
+						"sourceName": "'Ocybadistes' 'ardea' - Dark Orange Dart"
+					},
+					{
+						"slug": "hesperiidae-19",
+						"name": "Ocybadistes flavovittatus",
+						"commonName": "Narrow-brand Grass Dart",
+						"sourceName": "'Ocybadistes' 'flavovittatus' - Narrow-brand Grass Dart"
+					},
+					{
+						"slug": "hesperiidae-20",
+						"name": "Pelopidas",
+						"isSpec": true,
+						"sourceName": "'Pelopidas' spec"
+					},
+					{
+						"slug": "hesperiidae-21",
+						"name": "Pelopidas",
+						"isSpec": true,
+						"sourceName": "'Pelopidas' spec (2)"
+					},
+					{
+						"slug": "hesperiidae-22",
+						"name": "Sabera caesina",
+						"commonName": "White-clubbed Swift",
+						"sourceName": "'Sabera' 'caesina' - White-clubbed Swift"
+					},
+					{
+						"slug": "hesperiidae-23",
+						"name": "Suniana sunias",
+						"commonName": "Wide-brand Grass-Dart",
+						"sourceName": "'Suniana' 'sunias' - Wide-brand Grass Dart"
+					},
+					{
+						"slug": "hesperiidae-24",
+						"name": "Suniana sunias",
+						"commonName": "Wide-brand Grass-Dart",
+						"sourceName": "'Suniana' 'sunias' - Wide-brand Grass-Dart (25)"
+					},
+					{
+						"slug": "hesperiidae-25",
+						"name": "Suniana sunias",
+						"commonName": "Wide-brand Grass-Dart",
+						"sourceName": "'Suniana' 'sunias' - Wide-brand Grass-Dart (35)"
+					},
+					{
+						"slug": "hesperiidae-26",
+						"name": "Suniana sunias",
+						"commonName": "Wide-brand Grass-Dart",
+						"sourceName": "'Suniana' 'sunias' - Wide-brand Grass-Dart (36)"
+					},
+					{
+						"slug": "hesperiidae-27",
+						"name": "Tagiades japetus",
+						"commonName": "Pied Flat",
+						"sourceName": "'Tagiades' 'japetus' - Pied Flat"
+					},
+					{
+						"slug": "hesperiidae-28",
+						"name": "Tagiades trebellius",
+						"sourceName": "'Tagiades' 'trebellius'"
+					},
+					{
+						"slug": "hesperiidae-29",
+						"name": "Tagiades trebellius",
+						"sourceName": "'Tagiades' 'trebellius' (25)"
+					},
+					{
+						"slug": "hesperiidae-30",
+						"name": "Tagiades trebellius",
+						"sourceName": "'Tagiades' 'trebellius' (26)"
+					},
+					{
+						"slug": "hesperiidae-31",
+						"name": "Telicota kezia",
+						"sourceName": "'Telicota' 'kezia'"
+					},
+					{
+						"slug": "hesperiidae-32",
+						"name": "Telicota",
+						"isSpec": true,
+						"sourceName": "'Telicota' spec"
+					},
+					{
+						"slug": "hesperiidae-33",
+						"name": "Toxidia arfakensis",
+						"sourceName": "'Toxidia' 'arfakensis'"
+					},
+					{
+						"slug": "hesperiidae-34",
+						"name": "Toxidia arfakensis",
+						"sourceName": "'Toxidia' 'arfakensis' (2)"
+					},
+					{
+						"slug": "hesperiidae-35",
+						"name": "Toxidia arfakensis",
+						"sourceName": "'Toxidia' 'arfakensis' (3)"
+					},
+					{
+						"slug": "hesperiidae-36",
+						"sourceName": "_DSC0023_2_m9lch7"
+					},
+					{
+						"slug": "hesperiidae-37",
+						"sourceName": "_DSC0065_xyxu3s"
+					},
+					{
+						"slug": "hesperiidae-38",
+						"sourceName": "_DSC0140_2_xdrdw8"
+					},
+					{
+						"slug": "hesperiidae-39",
+						"sourceName": "_DSC0148_b7yvsu"
+					},
+					{
+						"slug": "hesperiidae-40",
+						"sourceName": "_DSC0149_wf6rqg"
+					},
+					{
+						"slug": "hesperiidae-41",
+						"sourceName": "_DSC0151_wq2v0e"
+					},
+					{
+						"slug": "hesperiidae-42",
+						"sourceName": "_DSC0152_bjjmby"
+					},
+					{
+						"slug": "hesperiidae-43",
+						"sourceName": "_DSC0280_nrm1bj"
+					},
+					{
+						"slug": "hesperiidae-44",
+						"sourceName": "_DSC0484_mhnkin"
+					},
+					{
+						"slug": "hesperiidae-45",
+						"sourceName": "_DSC0875_l5kf16"
+					},
+					{
+						"slug": "hesperiidae-46",
+						"sourceName": "1_kc9ti3"
+					},
+					{
+						"slug": "hesperiidae-47",
+						"sourceName": "2_pcp9ds"
+					},
+					{
+						"slug": "hesperiidae-48",
+						"sourceName": "3_qvjxfe"
+					},
+					{
+						"slug": "hesperiidae-49",
+						"sourceName": "4_bpsin1"
+					},
+					{
+						"slug": "hesperiidae-50",
+						"sourceName": "5_ydsgsd"
+					},
+					{
+						"slug": "hesperiidae-51",
+						"sourceName": "6_b8ci3t"
+					},
+					{
+						"slug": "hesperiidae-52",
+						"sourceName": "7_fhnpww"
+					},
+					{
+						"slug": "hesperiidae-53",
+						"sourceName": "8_jaaxzb"
+					},
+					{
+						"slug": "hesperiidae-54",
+						"sourceName": "9_leta1w"
+					},
+					{
+						"slug": "hesperiidae-55",
+						"sourceName": "10_kjy2fx"
+					},
+					{
+						"slug": "hesperiidae-56",
+						"sourceName": "14_w3tyy4"
+					},
+					{
+						"slug": "hesperiidae-57",
+						"sourceName": "15_rxlrgj"
+					},
+					{
+						"slug": "hesperiidae-58",
+						"sourceName": "17_cwsmhy"
+					}
+				]
+			},
+			{
+				"slug": "lycaenidae",
+				"name": "Lycaenidae",
+				"commonName": "Gossamer-winged Butterflies",
+				"title": "Lycaenidae - Gossamer-winged Butterflies",
+				"images": [
+					{
+						"slug": "lycaenidae-1",
+						"name": "Anthene",
+						"isSpec": true,
+						"sourceName": "'Anthene' spec"
+					},
+					{
+						"slug": "lycaenidae-2",
+						"name": "Anthene",
+						"isSpec": true,
+						"sourceName": "'Anthene' spec (2)"
+					},
+					{
+						"slug": "lycaenidae-3",
+						"name": "Anthene",
+						"isSpec": true,
+						"sourceName": "'Anthene' spec (92)"
+					},
+					{
+						"slug": "lycaenidae-4",
+						"name": "Arhopala aexone",
+						"sourceName": "'Arhopala' 'aexone'"
+					},
+					{
+						"slug": "lycaenidae-5",
+						"name": "Arhopala aexone",
+						"sourceName": "'Arhopala' 'aexone' (76)"
+					},
+					{
+						"slug": "lycaenidae-6",
+						"name": "Arhopala antharita",
+						"sourceName": "'Arhopala' 'antharita'"
+					},
+					{
+						"slug": "lycaenidae-7",
+						"name": "Arhopala thamyras",
+						"sourceName": "'Arhopala thamyras'"
+					},
+					{
+						"slug": "lycaenidae-8",
+						"name": "Arhopala",
+						"isSpec": true,
+						"sourceName": "'Arhopala' spec"
+					},
+					{
+						"slug": "lycaenidae-9",
+						"name": "Arhopala",
+						"isSpec": true,
+						"sourceName": "'Arhopala' spec (25)"
+					},
+					{
+						"slug": "lycaenidae-10",
+						"name": "Arhopala",
+						"isSpec": true,
+						"sourceName": "'Arhopala' spec (26)"
+					},
+					{
+						"slug": "lycaenidae-11",
+						"name": "Arhopala",
+						"isSpec": true,
+						"sourceName": "'Arhopala' spec (28)"
+					},
+					{
+						"slug": "lycaenidae-12",
+						"name": "Arhopala",
+						"isSpec": true,
+						"sourceName": "'Arhopala' spec (30)"
+					},
+					{
+						"slug": "lycaenidae-13",
+						"name": "Arhopala",
+						"isSpec": true,
+						"sourceName": "'Arhopala' spec (51)"
+					},
+					{
+						"slug": "lycaenidae-14",
+						"name": "Arhopala",
+						"isSpec": true,
+						"sourceName": "'Arhopala' spec (92)"
+					},
+					{
+						"slug": "lycaenidae-15",
+						"name": "Caleta mindarus",
+						"sourceName": "'Caleta' 'mindarus'"
+					},
+					{
+						"slug": "lycaenidae-16",
+						"name": "Catochrysops panormus",
+						"commonName": "Silver Forget-Me-Not",
+						"sourceName": "'Catochrysops' 'panormus' - Silver Forget-Me-Not (26)"
+					},
+					{
+						"slug": "lycaenidae-17",
+						"name": "Catochrysops",
+						"isSpec": true,
+						"sourceName": "'Catochrysops' spec"
+					},
+					{
+						"slug": "lycaenidae-18",
+						"name": "Catopyrops ancyra",
+						"commonName": "Ancyra Blue",
+						"sourceName": "'Catopyrops' 'ancyra' - Ancyra Blue"
+					},
+					{
+						"slug": "lycaenidae-19",
+						"name": "Danis danis",
+						"commonName": "Large Green-banded Blue",
+						"sourceName": "'Danis' 'danis' - Large Green-banded Blue (2)"
+					},
+					{
+						"slug": "lycaenidae-20",
+						"name": "Danis perpheres",
+						"sourceName": "'Danis' 'perpheres'"
+					},
+					{
+						"slug": "lycaenidae-21",
+						"name": "Deudorix",
+						"isSpec": true,
+						"sourceName": "'Deudorix' spec"
+					},
+					{
+						"slug": "lycaenidae-22",
+						"name": "Erysichton lineatus",
+						"commonName": "Hairy Line-Blue",
+						"sourceName": "'Erysichton' 'lineatus' - Hairy Line-Blue"
+					},
+					{
+						"slug": "lycaenidae-23",
+						"name": "Hypochrysops chrysargyra",
+						"commonName": "King Jewel",
+						"sourceName": "'Hypochrysops' 'chrysargyra' - King Jewel"
+					},
+					{
+						"slug": "lycaenidae-24",
+						"name": "Hypochrysops pythias",
+						"commonName": "Peacock Jewel",
+						"sourceName": "'Hypochrysops' 'pythias' - Peacock Jewel"
+					},
+					{
+						"slug": "lycaenidae-25",
+						"name": "Hypochrysops pythias",
+						"commonName": "Peacock Jewel",
+						"sourceName": "'Hypochrysops' 'pythias' - Peacock Jewel (3)"
+					},
+					{
+						"slug": "lycaenidae-26",
+						"name": "Hypolycaena phorbas",
+						"commonName": "Black-spotted Flash",
+						"sourceName": "'Hypolycaena' 'phorbas' - Black-spotted Flash (2)"
+					},
+					{
+						"slug": "lycaenidae-27",
+						"name": "Hypolycaena phorbas",
+						"commonName": "Black-spotted Flash",
+						"sourceName": "'Hypolycaena' 'phorbas' - Black-spotted Flash (3)"
+					},
+					{
+						"slug": "lycaenidae-28",
+						"name": "Ionolyce helicon",
+						"commonName": "Pointed Line Blue",
+						"sourceName": "'Ionolyce' 'helicon' - Pointed Line Blue"
+					},
+					{
+						"slug": "lycaenidae-29",
+						"name": "Jamides aetherialis",
+						"sourceName": "'Jamides' 'aetherialis'"
+					},
+					{
+						"slug": "lycaenidae-30",
+						"name": "Jamides amarauge",
+						"commonName": "Shining Cerulean",
+						"sourceName": "'Jamides' 'amarauge' - Shining Cerulean"
+					},
+					{
+						"slug": "lycaenidae-31",
+						"name": "Jamides amarauge",
+						"commonName": "Shining Cerulean",
+						"sourceName": "'Jamides' 'amarauge' - Shining Cerulean (2)"
+					},
+					{
+						"slug": "lycaenidae-32",
+						"name": "Jamides celeno",
+						"commonName": "Common Cerulean",
+						"sourceName": "'Jamides' 'celeno' - Common Cerulean"
+					},
+					{
+						"slug": "lycaenidae-33",
+						"name": "Jamides celeno",
+						"commonName": "Common Cerulean",
+						"sourceName": "'Jamides' 'celeno' - Common Cerulean (2)"
+					},
+					{
+						"slug": "lycaenidae-34",
+						"name": "Jamides celeno",
+						"commonName": "Common Cerulean",
+						"sourceName": "'Jamides' 'celeno' - Common Cerulean (3)"
+					},
+					{
+						"slug": "lycaenidae-35",
+						"name": "Jamides coritus",
+						"sourceName": "'Jamides' 'coritus'"
+					},
+					{
+						"slug": "lycaenidae-36",
+						"name": "Jamides reverdini",
+						"sourceName": "'Jamides' 'reverdini'"
+					},
+					{
+						"slug": "lycaenidae-37",
+						"name": "Jamides",
+						"isSpec": true,
+						"sourceName": "'Jamides' spec"
+					},
+					{
+						"slug": "lycaenidae-38",
+						"name": "Jamides",
+						"isSpec": true,
+						"sourceName": "'Jamides' spec (2)"
+					},
+					{
+						"slug": "lycaenidae-39",
+						"name": "Jamides",
+						"isSpec": true,
+						"sourceName": "'Jamides' spec (3)"
+					},
+					{
+						"slug": "lycaenidae-40",
+						"name": "Megisba strongyle",
+						"commonName": "Small Pied Blue",
+						"sourceName": "'Megisba' 'strongyle' - Small Pied Blue"
+					},
+					{
+						"slug": "lycaenidae-41",
+						"name": "Nacaduba kurava",
+						"commonName": "Transparent 6-line Blue",
+						"sourceName": "'Nacaduba' 'kurava' - Transparent 6-line Blue"
+					},
+					{
+						"slug": "lycaenidae-42",
+						"name": "Nacaduba major",
+						"sourceName": "'Nacaduba' 'major'"
+					},
+					{
+						"slug": "lycaenidae-43",
+						"name": "Nacaduba tristis",
+						"sourceName": "'Nacaduba' 'tristis'"
+					},
+					{
+						"slug": "lycaenidae-44",
+						"name": "Nacaduba",
+						"isSpec": true,
+						"sourceName": "'Nacaduba' spec"
+					},
+					{
+						"slug": "lycaenidae-45",
+						"name": "Nacaduba",
+						"isSpec": true,
+						"sourceName": "'Nacaduba' spec (2)"
+					},
+					{
+						"slug": "lycaenidae-46",
+						"name": "Nacaduba",
+						"isSpec": true,
+						"sourceName": "'Nacaduba' spec (3)"
+					},
+					{
+						"slug": "lycaenidae-47",
+						"name": "Philiris innotata",
+						"commonName": "Purple Moonbeam",
+						"sourceName": "'Philiris' 'innotata' - Purple Moonbeam"
+					},
+					{
+						"slug": "lycaenidae-48",
+						"name": "Philiris",
+						"isSpec": true,
+						"sourceName": "'Philiris' spec"
+					},
+					{
+						"slug": "lycaenidae-49",
+						"name": "Philiris",
+						"isSpec": true,
+						"sourceName": "'Philiris' spec (2)"
+					},
+					{
+						"slug": "lycaenidae-50",
+						"name": "Philiris",
+						"isSpec": true,
+						"sourceName": "'Philiris' spec (3)"
+					},
+					{
+						"slug": "lycaenidae-51",
+						"name": "Philiris",
+						"isSpec": true,
+						"sourceName": "'Philiris' spec (26)"
+					},
+					{
+						"slug": "lycaenidae-52",
+						"name": "Philiris",
+						"isSpec": true,
+						"sourceName": "'Philiris' spec (27)"
+					},
+					{
+						"slug": "lycaenidae-53",
+						"name": "Philiris",
+						"isSpec": true,
+						"sourceName": "'Philiris' spec (29)"
+					},
+					{
+						"slug": "lycaenidae-54",
+						"name": "Pithecops dionisius",
+						"commonName": "Pied Blue",
+						"sourceName": "'Pithecops' 'dionisius' - Pied Blue (25)"
+					},
+					{
+						"slug": "lycaenidae-55",
+						"name": "Prosotas dubiosa",
+						"commonName": "Tailless Lineblue",
+						"sourceName": "'Prosotas' 'dubiosa' - Tailless lineblue"
+					},
+					{
+						"slug": "lycaenidae-56",
+						"name": "Prosotas nora",
+						"commonName": "Common Line Blue",
+						"sourceName": "'Prosotas' 'nora' - Common Line Blue"
+					},
+					{
+						"slug": "lycaenidae-57",
+						"name": "Psychonotis caelius",
+						"commonName": "Small Green Banded Blue",
+						"sourceName": "'Psychonotis' 'caelius' - Small Green Banded Blue (2)"
+					},
+					{
+						"slug": "lycaenidae-58",
+						"name": "Psychonotis caelius",
+						"commonName": "Small Green Banded Blue",
+						"sourceName": "'Psychonotis' 'caelius' - Small Green Banded Blue (25)"
+					},
+					{
+						"slug": "lycaenidae-59",
+						"name": "Sahulana scintillata",
+						"commonName": "Glistening Blue",
+						"sourceName": "'Sahulana' 'scintillata' - Glistening Blue"
+					},
+					{
+						"slug": "lycaenidae-60",
+						"name": "Udara cardia",
+						"commonName": "Delicate Blue",
+						"sourceName": "'Udara' 'cardia' - Delicate Blue"
+					},
+					{
+						"slug": "lycaenidae-61",
+						"name": "Udara dilecta",
+						"commonName": "Pale Hedge Blue",
+						"sourceName": "'Udara' 'dilecta'- Pale Hedge Blue"
+					},
+					{
+						"slug": "lycaenidae-62",
+						"name": "Upolampes evena",
+						"sourceName": "'Upolampes' 'evena'"
+					},
+					{
+						"slug": "lycaenidae-63",
+						"name": "Zizina otis",
+						"commonName": "Lesser Grass Blue",
+						"sourceName": "'Zizina' 'otis' - Lesser Grass Blue"
+					},
+					{
+						"slug": "lycaenidae-64",
+						"name": "Zizula hylax",
+						"commonName": "Tiny Grass Blue",
+						"sourceName": "'Zizula' 'hylax' - Tiny Grass Blue (2)"
+					},
+					{
+						"slug": "lycaenidae-65",
+						"sourceName": "_DSC0028_juppew"
+					},
+					{
+						"slug": "lycaenidae-66",
+						"sourceName": "_DSC0031_csm64a"
+					},
+					{
+						"slug": "lycaenidae-67",
+						"sourceName": "_DSC0049_zszcif"
+					},
+					{
+						"slug": "lycaenidae-68",
+						"sourceName": "_DSC0061_eqmlxk"
+					},
+					{
+						"slug": "lycaenidae-69",
+						"sourceName": "_DSC0114_pdwdzc"
+					},
+					{
+						"slug": "lycaenidae-70",
+						"sourceName": "2_tej3re"
+					},
+					{
+						"slug": "lycaenidae-71",
+						"sourceName": "3_nml9mr"
+					},
+					{
+						"slug": "lycaenidae-72",
+						"sourceName": "5_php5me"
+					},
+					{
+						"slug": "lycaenidae-73",
+						"sourceName": "6_iof4s0"
+					},
+					{
+						"slug": "lycaenidae-74",
+						"sourceName": "11_st584k"
+					},
+					{
+						"slug": "lycaenidae-75",
+						"sourceName": "12_tbbw4k"
+					},
+					{
+						"slug": "lycaenidae-76",
+						"sourceName": "14_eh79fr"
+					}
+				]
+			},
+			{
+				"slug": "nymphalidae",
+				"name": "Nymphalidae",
+				"commonName": "Brush-footed Butterflies",
+				"title": "Nymphalidae - Brush-footed Butterflies",
+				"images": [
+					{
+						"slug": "nymphalidae-1",
+						"name": "Cethosia cydippe",
+						"commonName": "Eastern Red Lacewing",
+						"sourceName": "'Cethosia' 'cydippe' - Eastern Red Lacewing"
+					},
+					{
+						"slug": "nymphalidae-2",
+						"name": "Cethosia cydippe",
+						"commonName": "Eastern Red Lacewing",
+						"sourceName": "'Cethosia' 'cydippe' - Eastern Red Lacewing (2)"
+					},
+					{
+						"slug": "nymphalidae-3",
+						"name": "Cethosia cydippe",
+						"commonName": "Eastern Red Lacewing",
+						"sourceName": "'Cethosia' 'cydippe' - Eastern Red Lacewing Butterfly (2)"
+					},
+					{
+						"slug": "nymphalidae-4",
+						"name": "Charaxes latona",
+						"commonName": "Orange Emperor",
+						"sourceName": "'Charaxes' 'latona' - Orange Emperor (2)"
+					},
+					{
+						"slug": "nymphalidae-5",
+						"name": "Charaxes latona",
+						"commonName": "Orange Emperor",
+						"sourceName": "'Charaxes' 'latona' - Orange Emperor (3)"
+					},
+					{
+						"slug": "nymphalidae-6",
+						"name": "Cirrochroa regina",
+						"sourceName": "'Cirrochroa' 'regina'"
+					},
+					{
+						"slug": "nymphalidae-7",
+						"name": "Cirrochroa regina",
+						"sourceName": "'Cirrochroa' 'regina' (2)"
+					},
+					{
+						"slug": "nymphalidae-8",
+						"name": "Cupha prosope",
+						"commonName": "Bordered Rustic",
+						"sourceName": "'Cupha' 'prosope' - Bordered Rustic"
+					},
+					{
+						"slug": "nymphalidae-9",
+						"name": "Cyrestis achates",
+						"commonName": "Map Butterfly",
+						"sourceName": "'Cyrestis' 'achates' - Map Butterfly"
+					},
+					{
+						"slug": "nymphalidae-10",
+						"name": "Cyrestis achates",
+						"commonName": "Map Butterfly",
+						"sourceName": "'Cyrestis' 'achates' - Map Butterfly (3)"
+					},
+					{
+						"slug": "nymphalidae-11",
+						"name": "Cyrestis acilia",
+						"commonName": "Godart's Map Butterfly",
+						"sourceName": "'Cyrestis' 'acilia' - Godart's Map Butterfly (29)"
+					},
+					{
+						"slug": "nymphalidae-12",
+						"name": "Danaus affinis",
+						"commonName": "Swamp Tiger Butterfly",
+						"sourceName": "'Danaus' 'affinis' - Swamp Tiger Butterfly"
+					},
+					{
+						"slug": "nymphalidae-13",
+						"name": "Danaus affinis",
+						"commonName": "Swamp Tiger Butterfly",
+						"sourceName": "'Danaus' 'affinis' - Swamp Tiger Butterfly (outside)"
+					},
+					{
+						"slug": "nymphalidae-14",
+						"name": "Dichorragia",
+						"isSpec": true,
+						"sourceName": "'Dichorragia' spec"
+					},
+					{
+						"slug": "nymphalidae-15",
+						"name": "Doleschallia nacar",
+						"sourceName": "'Doleschallia' 'nacar'"
+					},
+					{
+						"slug": "nymphalidae-16",
+						"name": "Doleschallia nacar",
+						"sourceName": "'Doleschallia' 'nacar' (2)"
+					},
+					{
+						"slug": "nymphalidae-17",
+						"name": "Elymnias agondas",
+						"commonName": "Palmfly",
+						"sourceName": "'Elymnias' 'agondas' - Palmfly (3)"
+					},
+					{
+						"slug": "nymphalidae-18",
+						"name": "Elymnias agondas",
+						"commonName": "Palmfly",
+						"sourceName": "'Elymnias' 'agondas' - Palmfly (91)"
+					},
+					{
+						"slug": "nymphalidae-19",
+						"name": "Elymnias cybele",
+						"sourceName": "'Elymnias' 'cybele' (3)"
+					},
+					{
+						"slug": "nymphalidae-20",
+						"name": "Elymnias holofernes",
+						"sourceName": "'Elymnias' 'holofernes'"
+					},
+					{
+						"slug": "nymphalidae-21",
+						"name": "Elymnias holofernes",
+						"sourceName": "'Elymnias' 'holofernes' (2)"
+					},
+					{
+						"slug": "nymphalidae-22",
+						"name": "Euploea cybele",
+						"sourceName": "'Euploea cybele' (25)"
+					},
+					{
+						"slug": "nymphalidae-23",
+						"name": "Euploea leucostictos",
+						"commonName": "Fijian Crow Butterfly",
+						"sourceName": "'Euploea leucostictos' - Fijian Crow Butterfly"
+					},
+					{
+						"slug": "nymphalidae-24",
+						"name": "Euploea leucostictos",
+						"commonName": "Fijian Crow Butterfly",
+						"sourceName": "'Euploea leucostictos' - Fijian Crow Butterfly (3)"
+					},
+					{
+						"slug": "nymphalidae-25",
+						"name": "Euploea netscheri",
+						"commonName": "Wide-brand Crow",
+						"sourceName": "'Euploea netscheri' - Wide-brand Crow"
+					},
+					{
+						"slug": "nymphalidae-26",
+						"name": "Euploea netscheri",
+						"commonName": "Wide-brand Crow",
+						"sourceName": "'Euploea netscheri' - Wide-brand Crow (19)"
+					},
+					{
+						"slug": "nymphalidae-27",
+						"name": "Euploea stephensii",
+						"sourceName": "'Euploea' 'stephensii'"
+					},
+					{
+						"slug": "nymphalidae-28",
+						"name": "Euploea stephensii",
+						"sourceName": "'Euploea' 'stephensii' (91)"
+					},
+					{
+						"slug": "nymphalidae-29",
+						"name": "Euploea stephensii",
+						"sourceName": "'Euploea' 'stephensii' (92)"
+					},
+					{
+						"slug": "nymphalidae-30",
+						"name": "Euploea wallacei",
+						"sourceName": "'Euploea' 'wallacei'"
+					},
+					{
+						"slug": "nymphalidae-31",
+						"name": "Euploea wallacei",
+						"sourceName": "'Euploea' 'wallacei' (29)"
+					},
+					{
+						"slug": "nymphalidae-32",
+						"name": "Euploea",
+						"isSpec": true,
+						"sourceName": "'Euploea' spec"
+					},
+					{
+						"slug": "nymphalidae-33",
+						"name": "Euploea",
+						"isSpec": true,
+						"sourceName": "'Euploea' spec (2)"
+					},
+					{
+						"slug": "nymphalidae-34",
+						"name": "Euploea",
+						"isSpec": true,
+						"sourceName": "'Euploea' spec (25)"
+					},
+					{
+						"slug": "nymphalidae-35",
+						"name": "Harsiesis hygea",
+						"sourceName": "'Harsiesis' 'hygea' (13)"
+					},
+					{
+						"slug": "nymphalidae-36",
+						"name": "Harsiesis hygea",
+						"sourceName": "'Harsiesis' 'hygea' (34)"
+					},
+					{
+						"slug": "nymphalidae-37",
+						"name": "Hyantis hodeva",
+						"sourceName": "'Hyantis' 'hodeva'"
+					},
+					{
+						"slug": "nymphalidae-38",
+						"name": "Hyantis hodeva",
+						"sourceName": "'Hyantis' 'hodeva' (2)"
+					},
+					{
+						"slug": "nymphalidae-39",
+						"name": "Hypocysta haemonia",
+						"sourceName": "'Hypocysta' 'haemonia' (24)"
+					},
+					{
+						"slug": "nymphalidae-40",
+						"name": "Hypocysta haemonia",
+						"sourceName": "'Hypocysta' 'haemonia' (35)"
+					},
+					{
+						"slug": "nymphalidae-41",
+						"name": "Hypocysta isis",
+						"sourceName": "'Hypocysta' 'isis'"
+					},
+					{
+						"slug": "nymphalidae-42",
+						"name": "Hypolimnas alimena",
+						"commonName": "Blue-banded Eggfly",
+						"sourceName": "'Hypolimnas' 'alimena' - Blue-banded Eggfly (2)"
+					},
+					{
+						"slug": "nymphalidae-43",
+						"name": "Hypolimnas alimena",
+						"commonName": "Blue-banded Eggfly",
+						"sourceName": "'Hypolimnas' 'alimena' - Blue-banded Eggfly (31)"
+					},
+					{
+						"slug": "nymphalidae-44",
+						"name": "Hypolimnas antilope",
+						"commonName": "Spotted Crow Eggfly",
+						"sourceName": "'Hypolimnas' 'antilope' - Spotted Crow Eggfly"
+					},
+					{
+						"slug": "nymphalidae-45",
+						"name": "Hypolimnas antilope",
+						"commonName": "Spotted Crow Eggfly",
+						"sourceName": "'Hypolimnas' 'antilope' - Spotted Crow Eggfly (25)"
+					},
+					{
+						"slug": "nymphalidae-46",
+						"name": "Hypolimnas antilope",
+						"commonName": "Spotted Crow Eggfly",
+						"sourceName": "'Hypolimnas' 'antilope' - Spotted Crow Eggfly (91)"
+					},
+					{
+						"slug": "nymphalidae-47",
+						"name": "Hypolimnas bolina",
+						"commonName": "Great Eggfly",
+						"sourceName": "'Hypolimnas' 'bolina' - Great Eggfly"
+					},
+					{
+						"slug": "nymphalidae-48",
+						"name": "Hypolimnas bolina",
+						"commonName": "Great Eggfly",
+						"sourceName": "'Hypolimnas' 'bolina' - Great Eggfly (29)"
+					},
+					{
+						"slug": "nymphalidae-49",
+						"name": "Hypolimnas deois",
+						"sourceName": "'Hypolimnas' 'deois'"
+					},
+					{
+						"slug": "nymphalidae-50",
+						"name": "Hypolimnas deois",
+						"sourceName": "'Hypolimnas' 'deois' (2)"
+					},
+					{
+						"slug": "nymphalidae-51",
+						"name": "Hypolimnas deois",
+						"sourceName": "'Hypolimnas' 'deois' (3)"
+					},
+					{
+						"slug": "nymphalidae-52",
+						"name": "Hypolimnas deois",
+						"sourceName": "'Hypolimnas' 'deois' (29)"
+					},
+					{
+						"slug": "nymphalidae-53",
+						"name": "Hypolimnas pithoeka",
+						"sourceName": "'Hypolimnas' 'pithoeka'"
+					},
+					{
+						"slug": "nymphalidae-54",
+						"name": "Hypolimnas",
+						"isSpec": true,
+						"sourceName": "'Hypolimnas' spec"
+					},
+					{
+						"slug": "nymphalidae-55",
+						"name": "Ideopsis juventa",
+						"commonName": "Grey Glassy Tiger",
+						"sourceName": "'Ideopsis' 'juventa' - Grey Glassy Tiger"
+					},
+					{
+						"slug": "nymphalidae-56",
+						"name": "Junonia erigone",
+						"commonName": "Northern Argus",
+						"sourceName": "'Junonia' 'erigone' - Northern Argus (2)"
+					},
+					{
+						"slug": "nymphalidae-57",
+						"name": "Junonia hedonia",
+						"commonName": "Brown Pansy",
+						"sourceName": "'Junonia' 'hedonia' - Brown Pansy (2)"
+					},
+					{
+						"slug": "nymphalidae-58",
+						"name": "Junonia hedonia",
+						"commonName": "Brown Pansy",
+						"sourceName": "'Junonia' 'hedonia' - Brown Pansy (3)"
+					},
+					{
+						"slug": "nymphalidae-59",
+						"name": "Junonia villida",
+						"commonName": "Meadow Argus",
+						"sourceName": "'Junonia' 'villida' - Meadow Argus"
+					},
+					{
+						"slug": "nymphalidae-60",
+						"name": "Junonia villida",
+						"commonName": "Meadow Argus",
+						"sourceName": "'Junonia' 'villida' - Meadow Argus (99)"
+					},
+					{
+						"slug": "nymphalidae-61",
+						"name": "Lamprolenis nitida",
+						"sourceName": "'Lamprolenis' 'nitida' (2)"
+					},
+					{
+						"slug": "nymphalidae-62",
+						"name": "Lamprolenis nitida",
+						"sourceName": "'Lamprolenis' 'nitida' (43)"
+					},
+					{
+						"slug": "nymphalidae-63",
+						"name": "Lamprolenis nitida",
+						"sourceName": "'Lamprolenis' 'nitida' (99)"
+					},
+					{
+						"slug": "nymphalidae-64",
+						"name": "Lexias aeropa",
+						"commonName": "Orange-banded Plane",
+						"sourceName": "'Lexias' 'aeropa' - Orange-banded Plane"
+					},
+					{
+						"slug": "nymphalidae-65",
+						"name": "Libythea geoffroy",
+						"commonName": "Purple Beak",
+						"sourceName": "'Libythea geoffroy' - Purple Beak"
+					},
+					{
+						"slug": "nymphalidae-66",
+						"name": "Melanitis amabilis",
+						"commonName": "Banded Evening Brown",
+						"sourceName": "'Melanitis' 'amabilis' - Banded Evening Brown"
+					},
+					{
+						"slug": "nymphalidae-67",
+						"name": "Melanitis constantia",
+						"commonName": "Papuan Evening Brown",
+						"sourceName": "'Melanitis' 'constantia' - Papuan Evening Brown ("
+					},
+					{
+						"slug": "nymphalidae-68",
+						"name": "Melanitis leda",
+						"commonName": "Common Evening Brown",
+						"sourceName": "'Melanitis' 'leda' - Common Evening Brown"
+					},
+					{
+						"slug": "nymphalidae-69",
+						"name": "Melanitis leda",
+						"commonName": "Common Evening Brown",
+						"sourceName": "'Melanitis' 'leda' - Common Evening Brown (24)"
+					},
+					{
+						"slug": "nymphalidae-70",
+						"name": "Melanitis leda",
+						"commonName": "Common Evening Brown",
+						"sourceName": "'Melanitis' 'leda' - Common Evening Brown (25)"
+					},
+					{
+						"slug": "nymphalidae-71",
+						"name": "Mycalesis aethiops",
+						"sourceName": "'Mycalesis' 'aethiops'"
+					},
+					{
+						"slug": "nymphalidae-72",
+						"name": "Mycalesis aethiops",
+						"sourceName": "'Mycalesis' 'aethiops' (3)"
+					},
+					{
+						"slug": "nymphalidae-73",
+						"name": "Mycalesis comes",
+						"sourceName": "'Mycalesis' 'comes' (29)"
+					},
+					{
+						"slug": "nymphalidae-74",
+						"name": "Mycalesis duponchelii",
+						"sourceName": "Mycalesis' 'duponchelii'"
+					},
+					{
+						"slug": "nymphalidae-75",
+						"name": "Mycalesis duponchelii",
+						"sourceName": "Mycalesis' 'duponchelii' (2)"
+					},
+					{
+						"slug": "nymphalidae-76",
+						"name": "Mycalesis elia",
+						"sourceName": "'Mycalesis' 'elia'"
+					},
+					{
+						"slug": "nymphalidae-77",
+						"name": "Mycalesis elia",
+						"sourceName": "'Mycalesis' 'elia' (2)"
+					},
+					{
+						"slug": "nymphalidae-78",
+						"name": "Mycalesis fulvianetta",
+						"sourceName": "'Mycalesis' 'fulvianetta'"
+					},
+					{
+						"slug": "nymphalidae-79",
+						"name": "Mycalesis giamana",
+						"sourceName": "'Mycalesis' 'giamana'"
+					},
+					{
+						"slug": "nymphalidae-80",
+						"name": "Mycalesis giamana",
+						"sourceName": "'Mycalesis' 'giamana' (2)"
+					},
+					{
+						"slug": "nymphalidae-81",
+						"name": "Mycalesis mehadeva",
+						"sourceName": "'Mycalesis' 'mehadeva'"
+					},
+					{
+						"slug": "nymphalidae-82",
+						"name": "Mycalesis mucia",
+						"sourceName": "'Mycalesis' 'mucia' (2)"
+					},
+					{
+						"slug": "nymphalidae-83",
+						"name": "Mycalesis phidon",
+						"commonName": "Hewitson's Bushbrown",
+						"sourceName": "'Mycalesis' 'phidon' - Hewitson's Bushbrown (2)"
+					},
+					{
+						"slug": "nymphalidae-84",
+						"name": "Mycalesis phidon",
+						"commonName": "Hewitson's Bushbrown",
+						"sourceName": "'Mycalesis' 'phidon' - Hewitson's Bushbrown (3)"
+					},
+					{
+						"slug": "nymphalidae-85",
+						"name": "Mycalesis shiva",
+						"sourceName": "'Mycalesis' 'shiva'"
+					},
+					{
+						"slug": "nymphalidae-86",
+						"name": "Mycalesis terminus",
+						"commonName": "Orange Bushbrown",
+						"sourceName": "'Mycalesis' 'terminus' - Orange Bushbrown (29)"
+					},
+					{
+						"slug": "nymphalidae-87",
+						"name": "Mycalesis valeria",
+						"sourceName": "Mycalesis' valeria'"
+					},
+					{
+						"slug": "nymphalidae-88",
+						"name": "Mycalesis",
+						"isSpec": true,
+						"sourceName": "'Mycalesis' spec (9)"
+					},
+					{
+						"slug": "nymphalidae-89",
+						"name": "Mycalesis",
+						"isSpec": true,
+						"sourceName": "'Mycalesis' spec (12)"
+					},
+					{
+						"slug": "nymphalidae-90",
+						"name": "Mycalesis",
+						"isSpec": true,
+						"sourceName": "'Mycalesis' spec (13)"
+					},
+					{
+						"slug": "nymphalidae-91",
+						"name": "Mycalesis",
+						"isSpec": true,
+						"sourceName": "'Mycalesis' spec (14)"
+					},
+					{
+						"slug": "nymphalidae-92",
+						"name": "Mycalesis",
+						"isSpec": true,
+						"sourceName": "'Mycalesis' spec (16)"
+					},
+					{
+						"slug": "nymphalidae-93",
+						"name": "Mycalesis",
+						"isSpec": true,
+						"sourceName": "'Mycalesis' spec (17)"
+					},
+					{
+						"slug": "nymphalidae-94",
+						"name": "Mynes geoffroyi",
+						"commonName": "Jezebel Nymph",
+						"sourceName": "'Mynes' 'geoffroyi' - Jezebel Nymph (24)"
+					},
+					{
+						"slug": "nymphalidae-95",
+						"name": "Mynes geoffroyi",
+						"commonName": "Jezebel Nymph",
+						"sourceName": "'Mynes' 'geoffroyi' - Jezebel Nymph (39)"
+					},
+					{
+						"slug": "nymphalidae-96",
+						"name": "Mynes websteri",
+						"sourceName": "'Mynes' 'websteri'"
+					},
+					{
+						"slug": "nymphalidae-97",
+						"name": "Neptis nausicaa",
+						"sourceName": "'Neptis' 'nausicaa'"
+					},
+					{
+						"slug": "nymphalidae-98",
+						"name": "Neptis nausicaa",
+						"sourceName": "Neptis' nausicaa'"
+					},
+					{
+						"slug": "nymphalidae-99",
+						"name": "Neptis nausicaa",
+						"sourceName": "'Neptis' 'nausicaa' (2)"
+					},
+					{
+						"slug": "nymphalidae-100",
+						"name": "Neptis nausicaa",
+						"sourceName": "'Neptis' 'nausicaa' (25)"
+					},
+					{
+						"slug": "nymphalidae-101",
+						"name": "Neptis praslini",
+						"commonName": "Yellow-eyed Plane",
+						"sourceName": "'Neptis' 'praslini' - Yellow-eyed Plane"
+					},
+					{
+						"slug": "nymphalidae-102",
+						"name": "Neptis praslini",
+						"commonName": "Yellow-eyed Plane",
+						"sourceName": "'Neptis' 'praslini' - Yellow-eyed Plane (2)"
+					},
+					{
+						"slug": "nymphalidae-103",
+						"name": "Orsotriaena medus",
+						"commonName": "Smooth-eyed Bushbrown",
+						"sourceName": "'Orsotriaena' 'medus' - Smooth-eyed Bushbrown (2)"
+					},
+					{
+						"slug": "nymphalidae-104",
+						"name": "Pantoporia consimilis",
+						"commonName": "Orange Plane",
+						"sourceName": "'Pantoporia' 'consimilis' - Orange Plane (2)"
+					},
+					{
+						"slug": "nymphalidae-105",
+						"name": "Pantoporia consimilis",
+						"commonName": "Orange Plane",
+						"sourceName": "'Pantoporia' 'consimilis' - Orange Plane (3)"
+					},
+					{
+						"slug": "nymphalidae-106",
+						"name": "Pantoporia venilia",
+						"commonName": "Cape York Aeroplane",
+						"sourceName": "'Pantoporia' 'venilia' - Cape York Aeroplane"
+					},
+					{
+						"slug": "nymphalidae-107",
+						"name": "Parantica kirbyi",
+						"sourceName": "'Parantica' 'kirbyi'"
+					},
+					{
+						"slug": "nymphalidae-108",
+						"name": "Parthenos aspila",
+						"sourceName": "'Parthenos' 'aspila' I42)"
+					},
+					{
+						"slug": "nymphalidae-109",
+						"name": "Phaedyma shepherdi",
+						"commonName": "Common Aeroplane",
+						"sourceName": "'Phaedyma' 'shepherdi' - Common Aeroplane"
+					},
+					{
+						"slug": "nymphalidae-110",
+						"name": "Phaedyma shepherdi",
+						"commonName": "Common Aeroplane",
+						"sourceName": "'Phaedyma' 'shepherdi' - Common Aeroplane (2)"
+					},
+					{
+						"slug": "nymphalidae-111",
+						"name": "Phalanta alcippe",
+						"commonName": "Small Leopard",
+						"sourceName": "'Phalanta' 'alcippe' - Small Leopard"
+					},
+					{
+						"slug": "nymphalidae-112",
+						"name": "Phalanta alcippe",
+						"commonName": "Small Leopard",
+						"sourceName": "'Phalanta' 'alcippe' - Small Leopard (outside)"
+					},
+					{
+						"slug": "nymphalidae-113",
+						"name": "Phalanta alcippe",
+						"commonName": "Small Leopard",
+						"sourceName": "'Phalanta' 'alcippe' - Small Leopard (20)"
+					},
+					{
+						"slug": "nymphalidae-114",
+						"name": "Polyura jupiter",
+						"sourceName": "'Polyura' 'jupiter'"
+					},
+					{
+						"slug": "nymphalidae-115",
+						"name": "Prothoe australis",
+						"sourceName": "'Prothoe' 'australis'"
+					},
+					{
+						"slug": "nymphalidae-116",
+						"name": "Prothoe australis",
+						"sourceName": "'Prothoe' 'australis' (2)"
+					},
+					{
+						"slug": "nymphalidae-117",
+						"name": "Taenaris artemis",
+						"sourceName": "'Taenaris' 'artemis' (2)"
+					},
+					{
+						"slug": "nymphalidae-118",
+						"name": "Taenaris cyclops",
+						"sourceName": "'Taenaris 'cyclops"
+					},
+					{
+						"slug": "nymphalidae-119",
+						"name": "Taenaris dimona",
+						"sourceName": "'Taenaris' 'dimona'"
+					},
+					{
+						"slug": "nymphalidae-120",
+						"name": "Taenaris dimona",
+						"sourceName": "'Taenaris' 'dimona' (2)"
+					},
+					{
+						"slug": "nymphalidae-121",
+						"name": "Taenaris montana",
+						"sourceName": "'Taenaris 'montana"
+					},
+					{
+						"slug": "nymphalidae-122",
+						"name": "Taenaris onolaus",
+						"sourceName": "'Taenaris' 'onolaus' (2)"
+					},
+					{
+						"slug": "nymphalidae-123",
+						"name": "Taenaris onolaus",
+						"sourceName": "'Taenaris' 'onolaus' (3)"
+					},
+					{
+						"slug": "nymphalidae-124",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec"
+					},
+					{
+						"slug": "nymphalidae-125",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (2)"
+					},
+					{
+						"slug": "nymphalidae-126",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (3)"
+					},
+					{
+						"slug": "nymphalidae-127",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (4)"
+					},
+					{
+						"slug": "nymphalidae-128",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (5)"
+					},
+					{
+						"slug": "nymphalidae-129",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (6)"
+					},
+					{
+						"slug": "nymphalidae-130",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (7)"
+					},
+					{
+						"slug": "nymphalidae-131",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (9)"
+					},
+					{
+						"slug": "nymphalidae-132",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (11)"
+					},
+					{
+						"slug": "nymphalidae-133",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (13)"
+					},
+					{
+						"slug": "nymphalidae-134",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (15)"
+					},
+					{
+						"slug": "nymphalidae-135",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (16)"
+					},
+					{
+						"slug": "nymphalidae-136",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (19)"
+					},
+					{
+						"slug": "nymphalidae-137",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (25)"
+					},
+					{
+						"slug": "nymphalidae-138",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (50)"
+					},
+					{
+						"slug": "nymphalidae-139",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (51)"
+					},
+					{
+						"slug": "nymphalidae-140",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (54)"
+					},
+					{
+						"slug": "nymphalidae-141",
+						"name": "Taenaris",
+						"isSpec": true,
+						"sourceName": "'Taenaris' spec (59)"
+					},
+					{
+						"slug": "nymphalidae-142",
+						"name": "Tellervo assarica",
+						"sourceName": "'Tellervo' 'assarica'"
+					},
+					{
+						"slug": "nymphalidae-143",
+						"name": "Tellervo assarica",
+						"sourceName": "'Tellervo' 'assarica' (6)"
+					},
+					{
+						"slug": "nymphalidae-144",
+						"name": "Tellervo nedusia",
+						"sourceName": "'Tellervo' 'nedusia' (25)"
+					},
+					{
+						"slug": "nymphalidae-145",
+						"name": "Tellervo nedusia",
+						"sourceName": "'Tellervo' 'nedusia' (35)"
+					},
+					{
+						"slug": "nymphalidae-146",
+						"name": "Tellervo zoilus",
+						"sourceName": "'Tellervo' 'zoilus'"
+					},
+					{
+						"slug": "nymphalidae-147",
+						"name": "Tellervo zoilus",
+						"sourceName": "'Tellervo' 'zoilus' (25)"
+					},
+					{
+						"slug": "nymphalidae-148",
+						"name": "Tellervo zoilus",
+						"sourceName": "'Tellervo' 'zoilus' (29)"
+					},
+					{
+						"slug": "nymphalidae-149",
+						"name": "Terinos tethys",
+						"sourceName": "'Terinos' 'tethys'"
+					},
+					{
+						"slug": "nymphalidae-150",
+						"name": "Tirumala hamata",
+						"commonName": "Blue Wanderer",
+						"sourceName": "'Tirumala' 'hamata'  - Blue Wanderer"
+					},
+					{
+						"slug": "nymphalidae-151",
+						"name": "Tirumala hamata",
+						"commonName": "Blue Wanderer",
+						"sourceName": "'Tirumala' 'hamata' - Blue Wanderer"
+					},
+					{
+						"slug": "nymphalidae-152",
+						"name": "Vindula arsinoe",
+						"commonName": "Cruiser",
+						"sourceName": "'Vindula' 'arsinoe' - Cruiser (2)"
+					},
+					{
+						"slug": "nymphalidae-153",
+						"name": "Vindula arsinoe",
+						"commonName": "Cruiser",
+						"sourceName": "'Vindula' 'arsinoe' - Cruiser (3)"
+					},
+					{
+						"slug": "nymphalidae-154",
+						"name": "Vindula arsinoe",
+						"commonName": "Cruiser",
+						"sourceName": "'Vindula' 'arsinoe' - Cruiser (53)"
+					},
+					{
+						"slug": "nymphalidae-155",
+						"name": "Yoma algina",
+						"commonName": "New Guinea Lurcher",
+						"sourceName": "'Yoma algina' - New Guinea Lurcher"
+					},
+					{
+						"slug": "nymphalidae-156",
+						"name": "Yoma algina",
+						"commonName": "New Guinea Lurcher",
+						"sourceName": "'Yoma' 'algina' - New Guinea Lurcher"
+					},
+					{
+						"slug": "nymphalidae-157",
+						"name": "Yoma algina",
+						"commonName": "New Guinea Lurcher",
+						"sourceName": "'Yoma' 'algina' - New Guinea Lurcher (2)"
+					},
+					{
+						"slug": "nymphalidae-158",
+						"name": "Ypthima arctous",
+						"commonName": "Dusky Knight",
+						"sourceName": "'Ypthima' 'arctous' - Dusky Knight"
+					},
+					{
+						"slug": "nymphalidae-159",
+						"name": "Ypthima arctous",
+						"commonName": "Dusky Knight",
+						"sourceName": "'Ypthima' 'arctous' - Dusky Knight (2)"
+					},
+					{
+						"slug": "nymphalidae-160",
+						"sourceName": "_DSC0004_muqk7o"
+					},
+					{
+						"slug": "nymphalidae-161",
+						"sourceName": "_DSC0012_j3fuxr"
+					},
+					{
+						"slug": "nymphalidae-162",
+						"sourceName": "_DSC0016_tkqhio"
+					},
+					{
+						"slug": "nymphalidae-163",
+						"sourceName": "_DSC0191_tnjj6z"
+					},
+					{
+						"slug": "nymphalidae-164",
+						"sourceName": "_DSC0238_lzdo4p"
+					},
+					{
+						"slug": "nymphalidae-165",
+						"sourceName": "_DSC0465_pdzbvz"
+					},
+					{
+						"slug": "nymphalidae-166",
+						"sourceName": "2_cqqbox"
+					},
+					{
+						"slug": "nymphalidae-167",
+						"sourceName": "3_psudgo"
+					},
+					{
+						"slug": "nymphalidae-168",
+						"sourceName": "4_wu2iui"
+					},
+					{
+						"slug": "nymphalidae-169",
+						"sourceName": "7_nphgpu"
+					}
+				]
+			},
+			{
+				"slug": "papilionidae",
+				"name": "Papilionidae",
+				"commonName": "Swallowtails and Parnassians",
+				"title": "Papilionidae - Swallowtails and Parnassians",
+				"images": [
+					{
+						"slug": "papilionidae-1",
+						"name": "Graphium agamemnon",
+						"commonName": "Tailed Jay",
+						"sourceName": "'Graphium' 'agamemnon' - Tailed Jay"
+					},
+					{
+						"slug": "papilionidae-2",
+						"name": "Graphium codrus medon",
+						"sourceName": "'Graphium' 'codrus' ssp. 'medon'"
+					},
+					{
+						"slug": "papilionidae-3",
+						"name": "Graphium wallacei",
+						"sourceName": "'Graphium' 'wallacei'"
+					},
+					{
+						"slug": "papilionidae-4",
+						"name": "Ornithoptera paradisea",
+						"commonName": "Paradise Birdwing",
+						"sourceName": "'Ornithoptera' 'paradisea' - Paradise Birdwing"
+					},
+					{
+						"slug": "papilionidae-5",
+						"name": "Ornithoptera priamus",
+						"commonName": "Common Green Birdwing",
+						"sourceName": "'Ornithoptera' 'priamus' - Common Green Birdwing"
+					},
+					{
+						"slug": "papilionidae-6",
+						"name": "Ornithoptera priamus",
+						"commonName": "Common Green Birdwing",
+						"sourceName": "'Ornithoptera' 'priamus' - Common Green Birdwing (24)"
+					},
+					{
+						"slug": "papilionidae-7",
+						"name": "Ornithoptera priamus",
+						"commonName": "Common Green Birdwing",
+						"sourceName": "'Ornithoptera' 'priamus' - Common Green Birdwing (25)"
+					},
+					{
+						"slug": "papilionidae-8",
+						"name": "Ornithoptera priamus",
+						"commonName": "Common Green Birdwing",
+						"sourceName": "'Ornithoptera' 'priamus' - Common Green Birdwing (26)"
+					},
+					{
+						"slug": "papilionidae-9",
+						"name": "Pachliopta polydorus",
+						"commonName": "Red-bodied Swallowtail",
+						"sourceName": "'Pachliopta' 'polydorus' - Red-bodied Swallowtail"
+					},
+					{
+						"slug": "papilionidae-10",
+						"name": "Pachliopta polydorus",
+						"commonName": "Red-bodied Swallowtail",
+						"sourceName": "'Pachliopta' 'polydorus' - Red-bodied Swallowtail (2)"
+					},
+					{
+						"slug": "papilionidae-11",
+						"name": "Papilio aegeus",
+						"commonName": "Orchard Swallowtail",
+						"sourceName": "'Papilio' 'aegeus' - Orchard Swallowtail"
+					},
+					{
+						"slug": "papilionidae-12",
+						"name": "Papilio aegeus",
+						"commonName": "Orchard Swallowtail",
+						"sourceName": "'Papilio' 'aegeus' - Orchard Swallowtail (25)"
+					},
+					{
+						"slug": "papilionidae-13",
+						"name": "Papilio ambrax",
+						"commonName": "Ambrax Swallowtail",
+						"sourceName": "'Papilio' 'ambrax' - Ambrax Swallowtail"
+					},
+					{
+						"slug": "papilionidae-14",
+						"name": "Papilio demoleus",
+						"commonName": "Lime Swallowtail",
+						"sourceName": "'Papilio' 'demoleus' - Lime Swallowtail"
+					},
+					{
+						"slug": "papilionidae-15",
+						"name": "Papilio euchenor",
+						"sourceName": "'Papilio' 'Euchenor' (25)"
+					},
+					{
+						"slug": "papilionidae-16",
+						"name": "Papilio ulysses",
+						"sourceName": "'Papilio' 'ulysses'"
+					},
+					{
+						"slug": "papilionidae-17",
+						"name": "Troides oblongomaculatus",
+						"commonName": "Oblong-spotted Birdwing",
+						"sourceName": "'Troides' 'oblongomaculatus' - Oblong-spotted Birdwing"
+					},
+					{
+						"slug": "papilionidae-18",
+						"name": "Troides oblongomaculatus",
+						"commonName": "Oblong-spotted Birdwing",
+						"sourceName": "'Troides' 'oblongomaculatus' - Oblong-spotted Birdwing (2)"
+					}
+				]
+			},
+			{
+				"slug": "pieridae",
+				"name": "Pieridae",
+				"commonName": "Whites, Yellows and Sulphurs",
+				"title": "Pieridae - Whites, Yellows and Sulphurs",
+				"images": [
+					{
+						"slug": "pieridae-1",
+						"name": "Appias ada",
+						"commonName": "Rare Albatross",
+						"sourceName": "'Appias' 'ada' - Rare Albatross (2)"
+					},
+					{
+						"slug": "pieridae-2",
+						"name": "Appias celestina",
+						"commonName": "Blue Albatross",
+						"sourceName": "'Appias' 'celestina' - Blue Albatross"
+					},
+					{
+						"slug": "pieridae-3",
+						"name": "Appias lyncida",
+						"commonName": "Chocolate Albatross",
+						"sourceName": "'Appias' 'lyncida' - Chocolate Albatross"
+					},
+					{
+						"slug": "pieridae-4",
+						"name": "Catopsilia pomona",
+						"commonName": "Lemon Migrant",
+						"sourceName": "'Catopsilia' 'pomona' - Lemon Migrant"
+					},
+					{
+						"slug": "pieridae-5",
+						"name": "Delias aruna",
+						"commonName": "Golden Jezebel",
+						"sourceName": "'Delias' 'aruna' - Golden Jezabel"
+					},
+					{
+						"slug": "pieridae-6",
+						"name": "Delias aruna",
+						"commonName": "Golden Jezebel",
+						"sourceName": "'Delias' 'aruna' - Golden Jezabel (25)"
+					},
+					{
+						"slug": "pieridae-7",
+						"name": "Delias aruna",
+						"commonName": "Golden Jezebel",
+						"sourceName": "'Delias' 'aruna' - Golden Jezabel (26)"
+					},
+					{
+						"slug": "pieridae-8",
+						"name": "Delias aruna",
+						"commonName": "Golden Jezebel",
+						"sourceName": "'Delias aruna' - Golden Jezebel (29)"
+					},
+					{
+						"slug": "pieridae-9",
+						"name": "Delias lara",
+						"sourceName": "'Delias' 'lara'"
+					},
+					{
+						"slug": "pieridae-10",
+						"name": "Elodina",
+						"isSpec": true,
+						"sourceName": "'Elodina' spec"
+					},
+					{
+						"slug": "pieridae-11",
+						"name": "Elodina",
+						"isSpec": true,
+						"sourceName": "'Elodina' spec (2)"
+					},
+					{
+						"slug": "pieridae-12",
+						"name": "Eurema candida",
+						"sourceName": "'Eurema' 'candida'"
+					},
+					{
+						"slug": "pieridae-13",
+						"name": "Eurema hecabe",
+						"commonName": "Broad-margined Grass Yellow",
+						"sourceName": "'Eurema' 'hecabe' - Broad-margined Grass Yellow"
+					},
+					{
+						"slug": "pieridae-14",
+						"name": "Gandaca butyrosa",
+						"sourceName": "'Gandaca' 'butyrosa'"
+					},
+					{
+						"slug": "pieridae-15",
+						"name": "Saletara cycinna",
+						"sourceName": "'Saletara' 'cycinna'"
+					},
+					{
+						"slug": "pieridae-16",
+						"name": "Saletara cycinna",
+						"sourceName": "'Saletara' 'cycinna' (2)"
+					},
+					{
+						"slug": "pieridae-17",
+						"sourceName": "_DSC0148_2_crtqwp_kxb79w"
+					},
+					{
+						"slug": "pieridae-18",
+						"sourceName": "_DSC0506_yv72u4"
+					},
+					{
+						"slug": "pieridae-19",
+						"sourceName": "1_syjsq5_hhorob"
+					},
+					{
+						"slug": "pieridae-20",
+						"sourceName": "2_cf3pex_blpnhw"
+					},
+					{
+						"slug": "pieridae-21",
+						"sourceName": "3_qdoywg_m8pmzw"
+					},
+					{
+						"slug": "pieridae-22",
+						"sourceName": "4_afwmm2_jfjaga"
+					}
+				]
+			}
+		]
+	}
+}

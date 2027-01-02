@@ -1,0 +1,149 @@
+{
+	"data": {
+		"name": "Trichoptera",
+		"slug": "trichoptera",
+		"commonName": "Caddisflies",
+		"title": "Trichoptera - Caddisflies",
+		"description": "See photos of caddisflies (Trichoptera) from Papua New Guinea, with tips on identifying them by their tent-like wings, body size, pattern and colour.",
+		"families": [
+			{
+				"slug": "calamoceratidae",
+				"name": "Calamoceratidae",
+				"title": "Calamoceratidae",
+				"images": [
+					{
+						"slug": "calamoceratidae-1",
+						"name": "Anisocentropus",
+						"isSpec": true,
+						"sourceName": "'Anisocentropus' spec"
+					}
+				]
+			},
+			{
+				"slug": "family-unknown",
+				"name": "Family Unknown",
+				"title": "Family Unknown",
+				"images": [
+					{
+						"slug": "family-unknown-1",
+						"sourceName": "_DSC0074_r9rasi"
+					},
+					{
+						"slug": "family-unknown-2",
+						"sourceName": "_DSC0077_tdqihe"
+					},
+					{
+						"slug": "family-unknown-3",
+						"sourceName": "_DSC0084_kwuikf"
+					},
+					{
+						"slug": "family-unknown-4",
+						"sourceName": "_DSC0118_fltbnr"
+					},
+					{
+						"slug": "family-unknown-5",
+						"sourceName": "_DSC0122_qyxous"
+					},
+					{
+						"slug": "family-unknown-6",
+						"sourceName": "_DSC0128_p7k9go"
+					},
+					{
+						"slug": "family-unknown-7",
+						"sourceName": "_DSC0152_asfhjk"
+					},
+					{
+						"slug": "family-unknown-8",
+						"sourceName": "_DSC0227_nv4qgr"
+					},
+					{
+						"slug": "family-unknown-9",
+						"sourceName": "_DSC0279_ynbhms"
+					},
+					{
+						"slug": "family-unknown-10",
+						"sourceName": "1_pjlm60"
+					},
+					{
+						"slug": "family-unknown-11",
+						"sourceName": "2_cgbx5d"
+					},
+					{
+						"slug": "family-unknown-12",
+						"sourceName": "3_st7sqh"
+					},
+					{
+						"slug": "family-unknown-13",
+						"sourceName": "5_lnuenq"
+					},
+					{
+						"slug": "family-unknown-14",
+						"sourceName": "8_pdf0xy"
+					},
+					{
+						"slug": "family-unknown-15",
+						"sourceName": "9_gmmg17"
+					}
+				]
+			},
+			{
+				"slug": "hydropsychidae",
+				"name": "Hydropsychidae",
+				"title": "Hydropsychidae",
+				"images": [
+					{
+						"slug": "hydropsychidae-1",
+						"sourceName": "_DSC0126_dbrksv"
+					},
+					{
+						"slug": "hydropsychidae-2",
+						"sourceName": "1_qny8eb"
+					},
+					{
+						"slug": "hydropsychidae-3",
+						"sourceName": "2_kpqihe"
+					},
+					{
+						"slug": "hydropsychidae-4",
+						"sourceName": "3_mgq7wv"
+					}
+				]
+			},
+			{
+				"slug": "lepidostomatidae",
+				"name": "Lepidostomatidae",
+				"title": "Lepidostomatidae",
+				"images": [
+					{
+						"slug": "lepidostomatidae-1",
+						"sourceName": "1_avxdjs"
+					}
+				]
+			},
+			{
+				"slug": "leptoceridae",
+				"name": "Leptoceridae",
+				"title": "Leptoceridae",
+				"images": [
+					{
+						"slug": "leptoceridae-1",
+						"sourceName": "1_lidg7g"
+					}
+				]
+			},
+			{
+				"slug": "philopotamidae",
+				"name": "Philopotamidae",
+				"title": "Philopotamidae",
+				"images": [
+					{
+						"slug": "philopotamidae-1",
+						"name": "Chimarra",
+						"isSpec": true,
+						"sourceName": "'Chimarra' spec"
+					}
+				]
+			}
+		]
+	}
+}
